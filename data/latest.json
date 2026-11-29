@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-11-28T07:00:44.102085+00:00",
+  "generated_at": "2026-11-29T06:31:37.633298+00:00",
   "range": {
-    "from": "2026-10-30",
-    "to": "2026-11-28"
+    "from": "2026-10-31",
+    "to": "2026-11-29"
   },
-  "count": 83,
+  "count": 80,
   "source_health": {
     "arxiv": {
       "ok": false,
       "count": 0,
-      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202610300000+TO+202611282359%5D&start=0&",
-      "seconds": 18.95
+      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202610310000+TO+202611292359%5D&start=0&",
+      "seconds": 108.59
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 7.11
+      "seconds": 4.76
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 5.72
+      "seconds": 3.25
     },
     "upstream_awesome": {
       "ok": true,
       "count": 9,
-      "seconds": 0.71
+      "seconds": 0.47
     }
   },
   "public_profile": {
@@ -77,72 +77,6 @@
   },
   "candidates": [
     {
-      "stable_id": "doi:10.31234/osf.io/xca5j_v4",
-      "title": "Psychometric Validation of a Deep Learning-based Foreground Speech Detection Algorithm for Everyday Conversation Detection",
-      "authors": [
-        "Amanda Marie Bernal",
-        "Johannes Leonhard Klinz",
-        "Valeria Pfeifer",
-        "David Sbarra",
-        "Charles L Raison",
-        "Nicole Nugent",
-        "Rajat Hebbar",
-        "Shrikanth Narayanan",
-        "Matthias R. Mehl"
-      ],
-      "abstract": "Passive ambient audio sampling bears great potential for objectively measuring daily social activity and its association with wellbeing and health. However, detecting true conversations via human annotation is labor-intensive, and automatic labeling via audio signal processing has thus far only received proof-of-concept validation. Here, we conduct a comprehensive psychometric validation of a deep learning-based foreground speech detection algorithm for conversation activity detection (CAD) from ambient audio sampled with the Electronically Activated Recorder (EAR) method (Hebbar et al., 2021). We assess the CAD algorithm’s validity as an objective measure of conversation activity using four archival EAR datasets with human ground-truth conversation annotations (N = 566 participants, n = 167,539 audio recordings). Specifically, we evaluate, across the four samples, the degree to which the CAD algorithm converges with human-annotated conversation activity, yields temporal stability estimates of conversation activity, and replicates patterns of external correlates (with demographic, wellbeing, and personality measures) comparable to those derived from human ground-truth annotations. We further compare the distributional properties of conversation activity derived from the CAD algorithm and human ground-truth annotations and use this information for thresholding the algorithm’s continuous conversation activity estimates. Overall, the CAD algorithm evidences strong psychometric properties for estimating conversation activity across a range of participants and study characteristics, suggesting that it is suitable for at-scale deployment to objectively measure daily socializing from passively sampled ambient audio.",
-      "year": 2026,
-      "published_at": "2026-11-28",
-      "venue": "",
-      "doi": "10.31234/osf.io/xca5j_v4",
-      "arxiv_id": "",
-      "openalex_id": "",
-      "source_url": "https://doi.org/10.31234/osf.io/xca5j_v4",
-      "pdf_url": "",
-      "oa_status": "unknown",
-      "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-      "suggested_category": "Datasets, Benchmarks & Evaluation",
-      "matched_terms": [],
-      "source_names": [
-        "Crossref"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.054211+00:00"
-    },
-    {
-      "stable_id": "doi:10.31234/osf.io/xca5j",
-      "title": "Psychometric Validation of a Deep Learning-based Foreground Speech Detection Algorithm for Everyday Conversation Detection",
-      "authors": [
-        "Amanda Marie Bernal",
-        "Johannes Leonhard Klinz",
-        "Valeria Pfeifer",
-        "David Sbarra",
-        "Charles L Raison",
-        "Nicole Nugent",
-        "Rajat Hebbar",
-        "Shrikanth Narayanan",
-        "Matthias R. Mehl"
-      ],
-      "abstract": "Passive ambient audio sampling bears great potential for objectively measuring daily social activity and its association with wellbeing and health. However, detecting true conversations via human annotation is labor-intensive, and automatic labeling via audio signal processing has thus far only received proof-of-concept validation. Here, we conduct a comprehensive psychometric validation of a deep learning-based foreground speech detection algorithm for conversation activity detection (CAD) from ambient audio sampled with the Electronically Activated Recorder (EAR) method (Hebbar et al., 2021). We assess the CAD algorithm’s validity as an objective measure of conversation activity using four archival EAR datasets with human ground-truth conversation annotations (N = 566 participants, n = 167,539 audio recordings). Specifically, we evaluate, across the four samples, the degree to which the CAD algorithm converges with human-annotated conversation activity, yields temporal stability estimates of conversation activity, and replicates patterns of external correlates (with demographic, wellbeing, and personality measures) comparable to those derived from human ground-truth annotations. We further compare the distributional properties of conversation activity derived from the CAD algorithm and human ground-truth annotations and use this information for thresholding the algorithm’s continuous conversation activity estimates. Overall, the CAD algorithm evidences strong psychometric properties for estimating conversation activity across a range of participants and study characteristics, suggesting that it is suitable for at-scale deployment to objectively measure daily socializing from passively sampled ambient audio.",
-      "year": 2026,
-      "published_at": "2026-11-28",
-      "venue": "",
-      "doi": "10.31234/osf.io/xca5j",
-      "arxiv_id": "",
-      "openalex_id": "",
-      "source_url": "https://doi.org/10.31234/osf.io/xca5j",
-      "pdf_url": "",
-      "oa_status": "unknown",
-      "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-      "suggested_category": "Datasets, Benchmarks & Evaluation",
-      "matched_terms": [],
-      "source_names": [
-        "Crossref"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.055005+00:00"
-    },
-    {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
       "title": "Beyond Toy Scripts: Auditing Silent Failures and Closing the Trial-to-Trial Consistency Gap in VLM-Driven 2D-to-3D Parametric CAD Reconstruction",
       "authors": [
@@ -169,7 +103,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:44.005744+00:00"
+      "discovered_at": "2026-11-29T06:31:37.513126+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -200,7 +134,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-11-28T07:00:43.922511+00:00"
+      "discovered_at": "2026-11-29T06:31:37.413504+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -233,7 +167,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.990901+00:00"
+      "discovered_at": "2026-11-29T06:31:37.495487+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31661",
@@ -264,7 +198,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:43.975261+00:00"
+      "discovered_at": "2026-11-29T06:31:37.475424+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -291,7 +225,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-11-28T07:00:43.984346+00:00"
+      "discovered_at": "2026-11-29T06:31:37.487193+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -322,7 +256,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.924887+00:00"
+      "discovered_at": "2026-11-29T06:31:37.416063+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -352,7 +286,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.009992+00:00"
+      "discovered_at": "2026-11-29T06:31:37.517798+00:00"
     },
     {
       "stable_id": "doi:10.1038/s44334-026-00123-7",
@@ -387,7 +321,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.996931+00:00"
+      "discovered_at": "2026-11-29T06:31:37.503589+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -412,7 +346,37 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.913992+00:00"
+      "discovered_at": "2026-11-29T06:31:37.403019+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2611.28197",
+      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+      "authors": [
+        "Changyu Du",
+        "Stavros Nousias",
+        "Syed Salman Ahmed",
+        "Kai Dietmair",
+        "Mohammad Alrabab'h",
+        "André Borrmann"
+      ],
+      "abstract": "Coding agents can translate 3D measurements into CAD geometry, but reconstructing engineering models for the built environment demands semantic interpretation and consistent construction constraints beyond surface fitting. We formulate scene-level Scan-to-BIM (Building Information Modeling) as an agentic 3D coding task and introduce S2Bench, comprising public and proprietary scans of 128 real-world scenes across five domains, paired with expert-curated reference models spanning diverse spatial scales. A shared framework lets agents measure scans in Python, build class-labeled components in a live CAD/BIM kernel, and iteratively refine their code. We also propose parallel asynchronous collaboration, where a lead delegates versioned tasks, continues modeling while workers execute, and integrates revision-bound proposals. Evaluating five agents and a collaborative team across 1,028 reconstructions shows that scan-to-model residuals directly guide geometric repair, whereas inferring semantic classes and construction relations requires joint geometric, visual, and engineering reasoning that agents struggle to ground and verify. Consequently, the leading agent fits scan geometry closely ($96\\%$ coverage within $5\\,\\text{cm}$) yet reaches only $63\\%$ mIoU, and no agent passes all engineering checks on more than $38\\%$ of scenes. Coverage and engineering conformance drop with scene scale, whereas running a smaller model as a team improves all three axes with greater coverage gains on larger scenes. The project page is available at https://tumcms.github.io/S2Bench.github.io/",
+      "year": 2026,
+      "published_at": "2026-11-20",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.28197",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7239410872",
+      "source_url": "https://arxiv.org/abs/2611.28197",
+      "pdf_url": "https://arxiv.org/pdf/2611.28197",
+      "oa_status": "green",
+      "license": "cc-by-sa",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-11-29T06:31:37.523014+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -440,7 +404,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-11-28T07:00:44.009705+00:00"
+      "discovered_at": "2026-11-29T06:31:37.518293+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -467,7 +431,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:43.920378+00:00"
+      "discovered_at": "2026-11-29T06:31:37.410516+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -497,7 +461,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.005199+00:00"
+      "discovered_at": "2026-11-29T06:31:37.512152+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -530,7 +494,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-11-28T07:00:43.947556+00:00"
+      "discovered_at": "2026-11-29T06:31:37.442956+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -562,7 +526,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:43.912809+00:00"
+      "discovered_at": "2026-11-29T06:31:37.401932+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -597,7 +561,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.918663+00:00"
+      "discovered_at": "2026-11-29T06:31:37.408463+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -627,7 +591,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.924173+00:00"
+      "discovered_at": "2026-11-29T06:31:37.415342+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -658,7 +622,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:43.914847+00:00"
+      "discovered_at": "2026-11-29T06:31:37.404010+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -688,7 +652,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:43.938320+00:00"
+      "discovered_at": "2026-11-29T06:31:37.431690+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -721,7 +685,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:43.917390+00:00"
+      "discovered_at": "2026-11-29T06:31:37.406919+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -751,7 +715,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:43.915147+00:00"
+      "discovered_at": "2026-11-29T06:31:37.404410+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -781,7 +745,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.011400+00:00"
+      "discovered_at": "2026-11-29T06:31:37.520011+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.20451",
@@ -816,7 +780,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-11-28T07:00:43.915509+00:00"
+      "discovered_at": "2026-11-29T06:31:37.404731+00:00"
     },
     {
       "stable_id": "doi:10.20998/2313-8890.2026.10.19",
@@ -844,7 +808,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.925244+00:00"
+      "discovered_at": "2026-11-29T06:31:37.416491+00:00"
     },
     {
       "stable_id": "doi:10.55942/jeht.v2i2.2375",
@@ -874,7 +838,33 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:43.912504+00:00"
+      "discovered_at": "2026-11-29T06:31:37.401583+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2611.31275",
+      "title": "Agentic Optimization: LLM Agents Select and Configure Algorithms for Engineering Design",
+      "authors": [
+        "Dominic Mashak",
+        "Jacob Schrum"
+      ],
+      "abstract": "Engineers solving new multi-objective design problems commonly commit to a multi-objective evolutionary algorithm (MOEA) before seeing a result. The best MOEA differs from benchmark to benchmark. We propose agentic optimization, placing an LLM agent outside the optimization loop, where it reads a natural-language problem description to configure and launch algorithms, drawing on parametric knowledge rather than on a performance history that a novel problem lacks. We compare five LLMs in a fixed harness on four engineering benchmarks and a real-world SARS-CoV-2 molecular docking task, using hypervolume (HV) and IGD+ with multiple comparison-corrected tests. Three models (GPT, DeepSeek, Qwen) dominate every baseline on combined HV and IGD+, and each is significantly better than the best baseline on at least one benchmark, sometimes by applying the same baseline algorithm they surpass, showing the importance of both algorithm configuration and selection. Agent behavior is strongly model-dependent, but even the weakest agents dominate three of the four baselines overall.",
+      "year": 2026,
+      "published_at": "2026-11-15",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.31275",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7239839351",
+      "source_url": "https://arxiv.org/abs/2611.31275",
+      "pdf_url": "https://arxiv.org/pdf/2611.31275",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-11-29T06:31:37.531644+00:00"
     },
     {
       "stable_id": "doi:10.1080/20464177.2026.2763301",
@@ -902,7 +892,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.939475+00:00"
+      "discovered_at": "2026-11-29T06:31:37.433023+00:00"
     },
     {
       "stable_id": "doi:10.1002/jomd.70006",
@@ -933,7 +923,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.914352+00:00"
+      "discovered_at": "2026-11-29T06:31:37.403448+00:00"
     },
     {
       "stable_id": "doi:10.64898/2026.11.11.26367872",
@@ -961,7 +951,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.928771+00:00"
+      "discovered_at": "2026-11-29T06:31:37.420630+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.16184",
@@ -993,7 +983,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.916009+00:00"
+      "discovered_at": "2026-11-29T06:31:37.405316+00:00"
     },
     {
       "stable_id": "doi:10.3390/wevj17110593",
@@ -1020,7 +1010,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.011904+00:00"
+      "discovered_at": "2026-11-29T06:31:37.520608+00:00"
     },
     {
       "stable_id": "doi:10.54448/mdnt26s402",
@@ -1050,7 +1040,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.995696+00:00"
+      "discovered_at": "2026-11-29T06:31:37.501126+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23994986",
@@ -1081,7 +1071,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.936602+00:00"
+      "discovered_at": "2026-11-29T06:31:37.429640+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.rineng.2026.114086",
@@ -1109,7 +1099,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.918217+00:00"
+      "discovered_at": "2026-11-29T06:31:37.408131+00:00"
     },
     {
       "stable_id": "doi:10.14797/mdcvj.1917",
@@ -1152,7 +1142,43 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.920637+00:00"
+      "discovered_at": "2026-11-29T06:31:37.410809+00:00"
+    },
+    {
+      "stable_id": "doi:10.31083/rcm53475",
+      "title": "Advances in Coronary Computed Tomography Angiography: From Plaque Characterization to Prognostic Assessment and Clinical Decision-Making",
+      "authors": [
+        "Yu Gong",
+        "Wen Kang",
+        "Lei Lv",
+        "Aiqing Ji",
+        "Yunlei Fu",
+        "Tao Zhang",
+        "Xinyu Zhang",
+        "Jiaying Lin",
+        "Guanghui Xie",
+        "Chenxi Sun",
+        "Hui Xu",
+        "Qian Chen"
+      ],
+      "abstract": "The increasing incidence and persistently high mortality of coronary artery disease (CAD), the leading cardiovascular disease worldwide, necessitate improved approaches to prognostic assessment and clinical decision-making. Coronary stenosis has long guided CAD-related risk stratification and treatment; however, plaque characteristics exhibit a stronger association with major adverse cardiovascular events. Consequently, coronary computed tomography angiography (CCTA) has evolved from a technique primarily used to assess luminal stenosis into a comprehensive imaging modality for plaque characterization, functional evaluation, prognostic assessment, and clinical decision-making. Herein, we systematically summarize recent advances in photon-counting detector computed tomography (CT), the use of large language models for CCTA reporting, and artificial intelligence applications in CCTA; discuss the implications of these developments for prognostic assessment and clinical decision-making; address the current limitations and challenges for clinical implementation. Further technical refinement and prospective validation are expected to expand the role of CCTA in risk stratification and individualized management of CAD.",
+      "year": 2026,
+      "published_at": "2026-11-10",
+      "venue": "Reviews in Cardiovascular Medicine",
+      "doi": "10.31083/rcm53475",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7240073898",
+      "source_url": "https://doi.org/10.31083/rcm53475",
+      "pdf_url": "https://storage.imrpress.com/IMR/2120074558514716700/application/2153-8174-27-11-53475.pdf",
+      "oa_status": "gold",
+      "license": "cc-by",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-11-29T06:31:37.491856+00:00"
     },
     {
       "stable_id": "openalex:w7225934142",
@@ -1177,7 +1203,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-11-28T07:00:43.926158+00:00"
+      "discovered_at": "2026-11-29T06:31:37.418578+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3836073",
@@ -1211,7 +1237,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-11-28T07:00:43.913682+00:00"
+      "discovered_at": "2026-11-29T06:31:37.402680+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835182",
@@ -1243,7 +1269,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-11-28T07:00:43.916248+00:00"
+      "discovered_at": "2026-11-29T06:31:37.405610+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835531",
@@ -1275,7 +1301,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-11-28T07:00:43.924408+00:00"
+      "discovered_at": "2026-11-29T06:31:37.416771+00:00"
     },
     {
       "stable_id": "doi:10.66128/ijaiir202602.1",
@@ -1310,7 +1336,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.916533+00:00"
+      "discovered_at": "2026-11-29T06:31:37.405946+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jestch.2026.102594",
@@ -1339,7 +1365,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.948673+00:00"
+      "discovered_at": "2026-11-29T06:31:37.443925+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842584",
@@ -1370,7 +1396,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.020159+00:00"
+      "discovered_at": "2026-11-29T06:31:37.531074+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842505",
@@ -1402,7 +1428,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.940402+00:00"
+      "discovered_at": "2026-11-29T06:31:37.434654+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.13344",
@@ -1429,7 +1455,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-11-28T07:00:44.017325+00:00"
+      "discovered_at": "2026-11-29T06:31:37.527428+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.11470",
@@ -1462,7 +1488,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-11-28T07:00:43.915735+00:00"
+      "discovered_at": "2026-11-29T06:31:37.404990+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.10502",
@@ -1491,7 +1517,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.000471+00:00"
+      "discovered_at": "2026-11-29T06:31:37.506843+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.09401",
@@ -1526,7 +1552,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-11-28T07:00:43.922967+00:00"
+      "discovered_at": "2026-11-29T06:31:37.414068+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.10063",
@@ -1556,7 +1582,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-11-28T07:00:43.935924+00:00"
+      "discovered_at": "2026-11-29T06:31:37.510064+00:00"
     },
     {
       "stable_id": "doi:10.2186/jpr.jpr_d_25_00232",
@@ -1589,7 +1615,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:44.022096+00:00"
+      "discovered_at": "2026-11-29T06:31:37.533638+00:00"
     },
     {
       "stable_id": "doi:10.20517/2574-1209.2026.55",
@@ -1622,7 +1648,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.921673+00:00"
+      "discovered_at": "2026-11-29T06:31:37.412284+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23969385",
@@ -1649,7 +1675,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.997759+00:00"
+      "discovered_at": "2026-11-29T06:31:37.503280+00:00"
     },
     {
       "stable_id": "doi:10.3390/electronics15215130",
@@ -1677,7 +1703,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.940121+00:00"
+      "discovered_at": "2026-11-29T06:31:37.433668+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jmapro.2026.10.071",
@@ -1706,7 +1732,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.938026+00:00"
+      "discovered_at": "2026-11-29T06:31:37.431104+00:00"
     },
     {
       "stable_id": "doi:10.1007/s11886-026-02443-8",
@@ -1733,7 +1759,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.979653+00:00"
+      "discovered_at": "2026-11-29T06:31:37.481470+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.05449",
@@ -1762,7 +1788,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:43.917614+00:00"
+      "discovered_at": "2026-11-29T06:31:37.407186+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.05758",
@@ -1794,7 +1820,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:44.017788+00:00"
+      "discovered_at": "2026-11-29T06:31:37.527967+00:00"
     },
     {
       "stable_id": "doi:10.1007/s00170-026-19471-x",
@@ -1825,7 +1851,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:44.023259+00:00"
+      "discovered_at": "2026-11-29T06:31:37.535412+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.02659",
@@ -1856,7 +1882,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-11-28T07:00:44.001102+00:00"
+      "discovered_at": "2026-11-29T06:31:37.507456+00:00"
     },
     {
       "stable_id": "doi:10.1007/s44275-026-00056-5",
@@ -1892,71 +1918,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.940852+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.03178",
-      "title": "CoworkOS:Scaling Agent Coworkers for Real-world Automation",
-      "authors": [
-        "Jiajie Jin",
-        "Guanting Dong",
-        "Chengjun Pan",
-        "Xin Deng",
-        "Zhuohui Sheng",
-        "Guoqiang Wang",
-        "Tao Gui",
-        "Yutao Zhu",
-        "Yujia Chen",
-        "Shihong Yi",
-        "Binze Hu",
-        "Zhixiong Yang",
-        "Zhichao Sun",
-        "Rui Wang",
-        "Han Han",
-        "Mingyu Ma",
-        "Junhao Huang",
-        "Xiaotao Wang",
-        "Huicheng Jiang",
-        "Yuyang Hu",
-        "Xinyu Yang",
-        "Wanghan Xu",
-        "Yajie Yang",
-        "Zhecan Wang",
-        "Honglin Guo",
-        "Xiaoyu Xing",
-        "Xiaoqian Zhang",
-        "Yulun Zhu",
-        "Xiaoxi Li",
-        "Jiahang Lin",
-        "Shaofan Liu",
-        "Shihan Dou",
-        "Zhiheng Xi",
-        "Qi Zhang",
-        "Yu-Gang Jiang",
-        "See-Kiong Ng",
-        "Yang Zhang",
-        "Tat‐Seng Chua",
-        "Ji-Rong Wen",
-        "Zhicheng Dou"
-      ],
-      "abstract": "Rapid advances in cowork agents are shifting human-AI collaboration toward real-world automation, delivering software, designs, and other artifacts. However, such productivity work demands both high-quality delivery on complex productivity tasks and continued monitoring and decision-making over long horizons, a combination that remains an open challenge. We introduce CoworkOS, a general-purpose harness for long-horizon work that separates task strategy from execution management: the model decides actions, delegation, and acceptance, while the runtime maintains state and feedback. Its three-layer architecture enables direct execution or delegation to Subagents, synchronously or asynchronously, under stable responsibilities. Through a shared application layer, humans and agents inspect and revise the same evolving documents, presentations, CAD models, and Blender scenes, so human-in-the-loop participation can enter both through conversation and through direct modification of the work itself. To sustain continuity across agents and sessions, CoworkOS further introduces hierarchical workspaces and persistent semantic memory, so working files, key decisions, and long-running Job logs remain shareable, reusable, and resumable after interruption. Across 12 benchmarks and 6 categories of real-world applications, CoworkOS proves highly competitive with frontier agent applications such as Codex and DeepSeek Harness. As a sustained-work case study, CoworkOS uses GLM-5.3 as its backbone to conduct RSI-driven automated post-training on Qwen3.6-35B-A3B. Over five rounds, the model's average score across eight benchmarks rose from 33.19 to 42.95 (+9.76). Looking ahead, we believe CoworkOS opens a meaningful path toward general cowork-agent intelligence.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.03178",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225182846",
-      "source_url": "https://arxiv.org/abs/2611.03178",
-      "pdf_url": "https://arxiv.org/pdf/2611.03178",
-      "oa_status": "green",
-      "license": "cc-by-nc-sa",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.024200+00:00"
+      "discovered_at": "2026-11-29T06:31:37.435078+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.02433",
@@ -1984,7 +1946,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.919782+00:00"
+      "discovered_at": "2026-11-29T06:31:37.411069+00:00"
     },
     {
       "stable_id": "doi:10.1161/circ.154.suppl_1.6313",
@@ -2012,7 +1974,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.916914+00:00"
+      "discovered_at": "2026-11-29T06:31:37.406408+00:00"
     },
     {
       "stable_id": "arxiv:2611.31661",
@@ -2037,7 +1999,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-11-28T07:00:44.099943+00:00"
+      "discovered_at": "2026-11-29T06:31:37.630535+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.dibe.2026.101120",
@@ -2065,7 +2027,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-11-28T07:00:44.016407+00:00"
+      "discovered_at": "2026-11-29T06:31:37.526324+00:00"
     },
     {
       "stable_id": "arxiv:2611.05449",
@@ -2090,7 +2052,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:44.099614+00:00"
+      "discovered_at": "2026-11-29T06:31:37.630149+00:00"
     },
     {
       "stable_id": "arxiv:2611.22903",
@@ -2115,7 +2077,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-11-28T07:00:44.100232+00:00"
+      "discovered_at": "2026-11-29T06:31:37.630871+00:00"
     },
     {
       "stable_id": "doi:10.29227/im-2026-02-01-085",
@@ -2144,37 +2106,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:44.010543+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.02300",
-      "title": "Trustworthy Execution of Industrial Agents",
-      "authors": [
-        "Zhongjie Wang",
-        "Mingyi Liu",
-        "Xiang He",
-        "Xiao Wang",
-        "Shuang Yu",
-        "Kai Wang"
-      ],
-      "abstract": "Industrial agents increasingly modify persistent engineering objects rather than merely generate answers. Authentication and successful calls cannot establish whether intended changes occurred, evidence supports a conclusion, or historical results remain applicable. We present a framework for trustworthy industrial-agent execution within a single enterprise governance domain. Eight control domains assign responsibilities across authority, planning, composition, tool execution, actual effects, evidence, baseline and use governance, and recovery and evolution. A four-plane architecture and three control chains connect these responsibilities through typed objects and version-bound interfaces. The specification separates tool returns from actual engineering effects, evidence coverage from engineering judgment, and historical lifecycle state from current applicability. Multi-agent handoffs are an architectural extension examined through deterministic interface tests. Distinct prototypes examine selected mechanisms using conformance tests, ablations, uncertainty stress, CAD/CAE execution, and local persistence. An OpenFOAM fixture produces COMPLETE coverage with FAIL judgment; an expired-job case requires readmission despite completed computation. CAD and recovery counterexamples expose omitted mandatory checks, discarded negative facts, and inconsistent producer-consumer mappings. Targeted repairs support local regression conclusions. The reported 0/29 hazardous commits measure closed-set specification conformance, not a safety probability. We distinguish the complete framework, implemented paths, and empirical evidence, identifying check-inventory completeness and cross-module fact preservation as prerequisites for extending these results.",
-      "year": 2026,
-      "published_at": "2026-11-01",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.02300",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225155249",
-      "source_url": "https://arxiv.org/abs/2611.02300",
-      "pdf_url": "https://arxiv.org/pdf/2611.02300",
-      "oa_status": "green",
-      "license": "",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.023728+00:00"
+      "discovered_at": "2026-11-29T06:31:37.518967+00:00"
     },
     {
       "stable_id": "doi:10.1002/pat.70785",
@@ -2202,7 +2134,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.996014+00:00"
+      "discovered_at": "2026-11-29T06:31:37.501499+00:00"
     },
     {
       "stable_id": "doi:10.1007/s44443-026-01444-5",
@@ -2227,7 +2159,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.930416+00:00"
+      "discovered_at": "2026-11-29T06:31:37.423745+00:00"
     },
     {
       "stable_id": "arxiv:2611.11470",
@@ -2252,7 +2184,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.099441+00:00"
+      "discovered_at": "2026-11-29T06:31:37.629946+00:00"
     },
     {
       "stable_id": "arxiv:2611.33617",
@@ -2277,7 +2209,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.099298+00:00"
+      "discovered_at": "2026-11-29T06:31:37.629779+00:00"
     },
     {
       "stable_id": "arxiv:2611.22563",
@@ -2302,7 +2234,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.099802+00:00"
+      "discovered_at": "2026-11-29T06:31:37.630369+00:00"
     },
     {
       "stable_id": "doi:10.21037/qims-2026-1308",
@@ -2335,7 +2267,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.979393+00:00"
+      "discovered_at": "2026-11-29T06:31:37.481155+00:00"
     },
     {
       "stable_id": "arxiv:2611.32835",
@@ -2360,7 +2292,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:44.100092+00:00"
+      "discovered_at": "2026-11-29T06:31:37.630706+00:00"
     },
     {
       "stable_id": "doi:10.21037/jmai-2026-0142",
@@ -2392,7 +2324,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.977731+00:00"
+      "discovered_at": "2026-11-29T06:31:37.478803+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.joes.2026.100783",
@@ -2419,7 +2351,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-11-28T07:00:44.022490+00:00"
+      "discovered_at": "2026-11-29T06:31:37.534465+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.02127",
@@ -2448,7 +2380,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-11-28T07:00:43.942944+00:00"
+      "discovered_at": "2026-11-29T06:31:37.437518+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.01165",
@@ -2478,7 +2410,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-11-28T07:00:43.914572+00:00"
+      "discovered_at": "2026-11-29T06:31:37.403702+00:00"
     },
     {
       "stable_id": "doi:10.53022/oarjst.2026.18.1.0092",
@@ -2509,7 +2441,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-11-28T07:00:43.913188+00:00"
+      "discovered_at": "2026-11-29T06:31:37.402392+00:00"
     },
     {
       "stable_id": "doi:10.21474/ijar01/24413",
@@ -2538,59 +2470,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.990226+00:00"
-    },
-    {
-      "stable_id": "openalex:w7239685352",
-      "title": "Trustworthy Neuro-Symbolic Agents in Manufacturing: Bridging CAD and RAPID through Local LLMs and Multi-Agent Orchestration",
-      "authors": [
-        "Alessandro Venaruzzo",
-        "Matteo Cristani"
-      ],
-      "abstract": "The transition from engineering drawings to precise manufacturing recipes traditionally demands time-consuming manual intervention and specialized domain expertise.While Large Language Models (LLMs) offer compelling generative capabilities, ensuring accuracy, traceability, and determinism remains a paramount challenge in intelligent manufacturing.In this paper, we propose a framework for autonomous recipe synthesis based on an architecture governed by three core layers: a local LLM, Retrieval-Augmented Generation (RAG), and a Knowledge Graph (KGraph).The KGraph provides scaffolding for classification and decision-making, grounding the generative process in structural industrial realities.We present a conceptual architecture and validate it through a limited pilot implementation of a modular multi-agent orchestration encompassing metadata identification, batch comparison, historical retrieval, validation, and scratch generation for instances lacking prior transformation examples.We use the term multi-agent in the pragmatic sense of specialized agentic modules orchestrated sequentially, rather than in the classical sense of decentralized autonomous agents: each agent denotes a specialized functional module performing a well-defined transformation within the pipeline.Ultimately, we argue that orchestrating LLM flexibility, RAG contextual memory, and KGraph structural rigor provides a reliable paradigm for automated recipe synthesis in modern production scenarios, aligned with cyber-physical and digital twin paradigms.",
-      "year": 2026,
-      "published_at": "2026-10-30",
-      "venue": "CEUR Workshop Proceedings",
-      "doi": "",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7239685352",
-      "source_url": "https://ceur-ws.org/Vol-4307/paper27.pdf",
-      "pdf_url": "https://ceur-ws.org/Vol-4307/paper27.pdf",
-      "oa_status": "diamond",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.913436+00:00"
-    },
-    {
-      "stable_id": "doi:10.2991/978-2-38476-628-4_9",
-      "title": "Research on Blended Teaching Reform of Engineering Drawing Course Empowered by AI Application on the BOPPPS Model",
-      "authors": [
-        "Lei Gong",
-        "Zhu Han"
-      ],
-      "abstract": "With the rapid development of generative artificial intelligence technology, higher education is undergoing a profound transformation from the traditional “teacher-student” dual structure to a “teacher-AI-student” triadic structure. As a core course for logistics major, Engineering Drawing faces practical challenges such as insufficient student engagement due to the widespread use of AI tools. Based on the BOPPPS teaching model, this study takes the “Logistics Engineering CAD” course of the Logistics Management major at Shenzhen Technology University as an example, and constructs a blended teaching model with triadic collaboration among teachers, AI, and students. This paper elaborates on the role positioning and collaborative mechanisms of teachers, AI, and students in three stages—pre-class, in-class, and post-class—and demonstrates the implementation pathway of AI-empowered teaching through specific course chapters, providing a referable practical framework for the intelligent teaching reform of engineering practice-oriented courses.",
-      "year": 2026,
-      "published_at": "2026-10-30",
-      "venue": "Advances in Social Science, Education and Humanities Research/Advances in social science, education and humanities research",
-      "doi": "10.2991/978-2-38476-628-4_9",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7224188833",
-      "source_url": "https://doi.org/10.2991/978-2-38476-628-4_9",
-      "pdf_url": "https://www.atlantis-press.com/article/126028621.pdf",
-      "oa_status": "diamond",
-      "license": "cc-by-nc",
-      "suggested_category": "CAD Generation",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-11-28T07:00:43.994871+00:00"
+      "discovered_at": "2026-11-29T06:31:37.494856+00:00"
     }
   ]
 }
