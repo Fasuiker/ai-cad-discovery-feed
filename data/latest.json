@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-01T15:07:45.619656+00:00",
+  "generated_at": "2026-12-02T20:50:26.549639+00:00",
   "range": {
-    "from": "2026-11-02",
-    "to": "2026-12-01"
+    "from": "2026-11-03",
+    "to": "2026-12-02"
   },
-  "count": 99,
+  "count": 97,
   "source_health": {
     "arxiv": {
       "ok": true,
-      "count": 46,
-      "seconds": 1.91
+      "count": 43,
+      "seconds": 1.31
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 7.52
+      "seconds": 10.14
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 10.28
+      "seconds": 3.59
     },
     "upstream_awesome": {
       "ok": true,
       "count": 0,
-      "seconds": 0.72
+      "seconds": 0.64
     }
   },
   "public_profile": {
@@ -76,6 +76,97 @@
   },
   "candidates": [
     {
+      "stable_id": "doi:10.1093/ijpemst/afjag002",
+      "title": "CAD Shape Detailization of Conceptual-Design-Level Shapes",
+      "authors": [
+        "Gyeong Hun Lee",
+        "Byung Chul Kim"
+      ],
+      "abstract": "Abstract The importance of design automation in modern manufacturing continues to grow. However, transforming conceptual-design-level shapes into detailed-design-level shapes still relies heavily on expert knowledge and repetitive manual modeling. Although recent advances in generative artificial intelligence (AI) have enabled the automatic generation of conceptual-design-level 3D shapes, the generated shapes generally lack the engineering shape features required for practical manufacturing applications. This paper introduces CAD shape detailization, which is defined as the process of transforming a conceptual-design-level shape into a detailed-design-level shape by generating engineering shape features required for design and manufacturing. To address this problem, a mesh generative model adapted from MeshAnything V2 is proposed. The proposed method takes a point cloud sampled from a conceptual-design-level shape as a condition and trains a Transformer-based generative model to produce a detailed-design-level mesh. To train the proposed model, a paired dataset containing 12,500 conceptual-design-level and detailed-design-level CAD model pairs was constructed for five mechanical parts: Bracket, Bush, Shaft, Supporter, and Washer. Experimental results demonstrate that the proposed method successfully preserves the overall shape while generating engineering shape features such as slots, holes, and chamfers, thereby transforming conceptual-design-level shapes into detailed-design-level shapes. Furthermore, the model effectively learns the shape characteristics represented in the training dataset and generates detailed-design-level shapes for various mechanical parts. The proposed approach bridges the gap between AI-based conceptual design and CAD-based detailed design and provides a new direction for CAD design automation.",
+      "year": 2026,
+      "published_at": "2026-12-02",
+      "venue": "International Journal of Precision Engineering and Manufacturing-Smart Technology",
+      "doi": "10.1093/ijpemst/afjag002",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1093/ijpemst/afjag002",
+      "pdf_url": "https://academic.oup.com/ijpem-st/advance-article-pdf/doi/10.1093/ijpemst/afjag002/74302833/afjag002.pdf",
+      "oa_status": "open",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-02T20:50:26.486860+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.01955",
+      "title": "When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs",
+      "authors": [
+        "Ruochen Cui",
+        "Qianqian Xu",
+        "Shilong Bao",
+        "Boyu Han",
+        "Zhiyong Yang",
+        "Qingming Huang"
+      ],
+      "abstract": "One-Token Procedural Memory TokMem has recently emerged as a parameter-efficient paradigm for storing and reusing task-solving procedures in large language models (LLMs), where each procedure is encoded as a compact memory token. This paper investigates a more challenging scenario in which a LLM must reliably orchestrate a sequence of consecutive procedure recalls within a single generation. We identify a fundamental limitation of TokMem-style procedure chaining: while memory tokens provide explicit entry points to individual procedures, the transitions between procedures remain implicit. This overlooked handoff mechanism causes next-procedure selection to become increasingly fragile as procedural chains grow longer. To address this issue, we propose Transition-Aware Procedural Memory (TapMem), a lightweight framework that explicitly models inter-procedure handoffs. The key insight behind TapMem is to formulate each procedure transition as a boundary-conditioned selection problem. Since the next procedure should be selected only after the current procedure-guided span ends, TapMem first introduces Explicit Termination Signal, to make this completion boundary observable. Building on the resulting boundary representation, TapMem further incorporates a Transition-Conditioned Routing Adapter to generate a context-dependent correction over candidate memory-token logits. By intervening only at transition positions and only over memory-token logits, TapMem preserves the original full-vocabulary autoregressive generation process while improving the sparse procedural decisions required for reliable multi-step orchestration. Extensive experiments across diverse procedure-recall settings demonstrate that TapMem achieves promising performance.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.01955",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.01955v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01955v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-02T20:50:26.356263+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.02373",
+      "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler",
+      "authors": [
+        "Yuhang He",
+        "Chenyu Wu",
+        "Boyu Pan",
+        "Xiao Zhang",
+        "Dingzhou Cai",
+        "Fang Fang",
+        "Si Wu"
+      ],
+      "abstract": "A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path measure, a probability distribution over sequence spaces, and that the hippocampus constructs goal-directed episodes by solving a Schrödinger bridge problem under endpoint constraints. In this framework, present cues and terminal evidence modulate sequence generation through a continuation field that evaluates path reachability to target outcomes. We demonstrate that this computation is naturally realized by hippocampal circuit dynamics: recurrent relaxation computes the continuation field, dendritic gain modulates assembly transitions, and inhibitory competition governs event completion. Furthermore, offline replay supplies internal endpoint expectations, enabling contrastive calibration of boundary representations against waking experience. Across network simulations and large-scale hippocampal electrophysiological recordings (HC-3, HC-11, and DANDI 000978), our model recovers exact path laws, reveals reusable temporal structure, accurately predicts complete-event trajectories and durations under boundary conditioning, and accounts for experience-dependent shifts in sleep replay. This work unifies attractor dynamics with conditional generative modeling, providing a shared computational foundation for memory retrieval, prospective planning, and offline consolidation.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.02373",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.02373v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02373v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-02T20:50:26.355931+00:00"
+    },
+    {
       "stable_id": "arxiv:2611.40526",
       "title": "PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation",
       "authors": [
@@ -107,7 +198,41 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-01T15:07:45.507010+00:00"
+      "discovered_at": "2026-12-02T20:50:26.356951+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2611.40526",
+      "title": "PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation",
+      "authors": [
+        "Hui Deng",
+        "Sicheng He",
+        "Jintao Li",
+        "Chen Zhang",
+        "Peiji Li",
+        "Shui Yu",
+        "Yun Li"
+      ],
+      "abstract": "Large language models (LLMs) and agents can now generate CAD models from text descriptions and engineering drawings, making the assessment of their modeling capabilities increasingly important. Geometric similarity captures overall shape differences but reveals little about whether specific design requirements are met or where modeling errors arise. We introduce PySWBench, a native CAD benchmark for common mechanical parts, covering text-to-CAD, drawing-to-CAD, and within-family modification. Our data pipeline recovers modeling programs from SolidWorks parts and verifies the rebuilt models, while PySW provides tools for modeling and inspection. An evaluation agent combines programs, execution logs, and native models to check design requirements, assess six process dimensions, and trace error sources and their downstream effects. We evaluate seven LLMs on 150 parts and 40 modification tasks, alongside two models paired with two agent harnesses. All models achieve lower requirement satisfaction on drawings than on text, with requirement interpretation and dimension setting as shared weaknesses. Process analysis links some dimensional and contour errors to misunderstood requirements and shows how planning errors affect subsequent feature construction. Feedback-based revisions improve satisfaction, but gains depend on the model-harness pairing and can come with new errors. Against human annotations, our evaluator achieves accuracies of 99.35% and 93.67% on two test sets, with the lowest miss and false-alarm rates among the evaluated methods.",
+      "year": 2026,
+      "published_at": "2026-11-30",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.40526",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242006322",
+      "source_url": "https://arxiv.org/abs/2611.40526",
+      "pdf_url": "https://arxiv.org/pdf/2611.40526",
+      "oa_status": "green",
+      "license": "cc-by-nc-sa",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 text-to-cad",
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-02T20:50:26.370935+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842261",
@@ -139,35 +264,39 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.518956+00:00"
+      "discovered_at": "2026-12-02T20:50:26.371399+00:00"
     },
     {
-      "stable_id": "doi:10.21203/rs.3.rs-11759867/v1",
-      "title": "Decoding the Visual Logic of Girih Geometry through a Polygonal Framework",
+      "stable_id": "arxiv:2612.00173",
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
       "authors": [
-        "Aref Azizpour Shoubi",
-        "Ahad Nejad Ebrahimi"
+        "Zhaoyang Chu",
+        "Tianyi Zhao",
+        "Shuaiting Li",
+        "Peter O'Hearn",
+        "Mark Harman",
+        "Earl T. Barr",
+        "Federica Sarro",
+        "He Ye"
       ],
-      "abstract": "Geometric ornamentation (Girih) is a significant tradition in Islamic architectural heritage, yet a gap remains in computational methods that relate evidence from historical monuments to parametric design. This study examines the generative visual logic of Girih patterns through a unified angular equation, \\(\\:\\theta\\:\\left(P,F\\right)=F\\cdot\\:\\frac{{360}^{\\circ\\:}}{P}\\), applicable to 6-, 8-, 10-, and 12-pointed systems. Using the Ilkhanid Soltaniyeh Dome and its \\(\\:{4.8}^{2}\\)Archimedean tessellation as an empirical case, the framework translates vertex-based line alignment into a Grasshopper parametric definition. Angular precision, tessellation continuity, and boundary-integrity checks evaluate the generation of modular rosettes. The results indicate that the proposed procedure can support the systematic reconstruction of the examined Girih configurations. By connecting heritage documentation with an algorithmic workflow, the study offers a reproducible approach for analysing and digitally documenting selected historical Islamic geometric patterns.",
+      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
       "year": 2026,
       "published_at": "2026-11-30",
-      "venue": "Research Square",
-      "doi": "10.21203/rs.3.rs-11759867/v1",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7241646040",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-11759867/v1",
-      "pdf_url": "https://www.researchsquare.com/article/rs-11759867/latest.pdf",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.00173",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.00173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00173v1",
       "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "CAD Reconstruction & Reverse Engineering",
-      "matched_terms": [
-        "摘要命中 parametric design"
-      ],
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
       "source_names": [
-        "OpenAlex"
+        "arXiv"
       ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.597600+00:00"
+      "relevance_score": 6,
+      "discovered_at": "2026-12-02T20:50:26.356571+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842167",
@@ -198,7 +327,38 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.569345+00:00"
+      "discovered_at": "2026-12-02T20:50:26.439647+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2611.40080",
+      "title": "Closed-loop sweep planning for robotic 3D laser inspection with a generative defect model",
+      "authors": [
+        "Yue Cao",
+        "Ruo-Syuan Mei",
+        "Yujing Yang",
+        "Jeffrey A. Abell",
+        "Chenhui Shao"
+      ],
+      "abstract": "Robotic laser-line inspection cells check manufactured parts against their computer-aided design (CAD) models. They usually scan the entire part along a taught path, even though the cell only has to decide whether a defect is present and whether its size is within tolerance. This paper presents a closed-loop inspection method that scans only what this decision requires, so that the inspection time per part is shortened at a prescribed probability of a wrong decision. A generative defect model completes the partially scanned part into samples of the full defect field, which act as competing hypotheses about the defect. A planner then selects each next continuous sweep according to how quickly its predicted data would separate the current conclusion from these rivals. A calibrated stopping rule ends the inspection once the conclusion is confident. In a simulated robot-turntable cell, the method was correct in at least 96% of the inspections of every gear class and concluded faster than all alternatives on defective gears. On broken gears it needed 16 s on average, compared with 22 s for information-gain planning and 41-47 s for industrial raster and coarse-to-fine scans. Compared with industrial fixed scans, the shorter inspection time raises the throughput of the cell and thus lowers the inspection cost per part.",
+      "year": 2026,
+      "published_at": "2026-11-29",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.40080",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7241941590",
+      "source_url": "https://arxiv.org/abs/2611.40080",
+      "pdf_url": "https://arxiv.org/pdf/2611.40080",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-02T20:50:26.369561+00:00"
     },
     {
       "stable_id": "arxiv:2611.38444",
@@ -231,7 +391,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.507654+00:00"
+      "discovered_at": "2026-12-02T20:50:26.357814+00:00"
     },
     {
       "stable_id": "doi:10.32996/jcsts.2026.8.22",
@@ -258,7 +418,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.518008+00:00"
+      "discovered_at": "2026-12-02T20:50:26.370440+00:00"
     },
     {
       "stable_id": "arxiv:2611.37262",
@@ -279,8 +439,8 @@
       "doi": "",
       "arxiv_id": "2611.37262",
       "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.37262v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37262v1",
+      "source_url": "https://arxiv.org/abs/2611.37262v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.37262v2",
       "oa_status": "green",
       "license": "arXiv",
       "suggested_category": "LLM, VLM & CAD Agents",
@@ -293,7 +453,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-01T15:07:45.508170+00:00"
+      "discovered_at": "2026-12-02T20:50:26.358462+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.37262",
@@ -328,7 +488,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-01T15:07:45.514895+00:00"
+      "discovered_at": "2026-12-02T20:50:26.365962+00:00"
     },
     {
       "stable_id": "arxiv:2611.37350",
@@ -358,7 +518,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.507985+00:00"
+      "discovered_at": "2026-12-02T20:50:26.358218+00:00"
     },
     {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
@@ -387,7 +547,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.583661+00:00"
+      "discovered_at": "2026-12-02T20:50:26.458627+00:00"
     },
     {
       "stable_id": "arxiv:2611.33617",
@@ -419,7 +579,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.508512+00:00"
+      "discovered_at": "2026-12-02T20:50:26.358904+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.33617",
@@ -429,7 +589,6 @@
         "Lei Li",
         "Jiajun Sun",
         "Zitian Wang",
-        "Hua Zhang",
         "Peng Wu"
       ],
       "abstract": "Computer-aided design (CAD) provides the geometric foundation for rotors in fluid rotating machinery. However, creating models for different rotors requires different modeling processes, making it difficult to control geometry through design intent and reuse existing models. We introduce VaneCraft, an agent-driven framework for rotor generation, inverse recovery, and editing through a unified analytical representation. The agent interprets design requests and invokes geometric modeling operations. The representation defines geometric controls through meridional geometry and independent boundary angle laws. An anisotropic partial differential equation (PDE) maps these controls to the blade surfaces. Geometric parameter correction (GPC) uses a joint geometric encoder and a parameter decoder to refine controls initialized from rotor category and dimensions. Inverse recovery maps existing CAD to the same geometric controls for reconstruction and continued editing. Experiments demonstrate that VaneCraft supports anisotropy control and parameter editing and outperforms representative baselines in rotor CAD generation tasks. Project page is available on \\href{https://github.com/shenchen333/vanecraft}{GitHub}.",
@@ -452,7 +611,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.518184+00:00"
+      "discovered_at": "2026-12-02T20:50:26.369789+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -483,7 +642,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.522600+00:00"
+      "discovered_at": "2026-12-02T20:50:26.374583+00:00"
     },
     {
       "stable_id": "doi:10.18260/1-2--61327",
@@ -511,7 +670,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.515087+00:00"
+      "discovered_at": "2026-12-02T20:50:26.366208+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -544,7 +703,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.572829+00:00"
+      "discovered_at": "2026-12-02T20:50:26.444938+00:00"
     },
     {
       "stable_id": "arxiv:2611.31661",
@@ -575,7 +734,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.508870+00:00"
+      "discovered_at": "2026-12-02T20:50:26.359348+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31661",
@@ -606,7 +765,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.558758+00:00"
+      "discovered_at": "2026-12-02T20:50:26.426788+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -633,7 +792,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.568153+00:00"
+      "discovered_at": "2026-12-02T20:50:26.437529+00:00"
     },
     {
       "stable_id": "doi:10.1007/978-3-032-38186-6_44",
@@ -663,7 +822,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.509071+00:00"
+      "discovered_at": "2026-12-02T20:50:26.359619+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -694,7 +853,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.525245+00:00"
+      "discovered_at": "2026-12-02T20:50:26.382233+00:00"
     },
     {
       "stable_id": "arxiv:2611.28853",
@@ -724,7 +883,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.509391+00:00"
+      "discovered_at": "2026-12-02T20:50:26.360041+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -754,7 +913,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.587269+00:00"
+      "discovered_at": "2026-12-02T20:50:26.463958+00:00"
     },
     {
       "stable_id": "doi:10.3390/polym18222916",
@@ -784,7 +943,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.575328+00:00"
+      "discovered_at": "2026-12-02T20:50:26.448226+00:00"
     },
     {
       "stable_id": "doi:10.1038/s44334-026-00123-7",
@@ -819,7 +978,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.578423+00:00"
+      "discovered_at": "2026-12-02T20:50:26.451807+00:00"
     },
     {
       "stable_id": "doi:10.3390/jcm15229106",
@@ -851,7 +1010,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.570043+00:00"
+      "discovered_at": "2026-12-02T20:50:26.440590+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -876,7 +1035,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.515496+00:00"
+      "discovered_at": "2026-12-02T20:50:26.366749+00:00"
     },
     {
       "stable_id": "arxiv:2611.28197",
@@ -906,7 +1065,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.509684+00:00"
+      "discovered_at": "2026-12-02T20:50:26.360431+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28197",
@@ -936,7 +1095,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.590209+00:00"
+      "discovered_at": "2026-12-02T20:50:26.467653+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -964,7 +1123,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-01T15:07:45.587585+00:00"
+      "discovered_at": "2026-12-02T20:50:26.464267+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -991,7 +1150,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.521017+00:00"
+      "discovered_at": "2026-12-02T20:50:26.375948+00:00"
     },
     {
       "stable_id": "doi:10.3390/ijms272210399",
@@ -1017,7 +1176,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.522058+00:00"
+      "discovered_at": "2026-12-02T20:50:26.377449+00:00"
     },
     {
       "stable_id": "arxiv:2611.26003",
@@ -1047,7 +1206,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.509910+00:00"
+      "discovered_at": "2026-12-02T20:50:26.360714+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -1077,7 +1236,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.583036+00:00"
+      "discovered_at": "2026-12-02T20:50:26.457955+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -1110,7 +1269,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-01T15:07:45.539582+00:00"
+      "discovered_at": "2026-12-02T20:50:26.399693+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -1142,7 +1301,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.514709+00:00"
+      "discovered_at": "2026-12-02T20:50:26.365726+00:00"
     },
     {
       "stable_id": "arxiv:2611.24681",
@@ -1177,7 +1336,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.510317+00:00"
+      "discovered_at": "2026-12-02T20:50:26.361240+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -1212,7 +1371,32 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.519218+00:00"
+      "discovered_at": "2026-12-02T20:50:26.371753+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.24349933",
+      "title": "POWER IN THE NUMBERS: A Unified Identity, Intelligence and Lifecycle Infrastructure for Robotics and Advanced Manufacturing",
+      "authors": [
+        "Aaron Bailot"
+      ],
+      "abstract": "This article presents POWER IN THE NUMBERS (PITN), a unified identity, intelligence, and lifecycle infrastructure architecture for robotics and advanced manufacturing. It examines how persistent digital identity, blockchain-based Web3 namespaces, component traceability, industrial interoperability, capability representation, autonomous-agent governance, artificial intelligence, and circular lifecycle management can be brought together within a shared infrastructure. The research provides an integrated technical analysis of eleven PITN repositories covering the umbrella architecture and six connected initiatives: ROBOPARTS, ROBOTRONIC, ROBOTRAITS, ROBOAGENTIC, ROBOASI, and ROBORECYCLE. It examines their documented architecture, technical specifications, structured data, software artifacts, prototypes, and demonstrator materials to identify the relationships between physical components, digital identities, capabilities, robotic systems, intelligence, tasks, and applications. The article defines a research scope and documentary methodology, distinguishes conceptual specifications from implemented and demonstrated capabilities, and considers the potential role of persistent identity and blockchain-based namespace architecture in connecting information across manufacturing and robotics systems. It also discusses interoperability with existing enterprise and engineering environments, including ERP, PLM, MES, CAD, and product-data systems, without proposing their replacement. Particular attention is given to the information fragmentation associated with component identification, manufacturer part numbers, revisions, bills of materials, provenance, supplier records, and lifecycle information. The article considers how a shared identity foundation could improve information continuity, traceability, integration, and the economics of robotics manufacturing. It identifies technical validation requirements and limitations, including the distinction between demonstrator functionality and independently verified operational deployment. The research is an author-led documentary and architectural synthesis of PITN materials. Repository inventory figures are reported as an author-supplied snapshot and are not represented as an independently audited count. The article does not claim independent experimental validation, certification, or completed external peer review. It is published to support technical examination, discussion, reproducibility, and independent peer-to-peer review. Reserved DOI: https://doi.org/10.5281/zenodo.24349934 Author: Aaron BailotAffiliation: POWER IN THE NUMBERS (PITN)ORCID: https://orcid.org/0009-0006-2810-6829Source repositories: https://github.com/PITN374",
+      "year": 2026,
+      "published_at": "2026-11-18",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24349933",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7236248667",
+      "source_url": "https://doi.org/10.5281/zenodo.24349933",
+      "pdf_url": "https://zenodo.org/records/24349934/files/POWER%20IN%20THE%20NUMBERS_%20A%20Unified%20Identity,%20Intelligence%20and%20Lifecycle%20Infrastructure%20for%20Robotics%20and%20Advanced%20Manufacturing.pdf",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-02T20:50:26.443392+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -1242,7 +1426,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.524766+00:00"
+      "discovered_at": "2026-12-02T20:50:26.381398+00:00"
     },
     {
       "stable_id": "arxiv:2611.25228",
@@ -1297,7 +1481,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.510132+00:00"
+      "discovered_at": "2026-12-02T20:50:26.361004+00:00"
     },
     {
       "stable_id": "arxiv:2611.22903",
@@ -1328,7 +1512,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.510516+00:00"
+      "discovered_at": "2026-12-02T20:50:26.361503+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -1359,7 +1543,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.515970+00:00"
+      "discovered_at": "2026-12-02T20:50:26.367365+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -1389,7 +1573,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.532963+00:00"
+      "discovered_at": "2026-12-02T20:50:26.389875+00:00"
     },
     {
       "stable_id": "arxiv:2611.22563",
@@ -1422,7 +1606,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.510852+00:00"
+      "discovered_at": "2026-12-02T20:50:26.361929+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -1455,7 +1639,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.518463+00:00"
+      "discovered_at": "2026-12-02T20:50:26.370691+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -1485,7 +1669,34 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.516201+00:00"
+      "discovered_at": "2026-12-02T20:50:26.367667+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.24299329",
+      "title": "ROLE OF ARTIFICIAL INTELLIGENCE IN ASSISTING RADIOLOGISTS IN DETECTING LUNG NODULES: A RETROSPECTIVE COMPARATIVE DIAGNOSTIC ACCURACY STUDY AT A TERTIARY CARE HOSPITAL",
+      "authors": [
+        "Anjaly Jose Kuttikkat",
+        "Albert Jacob",
+        "Fiza Hamza"
+      ],
+      "abstract": "Background: Pulmonary nodules are common on chest computed tomography (CT), and small or subtle lesions may be missed because of reader variability and workload. Deep learning–based computer-aided detection (CAD) may assist radiologists, but its effect on detection, false-positive findings, reading time and reader agreement needs evaluation in routine tertiary care practice. The aim is to evaluate artificial intelligence (AI)–assisted radiologist interpretation of chest CT for pulmonary nodule detection and to compare it with conventional interpretation. Materials and Methods: This retrospective, single-centre, paired multi-reader diagnostic accuracy study, reported according to STARD, included 300 adult chest CT examinations performed between January 2025 and June 2026 in the Department of Radiodiagnosis of a tertiary care teaching hospital in India. Two radiologists read every examination twice, once conventionally and once with a deep learning CAD system, separated by a washout of at least four weeks. The reference standard was consensus review by two experienced thoracic radiologists. The primary outcome was nodule-level sensitivity. Secondary outcomes were patient-level sensitivity, specificity, positive and negative predictive values, accuracy, false-positive findings per examination, interpretation time and interobserver agreement (Cohen’s kappa). Paired comparisons used McNemar’s test and the paired t-test or Wilcoxon signed-rank test; p < 0.05 was considered significant. Results: (Illustrative placeholder values, to be replaced with verified study data before submission.) The 300 examinations included 180 nodule-positive examinations (60.0%) containing 280 reference nodules. AI assistance increased nodule-level sensitivity from 77.14% to 88.93% and patient-level sensitivity from 83.33% to 93.33%; the gain was largest for nodules smaller than 6 mm (66.4% to 83.6%). Patient-level specificity changed from 88.33% to 85.00%, accuracy from 85.33% to 90.00%, and false-positive findings per examination from 0.093 to 0.130. Mean interpretation time fell from 12.90 to 10.49 minutes (18.7% reduction), and Cohen’s kappa rose from 0.771 to 0.866. Conclusion: In this dataset, AI assistance improved nodule detection, particularly for small nodules, and was associated with shorter reading time and better interobserver agreement, at the cost of more false-positive findings. AI should be used as a supplementary tool under radiologist supervision, and prospective multicentre validation is needed",
+      "year": 2026,
+      "published_at": "2026-11-17",
+      "venue": "Advances in Clinical Medical Research",
+      "doi": "10.5281/zenodo.24299329",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7234866318",
+      "source_url": "https://doi.org/10.5281/zenodo.24299329",
+      "pdf_url": "https://zenodo.org/records/24299330/files/role-of-artificial-intelligence-in-assisting-radiologists-in-detecting-lung-nodules-a-retrospective-comparative-diagnostic-accuracy-study-at-a-tertiary-care-hospital-2a56be6119c5407384690232fa065c99.pdf",
+      "oa_status": "diamond",
+      "license": "cc-by",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-02T20:50:26.434027+00:00"
     },
     {
       "stable_id": "arxiv:2611.22565",
@@ -1515,7 +1726,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.510680+00:00"
+      "discovered_at": "2026-12-02T20:50:26.361719+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -1545,7 +1756,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.588446+00:00"
+      "discovered_at": "2026-12-02T20:50:26.465434+00:00"
     },
     {
       "stable_id": "arxiv:2611.20451",
@@ -1580,7 +1791,7 @@
         "arXiv"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-01T15:07:45.511249+00:00"
+      "discovered_at": "2026-12-02T20:50:26.362452+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.20451",
@@ -1615,7 +1826,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-01T15:07:45.516410+00:00"
+      "discovered_at": "2026-12-02T20:50:26.368163+00:00"
     },
     {
       "stable_id": "doi:10.20998/2313-8890.2026.10.19",
@@ -1643,7 +1854,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.525520+00:00"
+      "discovered_at": "2026-12-02T20:50:26.382598+00:00"
     },
     {
       "stable_id": "arxiv:2611.21707",
@@ -1670,7 +1881,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.511041+00:00"
+      "discovered_at": "2026-12-02T20:50:26.362175+00:00"
     },
     {
       "stable_id": "doi:10.55942/jeht.v2i2.2375",
@@ -1700,7 +1911,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.514497+00:00"
+      "discovered_at": "2026-12-02T20:50:26.365452+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31275",
@@ -1726,7 +1937,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-01T15:07:45.595833+00:00"
+      "discovered_at": "2026-12-02T20:50:26.477124+00:00"
     },
     {
       "stable_id": "doi:10.1080/20464177.2026.2763301",
@@ -1754,7 +1965,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.534147+00:00"
+      "discovered_at": "2026-12-02T20:50:26.391933+00:00"
     },
     {
       "stable_id": "doi:10.1002/jomd.70006",
@@ -1785,7 +1996,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.515764+00:00"
+      "discovered_at": "2026-12-02T20:50:26.367108+00:00"
     },
     {
       "stable_id": "doi:10.64898/2026.11.11.26367872",
@@ -1813,7 +2024,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.528087+00:00"
+      "discovered_at": "2026-12-02T20:50:26.385389+00:00"
     },
     {
       "stable_id": "arxiv:2611.16184",
@@ -1845,7 +2056,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.511470+00:00"
+      "discovered_at": "2026-12-02T20:50:26.362729+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.16184",
@@ -1877,7 +2088,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.516808+00:00"
+      "discovered_at": "2026-12-02T20:50:26.368579+00:00"
     },
     {
       "stable_id": "doi:10.3390/wevj17110593",
@@ -1904,7 +2115,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.588824+00:00"
+      "discovered_at": "2026-12-02T20:50:26.465981+00:00"
     },
     {
       "stable_id": "doi:10.54448/mdnt26s402",
@@ -1934,7 +2145,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.577012+00:00"
+      "discovered_at": "2026-12-02T20:50:26.450668+00:00"
     },
     {
       "stable_id": "arxiv:2611.15459",
@@ -1964,7 +2175,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.511684+00:00"
+      "discovered_at": "2026-12-02T20:50:26.363005+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23994986",
@@ -1995,7 +2206,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.531685+00:00"
+      "discovered_at": "2026-12-02T20:50:26.388486+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.rineng.2026.114086",
@@ -2015,16 +2226,15 @@
       "openalex_id": "https://openalex.org/W7225616538",
       "source_url": "https://doi.org/10.1016/j.rineng.2026.114086",
       "pdf_url": "",
-      "oa_status": "unknown",
-      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "oa_status": "gold",
+      "license": "cc-by-nc-nd",
       "suggested_category": "LLM, VLM & CAD Agents",
       "matched_terms": [],
       "source_names": [
-        "OpenAlex",
-        "Crossref"
+        "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.519470+00:00"
+      "discovered_at": "2026-12-02T20:50:26.372089+00:00"
     },
     {
       "stable_id": "doi:10.14797/mdcvj.1917",
@@ -2067,7 +2277,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.521211+00:00"
+      "discovered_at": "2026-12-02T20:50:26.376203+00:00"
     },
     {
       "stable_id": "doi:10.31083/rcm53475",
@@ -2103,7 +2313,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.570831+00:00"
+      "discovered_at": "2026-12-02T20:50:26.442262+00:00"
     },
     {
       "stable_id": "openalex:w7225934142",
@@ -2128,7 +2338,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-01T15:07:45.526643+00:00"
+      "discovered_at": "2026-12-02T20:50:26.379174+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3836073",
@@ -2162,7 +2372,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-01T15:07:45.515271+00:00"
+      "discovered_at": "2026-12-02T20:50:26.366457+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835182",
@@ -2194,7 +2404,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-01T15:07:45.517098+00:00"
+      "discovered_at": "2026-12-02T20:50:26.369000+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835531",
@@ -2226,7 +2436,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.524339+00:00"
+      "discovered_at": "2026-12-02T20:50:26.378590+00:00"
     },
     {
       "stable_id": "doi:10.66128/ijaiir202602.1",
@@ -2261,7 +2471,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.517437+00:00"
+      "discovered_at": "2026-12-02T20:50:26.369283+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jestch.2026.102594",
@@ -2290,38 +2500,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.540033+00:00"
-    },
-    {
-      "stable_id": "doi:10.1145/3842584",
-      "title": "TempFit: Panoptic Symbol Spotting via Template Fitting",
-      "authors": [
-        "Honghao Xu",
-        "Hao Wang",
-        "Xiang Liu",
-        "Juzhan Xu",
-        "Manfred Lau",
-        "Kai Xu",
-        "Ruizhen Hu"
-      ],
-      "abstract": "In this paper, we introduce TempFit, a novel approach for the problem of Panoptic Symbol Spotting on CAD drawings. Existing methods treat symbol spotting as a per-primitive classification or mask-prediction task, with no explicit constraint enforcing that the primitives assigned to one instance form a spatially connected group. As a result, predictions may erroneously merge primitives from distant symbols into a single instance or fragment a coherent symbol across multiple predictions. Motivated by the professional \"retrieve-and-transform\" CAD design workflow, we reformulate this task as a Template Fitting problem, where each foreground instance is detected by retrieving and aligning a canonical template from a library, enforcing structural completeness by construction. Building on this formulation, we present an autoregressive transformer that unifies template retrieval and pose prediction within a single end-to-end pipeline. The framework treats the template library as an explicit geometric memory, parsing background regions in parallel via learnable background tokens and synthesizing foreground instances autoregressively while attending to template-specific geometry at each step. Experiments on FloorplanCAD and our newly collected IndustryCAD dataset, a more challenging benchmark with complex industrial symbols, heavy occlusion, and wide scale variation, demonstrate state-of-the-art performance with particularly large gains on IndustryCAD. Project page: https://tempfit-project.github.io/.",
-      "year": 2026,
-      "published_at": "2026-11-09",
-      "venue": "ACM Transactions on Graphics",
-      "doi": "10.1145/3842584",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7221833664",
-      "source_url": "https://doi.org/10.1145/3842584",
-      "pdf_url": "",
-      "oa_status": "hybrid",
-      "license": "cc-by",
-      "suggested_category": "CAD Editing, Constraints & Verification",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.596024+00:00"
+      "discovered_at": "2026-12-02T20:50:26.400143+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842505",
@@ -2353,7 +2532,32 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.534681+00:00"
+      "discovered_at": "2026-12-02T20:50:26.392607+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.24089207",
+      "title": "Late Context Masking: Accuracy and Fidelity to Context-Aware Decoding",
+      "authors": [
+        "Hanyu Yang"
+      ],
+      "abstract": "Abstract Language models are often more likely to repeat what they memorized than to follow the text in their prompt. Context-aware decoding (CAD) is a common fix: it runs the model a second time without the context and pushes the prediction away from that run. We make the second run cheaper. The two runs share the model's lower layers, and only its last 16 layers, out of 32 to 48, are run again with the context hidden from them, a design we call the late fork. On MemoTrap, a benchmark that asks the model to end familiar quotes with new words, the late fork is 3.5 and 8.6 percentage points more accurate than CAD on Qwen3-4B-Base and Qwen3-8B-Base. The contrast weight sets how hard a decoder pushes away from the second run, and in this comparison both use 0.5, half the weight CAD's authors used on MemoTrap. When CAD's weight is instead tuned on a held-out development split, the 4B comparison is inconclusive. The two decoders choose different tokens: where CAD departs from greedy decoding, the late fork picks CAD's token only 43% and 62% of the time. On Mistral-7B the late fork is about as accurate as CAD, and on Yi-1.5-9B, where CAD adds only 2.5 points over greedy decoding, the late fork adds 4.5 more. On redefine-math it gives no gain over greedy decoding. We conclude that the late fork is a different decoder from CAD, and that its benefit depends on the task. Code and data The code, decision records and per-item outputs are in https://github.com/SeverinVisionary/late-context-masking at commit 35bbd0d. Disclosure The research questions, preregistrations and conclusions are the author's, and the author checked every result. Claude Opus 5.5 (Anthropic) wrote the experiment code and analysis. The author drafted this prose with AI assistance. Codex gpt-6-astra (OpenAI) reviewed the research plan and three of the later preregistrations, and ChatGPT reviewed the research plan and this draft. Experiments ran on one Colab A100 GPU. The author is responsible for the content.",
+      "year": 2026,
+      "published_at": "2026-11-09",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24089207",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7225611059",
+      "source_url": "https://doi.org/10.5281/zenodo.24089207",
+      "pdf_url": "https://zenodo.org/records/24089208/files/late-context-masking-paper.pdf",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-02T20:50:26.472325+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.13344",
@@ -2380,7 +2584,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-01T15:07:45.593230+00:00"
+      "discovered_at": "2026-12-02T20:50:26.473540+00:00"
     },
     {
       "stable_id": "arxiv:2611.11470",
@@ -2413,7 +2617,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-01T15:07:45.511863+00:00"
+      "discovered_at": "2026-12-02T20:50:26.363228+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.11470",
@@ -2446,7 +2650,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-01T15:07:45.516582+00:00"
+      "discovered_at": "2026-12-02T20:50:26.367891+00:00"
     },
     {
       "stable_id": "arxiv:2611.10653",
@@ -2473,7 +2677,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.512409+00:00"
+      "discovered_at": "2026-12-02T20:50:26.363948+00:00"
     },
     {
       "stable_id": "arxiv:2611.10798",
@@ -2503,7 +2707,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.512077+00:00"
+      "discovered_at": "2026-12-02T20:50:26.363514+00:00"
     },
     {
       "stable_id": "arxiv:2611.09401",
@@ -2538,7 +2742,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-01T15:07:45.512739+00:00"
+      "discovered_at": "2026-12-02T20:50:26.364380+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.09401",
@@ -2573,7 +2777,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-01T15:07:45.522386+00:00"
+      "discovered_at": "2026-12-02T20:50:26.375071+00:00"
     },
     {
       "stable_id": "arxiv:2611.10063",
@@ -2603,7 +2807,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.512947+00:00"
+      "discovered_at": "2026-12-02T20:50:26.364650+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.10063",
@@ -2633,40 +2837,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-01T15:07:45.529997+00:00"
-    },
-    {
-      "stable_id": "doi:10.2186/jpr.jpr_d_25_00232",
-      "title": "Comparison of the mechanical and bonding properties of vat photopolymerization resin and resin composite blocks",
-      "authors": [
-        "Jiaxu Chen",
-        "Ryuhei Kanda",
-        "Susumu Tsuda",
-        "Yoshiya Hashimoto",
-        "Yasuyuki Kobayashi",
-        "Koji Mitamura",
-        "Kosuke Kashiwagi"
-      ],
-      "abstract": "PURPOSE: This study compared the mechanical properties, wear behavior, and shear bond strength (SBS) of resin luting agents in additive-manufactured composite crown materials intended for definitive restorations with those of conventional computer-aided design/computer-aided manufacturing (CAD-CAM) hybrid composite resin (HCR) block materials. METHODS: Sprintray Ceramic Crown (SP) was used as the representative vat photopolymerization (VPP)-fabricated material based on additive manufacturing, whereas Shofu Block HC Hard II (HC) and Cerasmart Prime (CS) were selected as CAD-CAM HCR block materials. The mechanical properties were evaluated using three-point flexural strength and Vickers hardness tests. The wear behavior was examined via a reciprocating sliding test using an alumina ball antagonist. The SBS was measured between each material and various resin-luting agents. RESULTS: SP showed ~50-60% of the flexural strength and 30-40% of the Vickers hardness of HC and CS. Wear testing revealed that SP exhibited greater wear loss than those of CAD-CAM HCRs. The SBS values of SP with each resin cement were slightly lower than those of HC and CS under most conditions; however, all values exceeded 15 MPa, indicating a clinically acceptable bond strength. CONCLUSIONS: The VPP-fabricated definitive crown material (SP) demonstrated inferior mechanical properties and wear resistance compared to those of conventional CAD-CAM HCRs. However, the acceptable levels of bond strength were observed, highlighting the importance of careful case selection for definitive restorations.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "Journal of Prosthodontic Research",
-      "doi": "10.2186/jpr.jpr_d_25_00232",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7124131872",
-      "source_url": "https://doi.org/10.2186/jpr.jpr_d_25_00232",
-      "pdf_url": "https://www.jstage.jst.go.jp/article/jpr/advpub/0/advpub_JPR_D_25_00232/_pdf",
-      "oa_status": "hybrid",
-      "license": "cc-by-nc",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.597219+00:00"
+      "discovered_at": "2026-12-02T20:50:26.385663+00:00"
     },
     {
       "stable_id": "doi:10.20517/2574-1209.2026.55",
@@ -2699,7 +2870,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.522795+00:00"
+      "discovered_at": "2026-12-02T20:50:26.377881+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23969385",
@@ -2726,7 +2897,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.578156+00:00"
+      "discovered_at": "2026-12-02T20:50:26.453011+00:00"
     },
     {
       "stable_id": "doi:10.3390/electronics15215130",
@@ -2754,7 +2925,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.534462+00:00"
+      "discovered_at": "2026-12-02T20:50:26.393107+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jmapro.2026.10.071",
@@ -2783,7 +2954,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.532725+00:00"
+      "discovered_at": "2026-12-02T20:50:26.391266+00:00"
     },
     {
       "stable_id": "doi:10.1007/s11886-026-02443-8",
@@ -2810,7 +2981,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.563527+00:00"
+      "discovered_at": "2026-12-02T20:50:26.432444+00:00"
     },
     {
       "stable_id": "arxiv:2611.05449",
@@ -2839,7 +3010,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.513348+00:00"
+      "discovered_at": "2026-12-02T20:50:26.365180+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.05449",
@@ -2868,7 +3039,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.518772+00:00"
+      "discovered_at": "2026-12-02T20:50:26.371166+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.05758",
@@ -2900,283 +3071,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-01T15:07:45.593575+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.02659",
-      "title": "Parametric CAD Bench v3: Evaluating Agentic Parametric CAD Authoring from Text and Engineering Drawings",
-      "authors": [
-        "Mei Chen",
-        "Yu Xia",
-        "Haipeng Mao"
-      ],
-      "abstract": "Producing an executable CAD script is not sufficient to establish that an agent has satisfied an engineering design request. Evaluation must also consider the resulting geometry, specified dimensions, and native CAD modeling history. We present Parametric CAD Bench v3, a 100-task benchmark comprising 30 text-to-CAD creation tasks, 30 text-to-CAD create-and-edit tasks, and 40 tasks that reconstruct mechanical parts from engineering drawings. Agents operate in a pinned FreeCAD environment and submit native CAD artifacts to a separate programmatic verifier. The primary metric is mean continuous task reward, combining geometry similarity and specification consistency rather than binary task success. A September 24, 2026 snapshot covers 13 model-agent systems; Claude Code with Claude Opus 5.5 achieves the highest overall point estimate, 61.03%, and an image-to-CAD mean reward of 84.66%. These measurements describe complete systems, not isolated model capabilities. We release versioned tasks, evaluation configurations, and inspectable result artifacts.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.02659",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.02659v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.02659v1",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 text-to-cad",
-        "摘要命中 image-to-cad",
-        "标题命中 parametric CAD"
-      ],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.513930+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.02659",
-      "title": "Parametric CAD Bench v3: Evaluating Agentic Parametric CAD Authoring from Text and Engineering Drawings",
-      "authors": [
-        "Mei Chen",
-        "Yu Xia",
-        "Haipeng Mao"
-      ],
-      "abstract": "Producing an executable CAD script is not sufficient to establish that an agent has satisfied an engineering design request. Evaluation must also consider the resulting geometry, specified dimensions, and native CAD modeling history. We present Parametric CAD Bench v3, a 100-task benchmark comprising 30 text-to-CAD creation tasks, 30 text-to-CAD create-and-edit tasks, and 40 tasks that reconstruct mechanical parts from engineering drawings. Agents operate in a pinned FreeCAD environment and submit native CAD artifacts to a separate programmatic verifier. The primary metric is mean continuous task reward, combining geometry similarity and specification consistency rather than binary task success. A September 24, 2026 snapshot covers 13 model-agent systems; Claude Code with Claude Opus 5.5 achieves the highest overall point estimate, 61.03%, and an image-to-CAD mean reward of 84.66%. These measurements describe complete systems, not isolated model capabilities. We release versioned tasks, evaluation configurations, and inspectable result artifacts.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.02659",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225158291",
-      "source_url": "https://arxiv.org/abs/2611.02659",
-      "pdf_url": "https://arxiv.org/pdf/2611.02659",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 text-to-cad",
-        "摘要命中 image-to-cad",
-        "标题命中 parametric CAD"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 12,
-      "discovered_at": "2026-12-01T15:07:45.580290+00:00"
-    },
-    {
-      "stable_id": "doi:10.1007/s44275-026-00056-5",
-      "title": "Physics-aware calibration neural network for automated TCAD-to-experiment modeling of carbon nanotube field-effect transistors",
-      "authors": [
-        "Yan Bai",
-        "Haoyang Lu",
-        "Ruhai Liu",
-        "Jiahao Chen",
-        "Xiaolu Xia",
-        "Yifu Sun",
-        "Zhanqi Li",
-        "Shengman Li",
-        "Libin Liu",
-        "Maguang Zhu"
-      ],
-      "abstract": "Low-dimensional semiconductor devices, including carbon nanotube field-effect transistors (CNT-FETs), require efficient calibration methods to reconcile numerical simulations with experimentally measured electrical characteristics. Conventional manual calibration is time-consuming, while purely data-driven surrogate models may provide limited physical interpretability and reduced reliability when applied to device geometries outside the training domain. In this work, we propose a physics-aware calibration neural network (PACNN) for supervised technology computer-aided design (TCAD)-to-experiment calibration of CNT-FET transfer and output characteristics. PACNN uses current–voltage curves generated by a two-dimensional intrinsic silicon TCAD model as a stable numerical reference. The architecture combines an anchor-preserving physical-affine module, which accounts for global variations in voltage alignment, current amplitude, slope, and extracted electrical parameters, with family-specific bounded residual modules that correct the remaining local discrepancies. Transfer characteristics are processed in the signed logarithmic current domain, whereas output characteristics are calibrated in the normalized linear current domain using separate amplitude and low-rank shape corrections. Model training incorporates curve-fitting, curve-level R 2, slope consistency, device parameter, residual, and regularization objectives. Channel-length generalization was evaluated through out-of-distribution (OOD) extrapolation to $${L}_\\mathrm{ch}$$ L ch = 4.5 μm and 5.0 μm. PACNN achieved macro-averaged curve-wise R 2 values of 0.947 4 and 0.876 0 for the transfer and output characteristics, respectively, with corresponding pooled pointwise R 2 values of 0.962 7 and 0.996 2. The predicted curves also preserved key electrical parameters, yielding a balanced physical consistency index of 0.918 3. These results indicate that PACNN provides an accurate and physically constrained framework for automated TCAD-to-experiment calibration of CNT-FET characteristics.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "Moore and More",
-      "doi": "10.1007/s44275-026-00056-5",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225127455",
-      "source_url": "https://doi.org/10.1007/s44275-026-00056-5",
-      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44275-026-00056-5.pdf",
-      "oa_status": "diamond",
-      "license": "cc-by",
-      "suggested_category": "CAD Generation",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-01T15:07:45.535299+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.02540",
-      "title": "PixelBench: Can LLMs Understand and Generate Images Pixel by Pixel?",
-      "authors": [
-        "Haoquan Zhang",
-        "Feiyang Liu",
-        "Juanxi Tian",
-        "Wanhua Li",
-        "Haodong Duan",
-        "Weiyang Liu"
-      ],
-      "abstract": "Large language models (LLMs) can generate visual assets through text-based formats such as SVG and CAD, but these symbolic representations describe images using high-level primitives rather than explicit raster values. We ask whether LLMs can instead generate pixel images directly through their existing vocabulary, without a learned image tokenizer or decoder. We introduce PixelBench, a benchmark for text-to-pixel (T2P) and image-to-pixel (I2P) generation across multiple resolutions, together with a complementary pixel-understanding evaluation. Models generate an RGB color palette followed by a grid of indices specifying the palette color of each output pixel. In T2P, the strongest models produce recognizable images directly from text. In I2P, the strongest models outperform palette-matched downsampling and specialized pixelization algorithms at low resolutions. Pixel-understanding performance correlates strongly with generation performance. A resolution-scaling study shows that pixel-generation performance often improves initially before declining at high resolutions. Finally, we introduce Pixel Reconstruction Tuning (PRT), which augments visual instruction tuning with caption-palette-grid trajectories. We post-train Molmo2-4B from its pretraining checkpoint by mixing general instruction data with our curated PRT data, improving performance across 16 visual-centric benchmarks, indicating that explicit pixel reconstruction can provide useful auxiliary supervision.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.02540",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.02540v2",
-      "pdf_url": "https://arxiv.org/pdf/2611.02540v2",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.514118+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.03178",
-      "title": "CoworkOS:Scaling Agent Coworkers for Real-world Automation",
-      "authors": [
-        "Jiajie Jin",
-        "Guanting Dong",
-        "Chengjun Pan",
-        "Xin Deng",
-        "Zhuohui Sheng",
-        "Guoqiang Wang",
-        "Tao Gui",
-        "Yutao Zhu",
-        "Yujia Chen",
-        "Shihong Yi",
-        "Binze Hu",
-        "Zhixiong Yang",
-        "Zhichao Sun",
-        "Rui Wang",
-        "Han Han",
-        "Mingyu Ma",
-        "Junhao Huang",
-        "Xiaotao Wang",
-        "Huicheng Jiang",
-        "Yuyang Hu",
-        "Xinyu Yang",
-        "Wanghan Xu",
-        "Yajie Yang",
-        "Zhecan Wang",
-        "Honglin Guo",
-        "Xiaoyu Xing",
-        "Xiaoqian Zhang",
-        "Yulun Zhu",
-        "Xiaoxi Li",
-        "Jiahang Lin",
-        "Shaofan Liu",
-        "Shihan Dou",
-        "Zhiheng Xi",
-        "Qi Zhang",
-        "Yu-Gang Jiang",
-        "See-Kiong Ng",
-        "Yang Zhang",
-        "Tat-Seng Chua",
-        "Ji-Rong Wen",
-        "Zhicheng Dou"
-      ],
-      "abstract": "Rapid advances in cowork agents are shifting human-AI collaboration toward real-world automation, delivering software, designs, and other artifacts. However, such productivity work demands both high-quality delivery on complex productivity tasks and continued monitoring and decision-making over long horizons, a combination that remains an open challenge. We introduce CoworkOS, a general-purpose harness for long-horizon work that separates task strategy from execution management: the model decides actions, delegation, and acceptance, while the runtime maintains state and feedback. Its three-layer architecture enables direct execution or delegation to Subagents, synchronously or asynchronously, under stable responsibilities. Through a shared application layer, humans and agents inspect and revise the same evolving documents, presentations, CAD models, and Blender scenes, so human-in-the-loop participation can enter both through conversation and through direct modification of the work itself. To sustain continuity across agents and sessions, CoworkOS further introduces hierarchical workspaces and persistent semantic memory, so working files, key decisions, and long-running Job logs remain shareable, reusable, and resumable after interruption. Across 12 benchmarks and 6 categories of real-world applications, CoworkOS proves highly competitive with frontier agent applications such as Codex and DeepSeek Harness. As a sustained-work case study, CoworkOS uses GLM-5.3 as its backbone to conduct RSI-driven automated post-training on Qwen3.6-35B-A3B. Over five rounds, the model's average score across eight benchmarks rose from 33.19 to 42.95 (+9.76). Looking ahead, we believe CoworkOS opens a meaningful path toward general cowork-agent intelligence.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.03178",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.03178v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.03178v1",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.513756+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.02433",
-      "title": "Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence",
-      "authors": [
-        "Alexander Valverde",
-        "Danny Xie-Li",
-        "Zhichao Wang",
-        "Marcos V. Conde"
-      ],
-      "abstract": "Engineering drawings specify mechanical parts through orthographic projections. Recognizing which part a drawing depicts underlies part search, design reuse, and digitization, yet no public benchmark measures whether vision models can do it. We introduce Blueprint2CAD, a benchmark for drawing-to-render correspondence: given an orthographic line drawing and a shaded render, usually from another viewpoint, decide whether they show the same part. Its data layer, BlueCAD-30K, applies an open drafting pipeline to 29,925 Zero-to-CAD models, adding view-aligned renders, clean and dimensioned drawings from six viewpoints, and surface-type metadata. Frozen encoders retrieve the matching part from a 10,000-model gallery with up to 65% Recall@1 when viewpoints are known but 43% when they are not, and the four encoders we test lie within six points of each other: viewpoint, not backbone, is the bottleneck. Six zero-shot vision-language models reach only 0.52-0.67 verification accuracy, with model-specific Yes/No biases that chain-of-thought shifts but does not remove; a quick LoRA fine-tuning on in-domain pairs improves verification accuracy by a few points but sharpens these biases and leaves the viewpoint failure intact.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.02433",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.02433v3",
-      "pdf_url": "https://arxiv.org/pdf/2611.02433v3",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.514294+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.02433",
-      "title": "Blueprint2CAD: Benchmarking Foundation Models on Engineering Drawing-to-CAD Render Correspondence",
-      "authors": [
-        "Alexander Valverde",
-        "Danny Xie-Li",
-        "Zhichao Wang",
-        "Marcos V. Conde"
-      ],
-      "abstract": "Engineering drawings specify mechanical parts through orthographic projections. Recognizing which part a drawing depicts underlies part search, design reuse, and digitization, yet no public benchmark measures whether vision models can do it. We introduce Blueprint2CAD, a benchmark for drawing-to-render correspondence: given an orthographic line drawing and a shaded render, usually from another viewpoint, decide whether they show the same part. Its data layer, BlueCAD-30K, applies an open drafting pipeline to 29,925 Zero-to-CAD models, adding view-aligned renders, clean and dimensioned drawings from six viewpoints, and surface-type metadata. Frozen encoders retrieve the matching part from a 10,000-model gallery with up to 65% Recall@1 when viewpoints are known but 43% when they are not, and the four encoders we test lie within six points of each other: viewpoint, not backbone, is the bottleneck. Six zero-shot vision-language models reach only 0.52-0.67 verification accuracy, with model-specific Yes/No biases that chain-of-thought shifts but does not remove; a quick LoRA fine-tuning on in-domain pairs improves verification accuracy by a few points but sharpens these biases and leaves the viewpoint failure intact.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.02433",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225152984",
-      "source_url": "https://arxiv.org/abs/2611.02433",
-      "pdf_url": "https://arxiv.org/pdf/2611.02433",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.520250+00:00"
-    },
-    {
-      "stable_id": "doi:10.1161/circ.154.suppl_1.6313",
-      "title": "Abstract 6313: Integration of Genomic and Lab Data with Dynamic EHR Modeling",
-      "authors": [
-        "Sarah Urbut",
-        "Giovanni Parmigiani",
-        "Alexander Gusev",
-        "Pradeep Natarajan"
-      ],
-      "abstract": "Background: Polygenic risk scores (PRS) for cardiovascular disease are almost always used as static covariates in proportional-hazards (PH) models - a single number, fixed for life. However, genetic effects on coronary artery disease (CAD) and other CV outcomes are non-stationary, rising and falling with age; when genetic risk inflects reshapes prevention timing and within-phenotype heterogeneity. We reshape Aladynoulli, an interpretable Bayesian generative model that simultaneously discovers latent disease structure and predicts individual trajectories from the longitudinal electronic health record (EHR) and genome, by allowing age-varying genetic effects (gamma_slope) to accommodate non-proportional hazards, and jointly integrating cardiometabolic-lab integration. Methods: We trained Aladynoulli on longitudinal records of 400,000 UK Biobank (UKB) and 53,000 Mass General Brigham (MGB) participants, jointly modeling 348 disease phecodes and 40 routine labs across ages 30-80. For each of 21 latent disease signatures we learned a level (gamma_level) and age-velocity (gamma_slope) coefficient on each of 36 PRS, letting effects evolve with age. Prospective 1-year prediction used leave-one-batch-out cross-validation (40 batches; disjoint train/test), benchmarked against the no-slope model on identical folds. Results: gamma_slope captured non-proportional hazards in 9/10 CV disease-PRS pairs. For CAD, the observed Q4-vs-Q1 PRS hazard ratio fell from 7.1 at age 45 to 2.5 at age 70 (-0.18/yr); the slope model recovered this decline while the static model predicted a flat HR. The same age-attenuation held for atrial fibrillation (AF) and type 1 diabetes. The slope model improved 1-year prediction in 27/28 diseases (mean +0.10 AUC), with the largest CV gains (AUC, bootstrap 95% CI): ASCVD 0.925->0.980 (0.976-0.983), AF 0.907->0.985 (0.974-0.991), heart failure 0.886->0.980 (0.968-0.992), stroke 0.754->0.899 (0.858-0.936). Crucially, the same model is a discovery engine: it learned all 21 comorbidity signatures and their PRS drivers de novo, recovered established CAD, AF, and diabetes genetic associations, newly localized the age at which each genetic effect peaks, and the signatures replicated across UKB and MGB. Joint lab modeling in MGB further discovered cardiometabolic subtypes - LDL/cholesterol within the ischemic signature, glucose/HbA1c within the diabetes/hypertension signature. Conclusions: Modeling CV polygenic risk as time-varying rather than static lets a single interpretable model discover disease structure and predict individual trajectories at once - substantially improving 1-year prediction and recovering the age-attenuation that PH methods miss. Aladynoulli's interpretable structure allows it to uniquely capture the interaction between time and genomics unlike black-box EHR foundation models.",
-      "year": 2026,
-      "published_at": "2026-11-02",
-      "venue": "Circulation",
-      "doi": "10.1161/circ.154.suppl_1.6313",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225557971",
-      "source_url": "https://doi.org/10.1161/circ.154.suppl_1.6313",
-      "pdf_url": "",
-      "oa_status": "closed",
-      "license": "",
-      "suggested_category": "Datasets, Benchmarks & Evaluation",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-01T15:07:45.517744+00:00"
+      "discovered_at": "2026-12-02T20:50:26.474038+00:00"
     }
   ]
 }
