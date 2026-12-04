@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-02T20:50:26.549639+00:00",
+  "generated_at": "2026-12-04T00:29:59.110492+00:00",
   "range": {
-    "from": "2026-11-03",
-    "to": "2026-12-02"
+    "from": "2026-11-05",
+    "to": "2026-12-04"
   },
-  "count": 97,
+  "count": 99,
   "source_health": {
     "arxiv": {
       "ok": true,
-      "count": 43,
-      "seconds": 1.31
+      "count": 45,
+      "seconds": 1.81
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 10.14
+      "seconds": 7.17
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 3.59
+      "seconds": 5.17
     },
     "upstream_awesome": {
       "ok": true,
-      "count": 0,
+      "count": 3,
       "seconds": 0.64
     }
   },
@@ -76,6 +76,95 @@
   },
   "candidates": [
     {
+      "stable_id": "doi:10.1108/978-1-80791-898-920261017",
+      "title": "How agentic AI reshapes the engineering industry",
+      "authors": [
+        "Michael Rustell"
+      ],
+      "abstract": "This chapter argues that agentic artificial intelligence (AI) will restructure the engineering industry more than computer-aided design (CAD) or building information modelling (BIM) did and that the change is one of business model rather than technology alone. It traces how the junior-heavy consultancy pyramid inverts into a smaller, more senior diamond, how AI compresses the routine middle of the engineering services market while value concentrates at the extremes of deep expertise and tacit local knowledge, and how agent-coordinated design-build dissolves the boundary between design and construction. It introduces generative engineering as reasoning-driven design exploration, surveys digital twins, autonomous construction and the data moat that structured engineering records create. It also names the brakes on disruption: regulatory bottlenecks, embedded procurement relationships and professional conservatism. Readers will come away able to locate their own role on the changing distribution and to see why judgement and accountability, not billable hours, become the durable source of value.",
+      "year": 2026,
+      "published_at": "2026-12-04",
+      "venue": "Generative Engineering",
+      "doi": "10.1108/978-1-80791-898-920261017",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1108/978-1-80791-898-920261017",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-04T00:29:59.033210+00:00"
+    },
+    {
+      "stable_id": "doi:10.21203/rs.3.rs-11695938/v1",
+      "title": "Generative Reconstruction of Heritage Textiles via Hierarchical Semantic Regulation of Geometric Topology",
+      "authors": [
+        "Lehan Wang",
+        "Yaxin Li",
+        "Wendong Li"
+      ],
+      "abstract": "Abstract The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "",
+      "doi": "10.21203/rs.3.rs-11695938/v1",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-11695938/v1",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-04T00:29:59.038938+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.03899",
+      "title": "BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation",
+      "authors": [
+        "Ka-Hei Hui",
+        "Vikas Thamizharasan",
+        "Pradeep Kumar Jayaraman",
+        "Xiang Xu"
+      ],
+      "abstract": "Boundary representations (B-Reps) are fundamental to computer-aided design (CAD), as they encode editable parametric surfaces together with the precise topological structure required by downstream engineering workflows. In contrast, modern 3D generative models produce meshes or implicit fields, leaving a gap between high-quality geometry synthesis and CAD-native representations. Existing reconstruction pipelines treat B-Rep recovery as deterministic segmentation and fitting on discrete samples, despite the inherent ambiguity of CAD-style face decompositions, often resulting in unstable topology recovery. We introduce BRepFacetGen, a generative framework that formulates CAD structure inference as a latent variable problem conditioned on geometry representing continuous surfaces. Our representation couples a pretrained geometry latent set with a geometry-conditioned label latent space that models multiple plausible dense surface segmentations, naturally handling permutation ambiguity and structural non-uniqueness. Joint decoding yields a faceted mesh where each segment maps to a B-Rep face that can be recovered by surface fitting and topology reconstruction. Experiments show improved segmentation and more reliable downstream B-Rep recovery, as well as strong performance in image-conditioned and point-conditioned B-Rep generation.",
+      "year": 2026,
+      "published_at": "2026-12-02",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.03899",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.03899v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03899v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Reconstruction & Reverse Engineering",
+      "matched_terms": [
+        "标题命中 b-rep",
+        "摘要命中 boundary representation",
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 13,
+      "discovered_at": "2026-12-04T00:29:58.912370+00:00"
+    },
+    {
       "stable_id": "doi:10.1093/ijpemst/afjag002",
       "title": "CAD Shape Detailization of Conceptual-Design-Level Shapes",
       "authors": [
@@ -88,18 +177,80 @@
       "venue": "International Journal of Precision Engineering and Manufacturing-Smart Technology",
       "doi": "10.1093/ijpemst/afjag002",
       "arxiv_id": "",
-      "openalex_id": "",
+      "openalex_id": "https://openalex.org/W7242227406",
       "source_url": "https://doi.org/10.1093/ijpemst/afjag002",
       "pdf_url": "https://academic.oup.com/ijpem-st/advance-article-pdf/doi/10.1093/ijpemst/afjag002/74302833/afjag002.pdf",
-      "oa_status": "open",
+      "oa_status": "hybrid",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "suggested_category": "Datasets, Benchmarks & Evaluation",
       "matched_terms": [],
       "source_names": [
+        "OpenAlex",
         "Crossref"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.486860+00:00"
+      "discovered_at": "2026-12-04T00:29:58.923293+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.02631",
+      "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+      "authors": [
+        "Mohammed Musthafa Rafi",
+        "Aditya Balu",
+        "Adarsh Krishnamurthy"
+      ],
+      "abstract": "Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. These errors can be made worse by self-correction loops, in which a vision-language model (VLM) inspects a render of the generated part and revises the program. We therefore present VISTA-CAD, a system in which a VLM proposes edits to a CAD program but does not evaluate them. VISTA-CAD first generates an initial program by identifying the components of the reference part, describing the part in an intermediate representation with symbolic dimensions, and compiling it into an editable CAD program. The initial program is then refined in an iterative loop, in which a VLM proposes edits after comparing renders of the generated and reference parts from fixed camera views. The edits are evaluated by a deterministic judge, which computes a per-view score of the agreement in silhouette, edges, and appearance between the edited part and the reference. An edit is accepted only if the average score over the views improves and no view's score decreases by more than a user-defined tolerance. Programs from other generators can also be refined in this loop if their output can be rendered. We test VISTA-CAD on the NopSCADlib and ABC benchmarks in OpenSCAD and on the BenchCAD Vision2Code benchmark in CadQuery. On these benchmarks, VISTA-CAD reaches a higher voxel intersection over union (IoU) with the reference part than one-shot LLM generation, although on ABC the initial programs already reach this higher IoU. Refinement reaches the highest IoU with the average score as the acceptance criterion and the lowest with a VLM verdict, to which the per-view tolerance cannot be applied. On BenchCAD, where programs are generated from four views of a part, the IoU of VISTA-CAD from a single view is not significantly lower than from all four.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.02631",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.02631v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02631v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 cad program",
+        "标题命中 parametric CAD"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-04T00:29:58.912819+00:00"
+    },
+    {
+      "stable_id": "openalex:w7242346362",
+      "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+      "authors": [
+        "Mohammed Musthafa Rafi",
+        "Aditya Balu",
+        "Adarsh Krishnamurthy"
+      ],
+      "abstract": "Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. These errors can be made worse by self-correction loops, in which a vision-language model (VLM) inspects a render of the generated part and revises the program. We therefore present VISTA-CAD, a system in which a VLM proposes edits to a CAD program but does not evaluate them. VISTA-CAD first generates an initial program by identifying the components of the reference part, describing the part in an intermediate representation with symbolic dimensions, and compiling it into an editable CAD program. The initial program is then refined in an iterative loop, in which a VLM proposes edits after comparing renders of the generated and reference parts from fixed camera views. The edits are evaluated by a deterministic judge, which computes a per-view score of the agreement in silhouette, edges, and appearance between the edited part and the reference. An edit is accepted only if the average score over the views improves and no view's score decreases by more than a user-defined tolerance. Programs from other generators can also be refined in this loop if their output can be rendered. We test VISTA-CAD on the NopSCADlib and ABC benchmarks in OpenSCAD and on the BenchCAD Vision2Code benchmark in CadQuery. On these benchmarks, VISTA-CAD reaches a higher voxel intersection over union (IoU) with the reference part than one-shot LLM generation, although on ABC the initial programs already reach this higher IoU. Refinement reaches the highest IoU with the average score as the acceptance criterion and the lowest with a VLM verdict, to which the per-view tolerance cannot be applied. On BenchCAD, where programs are generated from four views of a part, the IoU of VISTA-CAD from a single view is not significantly lower than from all four.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242346362",
+      "source_url": "https://arxiv.org/abs/2612.02631",
+      "pdf_url": "https://arxiv.org/pdf/2612.02631",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 cad program",
+        "标题命中 parametric CAD"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-04T00:29:58.926066+00:00"
     },
     {
       "stable_id": "arxiv:2612.01955",
@@ -131,7 +282,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.356263+00:00"
+      "discovered_at": "2026-12-04T00:29:58.913458+00:00"
     },
     {
       "stable_id": "arxiv:2612.02373",
@@ -164,7 +315,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.355931+00:00"
+      "discovered_at": "2026-12-04T00:29:58.913133+00:00"
     },
     {
       "stable_id": "arxiv:2611.40526",
@@ -198,7 +349,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-02T20:50:26.356951+00:00"
+      "discovered_at": "2026-12-04T00:29:58.914101+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40526",
@@ -232,7 +383,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-02T20:50:26.370935+00:00"
+      "discovered_at": "2026-12-04T00:29:58.927960+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842261",
@@ -264,7 +415,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.371399+00:00"
+      "discovered_at": "2026-12-04T00:29:58.928420+00:00"
     },
     {
       "stable_id": "arxiv:2612.00173",
@@ -296,7 +447,39 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.356571+00:00"
+      "discovered_at": "2026-12-04T00:29:58.913731+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2612.00173",
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "authors": [
+        "Zhaoyang Chu",
+        "Tianyi Zhao",
+        "Shuaiting Li",
+        "Peter W. O’Hearn",
+        "Mark Harman",
+        "Earl T. Barr",
+        "Federica Sarro",
+        "He Ye"
+      ],
+      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+      "year": 2026,
+      "published_at": "2026-11-30",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.00173",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242030295",
+      "source_url": "https://arxiv.org/abs/2612.00173",
+      "pdf_url": "https://arxiv.org/pdf/2612.00173",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-04T00:29:59.022282+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842167",
@@ -327,7 +510,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.439647+00:00"
+      "discovered_at": "2026-12-04T00:29:58.995341+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40080",
@@ -358,7 +541,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.369561+00:00"
+      "discovered_at": "2026-12-04T00:29:58.926621+00:00"
     },
     {
       "stable_id": "arxiv:2611.38444",
@@ -391,7 +574,40 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.357814+00:00"
+      "discovered_at": "2026-12-04T00:29:58.914940+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2611.38444",
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "authors": [
+        "Sunqi Fan",
+        "Runqi Yin",
+        "Lingshan Chen",
+        "Zhiguang Liu",
+        "Yongming Rao",
+        "Qunce Xu",
+        "Shi-Min Hu"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD, a closed-loop agentic CAD modeling system whose action space consists of engineer-level workflows extracted from massive feature trees and assembly relations. We also introduce Workflow-CAD-Bench, a holistic Agentic CAD Modeling benchmark spanning text-to-part generation, CAD reconstruction from three-view drawings, and generation of complex, physically plausible and kinematically valid assemblies. Experiments show that Workflow-CAD outperforms existing agentic CAD modeling systems by a large margin. Especially on motion-aware assembly, Workflow-CAD improves pass@1 over CADDesigner by 22 percentage points. Beyond comparing Agentic CAD Modeling systems, Workflow-CAD-Bench also evaluates the underlying LLMs' ability to use tools and perform autonomous spatial modeling. Code and benchmark data are released at https://github.com/workflowcad/Workflow-CAD",
+      "year": 2026,
+      "published_at": "2026-11-28",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2611.38444",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242011752",
+      "source_url": "https://arxiv.org/abs/2611.38444",
+      "pdf_url": "https://arxiv.org/pdf/2611.38444",
+      "oa_status": "green",
+      "license": "cc-by-nc-sa",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 CAD reconstruction"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-04T00:29:58.928179+00:00"
     },
     {
       "stable_id": "doi:10.32996/jcsts.2026.8.22",
@@ -418,7 +634,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.370440+00:00"
+      "discovered_at": "2026-12-04T00:29:58.927290+00:00"
     },
     {
       "stable_id": "arxiv:2611.37262",
@@ -453,42 +669,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-02T20:50:26.358462+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.37262",
-      "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
-      "authors": [
-        "Junchao Li",
-        "Jinghang Wang",
-        "Yuchen Zhang",
-        "Yun Wu",
-        "Wai Yuet Chiu",
-        "Jinxin Wang",
-        "Mingkai Miao"
-      ],
-      "abstract": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes and random seeds into validated boundary-representation (B-Rep) parts, dimensioned drawings, structured annotations, and multi-part assemblies. This shared generative specification defines ground truth, controls geometric complexity and diversity, and enables deterministic replay and provenance tracing. Stage-wise validation checks verify geometric validity, task consistency, and assembly constraints. The framework rapidly generates feature-rich cases with higher average geometric complexity than the expert reference sample, without per-case expert design or LLM-generated reference answers. We construct benchmark covering 3D CAD reconstruction, annotation recovery, and assembly, with a deterministic offline evaluator requiring no LLM judges. Six LLM-based agents achieve overall scores of 0.293-0.727, revealing differences in model capabilities. On reconstruction tasks, synthetic and expert-designed cases yield similar overall mean scores and model performance trends. These results support low-cost, reproducible generation of CAD evaluation tasks with verifiable ground truth.",
-      "year": 2026,
-      "published_at": "2026-11-27",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.37262",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7241625324",
-      "source_url": "https://arxiv.org/abs/2611.37262",
-      "pdf_url": "https://arxiv.org/pdf/2611.37262",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 b-rep",
-        "摘要命中 computer-aided design",
-        "摘要命中 CAD reconstruction"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 10,
-      "discovered_at": "2026-12-02T20:50:26.365962+00:00"
+      "discovered_at": "2026-12-04T00:29:58.915626+00:00"
     },
     {
       "stable_id": "arxiv:2611.37350",
@@ -518,7 +699,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.358218+00:00"
+      "discovered_at": "2026-12-04T00:29:58.915377+00:00"
     },
     {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
@@ -547,7 +728,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.458627+00:00"
+      "discovered_at": "2026-12-04T00:29:59.014346+00:00"
     },
     {
       "stable_id": "arxiv:2611.33617",
@@ -579,7 +760,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.358904+00:00"
+      "discovered_at": "2026-12-04T00:29:58.916063+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.33617",
@@ -611,7 +792,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.369789+00:00"
+      "discovered_at": "2026-12-04T00:29:58.926839+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -630,8 +811,8 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7239439361",
       "source_url": "https://doi.org/10.1111/cgf.70660",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/cgf.70660",
-      "oa_status": "bronze",
+      "pdf_url": "",
+      "oa_status": "closed",
       "license": "",
       "suggested_category": "CAD Reconstruction & Reverse Engineering",
       "matched_terms": [
@@ -642,7 +823,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.374583+00:00"
+      "discovered_at": "2026-12-04T00:29:58.931359+00:00"
     },
     {
       "stable_id": "doi:10.18260/1-2--61327",
@@ -670,7 +851,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.366208+00:00"
+      "discovered_at": "2026-12-04T00:29:58.922790+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -703,7 +884,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.444938+00:00"
+      "discovered_at": "2026-12-04T00:29:59.000349+00:00"
     },
     {
       "stable_id": "arxiv:2611.31661",
@@ -734,7 +915,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.359348+00:00"
+      "discovered_at": "2026-12-04T00:29:58.916510+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31661",
@@ -765,7 +946,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.426788+00:00"
+      "discovered_at": "2026-12-04T00:29:58.982021+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -792,7 +973,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.437529+00:00"
+      "discovered_at": "2026-12-04T00:29:58.993643+00:00"
     },
     {
       "stable_id": "doi:10.1007/978-3-032-38186-6_44",
@@ -822,7 +1003,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.359619+00:00"
+      "discovered_at": "2026-12-04T00:29:58.916781+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -853,7 +1034,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.382233+00:00"
+      "discovered_at": "2026-12-04T00:29:58.939246+00:00"
     },
     {
       "stable_id": "arxiv:2611.28853",
@@ -883,7 +1064,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.360041+00:00"
+      "discovered_at": "2026-12-04T00:29:58.917187+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -913,7 +1094,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.463958+00:00"
+      "discovered_at": "2026-12-04T00:29:59.020075+00:00"
     },
     {
       "stable_id": "doi:10.3390/polym18222916",
@@ -943,7 +1124,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.448226+00:00"
+      "discovered_at": "2026-12-04T00:29:59.003328+00:00"
     },
     {
       "stable_id": "doi:10.1038/s44334-026-00123-7",
@@ -978,7 +1159,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.451807+00:00"
+      "discovered_at": "2026-12-04T00:29:59.006574+00:00"
     },
     {
       "stable_id": "doi:10.3390/jcm15229106",
@@ -1010,7 +1191,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.440590+00:00"
+      "discovered_at": "2026-12-04T00:29:58.996247+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -1026,8 +1207,8 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7237096070",
       "source_url": "https://doi.org/10.1002/9781394403257.ch7",
-      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394403257.ch7",
-      "oa_status": "bronze",
+      "pdf_url": "",
+      "oa_status": "closed",
       "license": "",
       "suggested_category": "Surveys & Roadmaps",
       "matched_terms": [],
@@ -1035,7 +1216,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.366749+00:00"
+      "discovered_at": "2026-12-04T00:29:58.923594+00:00"
     },
     {
       "stable_id": "arxiv:2611.28197",
@@ -1065,7 +1246,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.360431+00:00"
+      "discovered_at": "2026-12-04T00:29:58.917569+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28197",
@@ -1095,7 +1276,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.467653+00:00"
+      "discovered_at": "2026-12-04T00:29:59.024193+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -1123,7 +1304,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-02T20:50:26.464267+00:00"
+      "discovered_at": "2026-12-04T00:29:59.020371+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -1150,7 +1331,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.375948+00:00"
+      "discovered_at": "2026-12-04T00:29:58.933043+00:00"
     },
     {
       "stable_id": "doi:10.3390/ijms272210399",
@@ -1176,7 +1357,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.377449+00:00"
+      "discovered_at": "2026-12-04T00:29:58.934775+00:00"
     },
     {
       "stable_id": "arxiv:2611.26003",
@@ -1206,7 +1387,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.360714+00:00"
+      "discovered_at": "2026-12-04T00:29:58.917848+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -1236,7 +1417,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.457955+00:00"
+      "discovered_at": "2026-12-04T00:29:59.014022+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -1269,7 +1450,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-02T20:50:26.399693+00:00"
+      "discovered_at": "2026-12-04T00:29:58.955198+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -1301,7 +1482,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.365726+00:00"
+      "discovered_at": "2026-12-04T00:29:58.922546+00:00"
     },
     {
       "stable_id": "arxiv:2611.24681",
@@ -1336,7 +1517,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.361240+00:00"
+      "discovered_at": "2026-12-04T00:29:58.918365+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -1371,7 +1552,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.371753+00:00"
+      "discovered_at": "2026-12-04T00:29:58.928750+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24349933",
@@ -1396,7 +1577,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.443392+00:00"
+      "discovered_at": "2026-12-04T00:29:58.999026+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -1426,7 +1607,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.381398+00:00"
+      "discovered_at": "2026-12-04T00:29:58.938387+00:00"
     },
     {
       "stable_id": "arxiv:2611.25228",
@@ -1481,7 +1662,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.361004+00:00"
+      "discovered_at": "2026-12-04T00:29:58.918135+00:00"
     },
     {
       "stable_id": "arxiv:2611.22903",
@@ -1512,7 +1693,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.361503+00:00"
+      "discovered_at": "2026-12-04T00:29:58.918638+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -1543,7 +1724,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.367365+00:00"
+      "discovered_at": "2026-12-04T00:29:58.924194+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -1573,7 +1754,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.389875+00:00"
+      "discovered_at": "2026-12-04T00:29:58.946165+00:00"
     },
     {
       "stable_id": "arxiv:2611.22563",
@@ -1606,7 +1787,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.361929+00:00"
+      "discovered_at": "2026-12-04T00:29:58.919048+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -1639,7 +1820,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.370691+00:00"
+      "discovered_at": "2026-12-04T00:29:58.927726+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -1669,7 +1850,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.367667+00:00"
+      "discovered_at": "2026-12-04T00:29:58.924498+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24299329",
@@ -1696,7 +1877,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.434027+00:00"
+      "discovered_at": "2026-12-04T00:29:58.988995+00:00"
     },
     {
       "stable_id": "arxiv:2611.22565",
@@ -1726,7 +1907,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.361719+00:00"
+      "discovered_at": "2026-12-04T00:29:58.918847+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -1756,7 +1937,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.465434+00:00"
+      "discovered_at": "2026-12-04T00:29:59.021492+00:00"
     },
     {
       "stable_id": "arxiv:2611.20451",
@@ -1791,7 +1972,7 @@
         "arXiv"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-02T20:50:26.362452+00:00"
+      "discovered_at": "2026-12-04T00:29:58.919558+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.20451",
@@ -1826,7 +2007,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-02T20:50:26.368163+00:00"
+      "discovered_at": "2026-12-04T00:29:58.924977+00:00"
     },
     {
       "stable_id": "doi:10.20998/2313-8890.2026.10.19",
@@ -1854,7 +2035,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.382598+00:00"
+      "discovered_at": "2026-12-04T00:29:58.939602+00:00"
     },
     {
       "stable_id": "arxiv:2611.21707",
@@ -1881,7 +2062,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.362175+00:00"
+      "discovered_at": "2026-12-04T00:29:58.919282+00:00"
     },
     {
       "stable_id": "doi:10.55942/jeht.v2i2.2375",
@@ -1911,33 +2092,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.365452+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.31275",
-      "title": "Agentic Optimization: LLM Agents Select and Configure Algorithms for Engineering Design",
-      "authors": [
-        "Dominic Mashak",
-        "Jacob Schrum"
-      ],
-      "abstract": "Engineers solving new multi-objective design problems commonly commit to a multi-objective evolutionary algorithm (MOEA) before seeing a result. The best MOEA differs from benchmark to benchmark. We propose agentic optimization, placing an LLM agent outside the optimization loop, where it reads a natural-language problem description to configure and launch algorithms, drawing on parametric knowledge rather than on a performance history that a novel problem lacks. We compare five LLMs in a fixed harness on four engineering benchmarks and a real-world SARS-CoV-2 molecular docking task, using hypervolume (HV) and IGD+ with multiple comparison-corrected tests. Three models (GPT, DeepSeek, Qwen) dominate every baseline on combined HV and IGD+, and each is significantly better than the best baseline on at least one benchmark, sometimes by applying the same baseline algorithm they surpass, showing the importance of both algorithm configuration and selection. Agent behavior is strongly model-dependent, but even the weakest agents dominate three of the four baselines overall.",
-      "year": 2026,
-      "published_at": "2026-11-15",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.31275",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7239839351",
-      "source_url": "https://arxiv.org/abs/2611.31275",
-      "pdf_url": "https://arxiv.org/pdf/2611.31275",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 5,
-      "discovered_at": "2026-12-02T20:50:26.477124+00:00"
+      "discovered_at": "2026-12-04T00:29:58.922262+00:00"
     },
     {
       "stable_id": "doi:10.1080/20464177.2026.2763301",
@@ -1965,7 +2120,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.391933+00:00"
+      "discovered_at": "2026-12-04T00:29:58.948343+00:00"
     },
     {
       "stable_id": "doi:10.1002/jomd.70006",
@@ -1996,7 +2151,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.367108+00:00"
+      "discovered_at": "2026-12-04T00:29:58.923942+00:00"
     },
     {
       "stable_id": "doi:10.64898/2026.11.11.26367872",
@@ -2024,7 +2179,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.385389+00:00"
+      "discovered_at": "2026-12-04T00:29:58.942139+00:00"
     },
     {
       "stable_id": "arxiv:2611.16184",
@@ -2056,7 +2211,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.362729+00:00"
+      "discovered_at": "2026-12-04T00:29:58.919826+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.16184",
@@ -2088,7 +2243,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.368579+00:00"
+      "discovered_at": "2026-12-04T00:29:58.925246+00:00"
     },
     {
       "stable_id": "doi:10.3390/wevj17110593",
@@ -2115,7 +2270,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.465981+00:00"
+      "discovered_at": "2026-12-04T00:29:59.022021+00:00"
     },
     {
       "stable_id": "doi:10.54448/mdnt26s402",
@@ -2145,7 +2300,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.450668+00:00"
+      "discovered_at": "2026-12-04T00:29:59.005548+00:00"
     },
     {
       "stable_id": "arxiv:2611.15459",
@@ -2175,7 +2330,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.363005+00:00"
+      "discovered_at": "2026-12-04T00:29:58.920094+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23994986",
@@ -2206,7 +2361,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.388486+00:00"
+      "discovered_at": "2026-12-04T00:29:58.945089+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.rineng.2026.114086",
@@ -2234,7 +2389,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.372089+00:00"
+      "discovered_at": "2026-12-04T00:29:58.929075+00:00"
     },
     {
       "stable_id": "doi:10.14797/mdcvj.1917",
@@ -2277,7 +2432,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.376203+00:00"
+      "discovered_at": "2026-12-04T00:29:58.933527+00:00"
     },
     {
       "stable_id": "doi:10.31083/rcm53475",
@@ -2313,7 +2468,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.442262+00:00"
+      "discovered_at": "2026-12-04T00:29:58.997895+00:00"
     },
     {
       "stable_id": "openalex:w7225934142",
@@ -2338,7 +2493,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-02T20:50:26.379174+00:00"
+      "discovered_at": "2026-12-04T00:29:58.937031+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3836073",
@@ -2372,7 +2527,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-02T20:50:26.366457+00:00"
+      "discovered_at": "2026-12-04T00:29:58.923020+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835182",
@@ -2404,7 +2559,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-02T20:50:26.369000+00:00"
+      "discovered_at": "2026-12-04T00:29:58.925802+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835531",
@@ -2436,7 +2591,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.378590+00:00"
+      "discovered_at": "2026-12-04T00:29:58.935420+00:00"
     },
     {
       "stable_id": "doi:10.66128/ijaiir202602.1",
@@ -2471,7 +2626,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.369283+00:00"
+      "discovered_at": "2026-12-04T00:29:58.926347+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jestch.2026.102594",
@@ -2500,7 +2655,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.400143+00:00"
+      "discovered_at": "2026-12-04T00:29:58.955611+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842505",
@@ -2532,7 +2687,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.392607+00:00"
+      "discovered_at": "2026-12-04T00:29:58.949004+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24089207",
@@ -2557,7 +2712,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.472325+00:00"
+      "discovered_at": "2026-12-04T00:29:59.029277+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.13344",
@@ -2584,7 +2739,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-02T20:50:26.473540+00:00"
+      "discovered_at": "2026-12-04T00:29:59.030525+00:00"
     },
     {
       "stable_id": "arxiv:2611.11470",
@@ -2617,7 +2772,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-02T20:50:26.363228+00:00"
+      "discovered_at": "2026-12-04T00:29:58.920310+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.11470",
@@ -2650,7 +2805,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-02T20:50:26.367891+00:00"
+      "discovered_at": "2026-12-04T00:29:58.924717+00:00"
     },
     {
       "stable_id": "arxiv:2611.10653",
@@ -2677,7 +2832,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.363948+00:00"
+      "discovered_at": "2026-12-04T00:29:58.921027+00:00"
     },
     {
       "stable_id": "arxiv:2611.10798",
@@ -2707,7 +2862,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.363514+00:00"
+      "discovered_at": "2026-12-04T00:29:58.920600+00:00"
     },
     {
       "stable_id": "arxiv:2611.09401",
@@ -2742,7 +2897,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-02T20:50:26.364380+00:00"
+      "discovered_at": "2026-12-04T00:29:58.921466+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.09401",
@@ -2777,7 +2932,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-02T20:50:26.375071+00:00"
+      "discovered_at": "2026-12-04T00:29:58.931753+00:00"
     },
     {
       "stable_id": "arxiv:2611.10063",
@@ -2807,7 +2962,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.364650+00:00"
+      "discovered_at": "2026-12-04T00:29:58.921723+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.10063",
@@ -2837,7 +2992,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-02T20:50:26.385663+00:00"
+      "discovered_at": "2026-12-04T00:29:58.942513+00:00"
     },
     {
       "stable_id": "doi:10.20517/2574-1209.2026.55",
@@ -2870,7 +3025,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.377881+00:00"
+      "discovered_at": "2026-12-04T00:29:58.935182+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23969385",
@@ -2897,7 +3052,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.453011+00:00"
+      "discovered_at": "2026-12-04T00:29:59.007391+00:00"
     },
     {
       "stable_id": "doi:10.3390/electronics15215130",
@@ -2925,7 +3080,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.393107+00:00"
+      "discovered_at": "2026-12-04T00:29:58.949450+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jmapro.2026.10.071",
@@ -2954,7 +3109,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-02T20:50:26.391266+00:00"
+      "discovered_at": "2026-12-04T00:29:58.946858+00:00"
     },
     {
       "stable_id": "doi:10.1007/s11886-026-02443-8",
@@ -2981,97 +3136,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-02T20:50:26.432444+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.05449",
-      "title": "SO(3)-Equivariant Learning on CAD Boundary Representations",
-      "authors": [
-        "Matteo Ballegeer",
-        "Dries F. Benoit"
-      ],
-      "abstract": "Learning on boundary representations (B-reps) requires robustness to the pose of a part, since CAD models are not stored in a canonical orientation. Existing B-rep networks either operate on world-frame coordinates and normals, and thus degrade under rotation, or encode each face in a local reference frame. Local frames yield invariance, but reduce inter-face messages to scalars and discard the relative orientation of adjacent faces. We propose SO3brep, an SO(3)-equivariant graph neural network on the B-rep face-adjacency graph. Node features are computed in local frames and mapped into a shared frame by Wigner D-matrices. Clebsch-Gordan tensor products couple these features with the directions between adjacent faces, so that relative orientation is preserved throughout message passing and the output remains SE(3)-invariant. Across three face-segmentation and two classification benchmarks with randomly rotated test parts, SO3brep achieves the highest accuracy among the compared B-rep networks and equivariant point cloud networks, with the fewest parameters. Its advantage is largest with few labeled parts, a setting typical of industrial CAD. Code is available at https://github.com/UGent-CVAMO/so3brep.",
-      "year": 2026,
-      "published_at": "2026-11-03",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.05449",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.05449v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.05449v1",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "CAD Representations & Understanding",
-      "matched_terms": [
-        "摘要命中 b-rep",
-        "标题命中 boundary representation"
-      ],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.365180+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.05449",
-      "title": "SO(3)-Equivariant Learning on CAD Boundary Representations",
-      "authors": [
-        "Matteo Ballegeer",
-        "Dries F. Benoit"
-      ],
-      "abstract": "Learning on boundary representations (B-reps) requires robustness to the pose of a part, since CAD models are not stored in a canonical orientation. Existing B-rep networks either operate on world-frame coordinates and normals, and thus degrade under rotation, or encode each face in a local reference frame. Local frames yield invariance, but reduce inter-face messages to scalars and discard the relative orientation of adjacent faces. We propose SO3brep, an SO(3)-equivariant graph neural network on the B-rep face-adjacency graph. Node features are computed in local frames and mapped into a shared frame by Wigner D-matrices. Clebsch-Gordan tensor products couple these features with the directions between adjacent faces, so that relative orientation is preserved throughout message passing and the output remains SE(3)-invariant. Across three face-segmentation and two classification benchmarks with randomly rotated test parts, SO3brep achieves the highest accuracy among the compared B-rep networks and equivariant point cloud networks, with the fewest parameters. Its advantage is largest with few labeled parts, a setting typical of industrial CAD. Code is available at https://github.com/UGent-CVAMO/so3brep.",
-      "year": 2026,
-      "published_at": "2026-11-03",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.05449",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225342804",
-      "source_url": "https://arxiv.org/abs/2611.05449",
-      "pdf_url": "https://arxiv.org/pdf/2611.05449",
-      "oa_status": "green",
-      "license": "cc-by-nc-nd",
-      "suggested_category": "CAD Representations & Understanding",
-      "matched_terms": [
-        "摘要命中 b-rep",
-        "标题命中 boundary representation"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 12,
-      "discovered_at": "2026-12-02T20:50:26.371166+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.05758",
-      "title": "Mechanical Engineering Skills: An Open Library of Agent Skills for Design, Analysis and Manufacturing",
-      "authors": [
-        "Achuth Chandrasekhar",
-        "Jesse Barkley",
-        "Peter Pak",
-        "Rumi Loghmani",
-        "Aakash Oza",
-        "Amir Barati Farimani"
-      ],
-      "abstract": "Mechanical engineers use specialized tools for CAD, simulation, manufacturing and research, each with a distinct interface and learning curve. We present Mechanical Engineering Skills, an open library of 33 agent skills that makes these capabilities accessible through a single text or voice conversation. Each skill combines operating instructions, executable tools and verification procedures. A language model interprets the request, selects and coordinates skills, while deterministic tools perform computations and return checked results. Default workflows require no tool-specific interface training, local model execution or model fine-tuning; skills load on demand and install with one command. Nineteen skills adapt published or preprint research from our laboratory, including text-to-CAD, linkage synthesis, CFD setup, stress-field and lattice surrogates, equation discovery, additive-manufacturing planning and in-process monitoring. Fourteen additional skills support core engineering and education. We describe the skill format, design principles and a method for translating research into practical workflows. Five case studies with explicit evidence scopes and independent reruns demonstrate exact analytical agreement for lattice homogenization, rocket apogee predictions within 4% of stored OpenRocket references, an equation fit nine times more accurate than a cubic polynomial at an unseen temperature, and an end-to-end rehearsal of porosity monitoring. Controlled agent comparisons remain future work. The open library is available at https://github.com/BaratiLab/mechanical-engineering-skills.",
-      "year": 2026,
-      "published_at": "2026-11-03",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.05758",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225303980",
-      "source_url": "https://arxiv.org/abs/2611.05758",
-      "pdf_url": "https://arxiv.org/pdf/2611.05758",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 text-to-cad"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 8,
-      "discovered_at": "2026-12-02T20:50:26.474038+00:00"
+      "discovered_at": "2026-12-04T00:29:58.987324+00:00"
     }
   ]
 }
