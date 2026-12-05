@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-04T00:29:59.110492+00:00",
+  "generated_at": "2026-12-05T06:51:24.499161+00:00",
   "range": {
-    "from": "2026-11-05",
-    "to": "2026-12-04"
+    "from": "2026-11-06",
+    "to": "2026-12-05"
   },
-  "count": 99,
+  "count": 101,
   "source_health": {
     "arxiv": {
       "ok": true,
-      "count": 45,
-      "seconds": 1.81
+      "count": 47,
+      "seconds": 1.23
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 7.17
+      "seconds": 5.32
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 5.17
+      "seconds": 6.46
     },
     "upstream_awesome": {
       "ok": true,
-      "count": 3,
-      "seconds": 0.64
+      "count": 5,
+      "seconds": 0.91
     }
   },
   "public_profile": {
@@ -76,6 +76,83 @@
   },
   "candidates": [
     {
+      "stable_id": "doi:10.1093/europace/euag332",
+      "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial",
+      "authors": [
+        "Jae-Han Kim",
+        "Min-Soo Cho",
+        "Do-Yoon Kang",
+        "Min-Ju Kim",
+        "Jung-Min Ahn",
+        "Yong-Seog Oh",
+        "Chang-Hoon Lee",
+        "Eue-Keun Choi",
+        "Ji-Hyun Lee",
+        "Chang-Hee Kwon",
+        "Gyung-Min Park",
+        "Hyung-Oh Choi",
+        "Kyung-Ha Park",
+        "Kyoung-Min Park",
+        "Jong-Min Hwang",
+        "Ki-Dong Yoo",
+        "Young-Rak Cho",
+        "Ji-Hyun Kim",
+        "Ki-Won Hwang",
+        "Eun-Sun Jin",
+        "Osung Kwon",
+        "Ki-Hun Kim",
+        "Seung-Jung Park",
+        "Gi-Byoung Nam",
+        "Duk-Woo Park"
+      ],
+      "abstract": "Abstract Aims Selecting an appropriate antithrombotic regimen for older patients with atrial fibrillation (AF) and coronary artery disease (CAD) is challenging owing to an increased risk of bleeding. To assess age-related differences in clinical outcomes between edoxaban monotherapy and dual antithrombotic therapy in patients with AF and stable CAD. Methods and Results This secondary analysis of the EPIC-CAD randomized clinical trial compared edoxaban monotherapy with dual antithrombotic therapy in patients with AF and stable CAD according to age category. The trial was conducted at 18 centers across South Korea between May 2019 and September 2022. Participants were stratified by age (&amp;lt; 65 years, 65–74 years, and ≥ 75 years), and outcomes were evaluated within each age group. Standard-dose edoxaban monotherapy (60 mg once daily or 30 mg with dose-reduction criteria) vs dual antithrombotic therapy (standard-dose edoxaban plus a single antiplatelet agent, either aspirin or a P2Y12 inhibitor). The primary outcome was net adverse clinical events, defined as a composite of all-cause death, myocardial infarction, stroke, systemic embolism, unplanned urgent revascularization, and major or clinically relevant nonmajor bleeding at 12 months. A total of 1,040 patients (mean [SD] age, 72.1 [8.2] years; 238 women [22.9%]; mean CHA₂DS₂-VASc score, 4.3) were included. The risk of the primary outcome with edoxaban monotherapy compared with dual therapy was lower across all age subgroups, with a trend toward greater risk reduction in older patients: adjusted hazard ratio (aHR), 0.79 (95% confidence interval [CI], 0.31–2.00) for patients younger than 65 years, 0.51 (95% CI, 0.29–0.90) among those aged 65­­ to 74 years, and 0.30 (95% CI, 0.16–0.57) among those aged 75 years or older (P for interaction = .21). This association was primarily driven by lower bleeding rates with increasing age, whereas ischemic event rates were similar between treatment groups across age strata. Conclusions Among patients with AF and stable CAD, edoxaban monotherapy was associated with a lower risk of net adverse clinical events than dual antithrombotic therapy regardless of age. These findings underscore the importance of age-specific risk–benefit considerations when selecting optimal antithrombotic strategies in elderly patients.",
+      "year": 2026,
+      "published_at": "2026-12-05",
+      "venue": "Europace",
+      "doi": "10.1093/europace/euag332",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1093/europace/euag332",
+      "pdf_url": "https://academic.oup.com/europace/advance-article-pdf/doi/10.1093/europace/euag332/74494987/euag332.pdf",
+      "oa_status": "open",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-05T06:51:24.434532+00:00"
+    },
+    {
+      "stable_id": "doi:10.21203/rs.3.rs-11892574/v1",
+      "title": "SpectraGate-3D: A Fuzzy Confidence-Guided Gated Convolution and Fast Fourier Generative Adversarial Network for High-Fidelity 3D Image Inpainting under Severe Data Loss",
+      "authors": [
+        "Pujari Suresh Kumar¹",
+        "Sushama Rani Dutta"
+      ],
+      "abstract": "Abstract Three dimensional (3D) images are often incomplete: magnetic resonance imaging (MRI) omits slices, computed tomography (CT) abounds with clipped planes at the edge of the field of view and depth scans omit occluded surfaces. We introduce SpectraGate-3D, a hybrid CNN-GAN for 3D image inpainting, consisting of three computational-intelligence parts: a zero-order Takagi-Sugeno fuzzy module, which transforms each voxel's distance to the observed data into a learnable confidence map, fuzzy-gated 3D convolutions, based on this confidence map, and a 3D fast Fourier convolution bottleneck, which assigns each voxel a receptive field encompassing the entire volume. The generator is trained against a spectrally normalised 3D PatchGAN with a tri-planar perceptual loss. The model is tested on brain MRI (BraTS 2020), chest CT and computer-aided design (CAD) shapes (ModelNet10) across five degradation families and 10–60% missing data with paired wilcoxon tests, three training seeds, distribution-shift studies and three applications. In comparison with partial convolutions, SpectraGate-3D achieves 0.75–0.76 dB higher hole peak signal-to-noise ratio (PSNR) and is within 0.41 ± 0.07 dB of a capacity-matched 3D U-Net while consuming less GPU memory and generating less oversmoothed fills. It achieves much better 3D hole completion than the 3D U-Net on MRI (+ 0.29 dB) and CAD shapes (+ 0.040 hole intersection-over-union), and the best shape completion under occlusion. We find from the ablations that, the Fourier bottleneck and perceptual loss improve the accuracy, the adversarial loss trades off around 0.4 dB of the PSNR for sharpness, and the fuzzy module provides interpretability but not accuracy.",
+      "year": 2026,
+      "published_at": "2026-12-04",
+      "venue": "",
+      "doi": "10.21203/rs.3.rs-11892574/v1",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-11892574/v1",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-05T06:51:24.439685+00:00"
+    },
+    {
       "stable_id": "doi:10.1108/978-1-80791-898-920261017",
       "title": "How agentic AI reshapes the engineering industry",
       "authors": [
@@ -100,7 +177,72 @@
         "Crossref"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.033210+00:00"
+      "discovered_at": "2026-12-05T06:51:24.442205+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.05143",
+      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+      "authors": [
+        "Tao Wu",
+        "Yan Li",
+        "William P McCarthy",
+        "Guangyu Zhao",
+        "Runhao Li",
+        "Yewen Pu"
+      ],
+      "abstract": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how to change part of the design, while implicitly assuming that the changes will not break existing geometric relationships between parts. Building on this observation, we develop COMICA, a collaborative agent for 2D CAD capable of grounding multi-modal (drawing and text) edits while maintaining consistent geometric relationships across iterations. COMICA represents a design in two parts: a hierarchical tree consisting of low-level primitives (e.g., circles, arcs, lines) and high-level structures (e.g., repetitions, mirroring), and a constraint set over the nodes of the tree (e.g., alignment, concentricity). In each round, COMICA grounds the editing instruction by first using a VLM to generate a set of patches that alter the tree and the constraint set, then runs a differential constraint solver to align the geometries of the updated tree to match the constraints. In two user studies (n=80), COMICA reduced the time humans spent per successful design creation by about 20% against a baseline that uses a VLM to directly edit the design. In an offline evaluation, COMICA reduces rounds with structural, constraint, or unintended-edit failures from 31.7% to 19.3% with GPT-6 Astra and from 23.7% to 12.2% with Claude Opus 5.5.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.05143",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.05143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05143v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-05T06:51:24.311697+00:00"
+    },
+    {
+      "stable_id": "openalex:w7242542709",
+      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+      "authors": [
+        "Tao Wu",
+        "Yan Li",
+        "William P McCarthy",
+        "Guangyu Zhao",
+        "Runhao Li",
+        "Yewen Pu"
+      ],
+      "abstract": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how to change part of the design, while implicitly assuming that the changes will not break existing geometric relationships between parts. Building on this observation, we develop COMICA, a collaborative agent for 2D CAD capable of grounding multi-modal (drawing and text) edits while maintaining consistent geometric relationships across iterations. COMICA represents a design in two parts: a hierarchical tree consisting of low-level primitives (e.g., circles, arcs, lines) and high-level structures (e.g., repetitions, mirroring), and a constraint set over the nodes of the tree (e.g., alignment, concentricity). In each round, COMICA grounds the editing instruction by first using a VLM to generate a set of patches that alter the tree and the constraint set, then runs a differential constraint solver to align the geometries of the updated tree to match the constraints. In two user studies (n=80), COMICA reduced the time humans spent per successful design creation by about 20% against a baseline that uses a VLM to directly edit the design. In an offline evaluation, COMICA reduces rounds with structural, constraint, or unintended-edit failures from 31.7% to 19.3% with GPT-6 Astra and from 23.7% to 12.2% with Claude Opus 5.5.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242542709",
+      "source_url": "https://arxiv.org/abs/2612.05143",
+      "pdf_url": "https://arxiv.org/pdf/2612.05143",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-05T06:51:24.344423+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11695938/v1",
@@ -113,12 +255,12 @@
       "abstract": "Abstract The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
       "year": 2026,
       "published_at": "2026-12-03",
-      "venue": "",
+      "venue": "Research Square",
       "doi": "10.21203/rs.3.rs-11695938/v1",
       "arxiv_id": "",
-      "openalex_id": "",
+      "openalex_id": "https://openalex.org/W7242494770",
       "source_url": "https://doi.org/10.21203/rs.3.rs-11695938/v1",
-      "pdf_url": "",
+      "pdf_url": "https://www.researchsquare.com/article/rs-11695938/latest.pdf",
       "oa_status": "unknown",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "suggested_category": "CAD Editing, Constraints & Verification",
@@ -126,10 +268,72 @@
         "摘要命中 computer-aided design"
       ],
       "source_names": [
+        "OpenAlex",
         "Crossref"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.038938+00:00"
+      "discovered_at": "2026-12-05T06:51:24.325713+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.06015",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "authors": [
+        "Jiale Liu",
+        "Guanguan Ke",
+        "Shaokun Zhang",
+        "Xinchen Zhang",
+        "Huazheng Wang",
+        "Qingyun Wu"
+      ],
+      "abstract": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.06015",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.06015v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06015v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-05T06:51:24.311418+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.06233",
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "authors": [
+        "Can Gümeli",
+        "Weihang Li",
+        "Luca Collorone",
+        "Benjamin Busam"
+      ],
+      "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.06233",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.06233v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06233v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-05T06:51:24.311162+00:00"
     },
     {
       "stable_id": "arxiv:2612.03899",
@@ -162,7 +366,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-04T00:29:58.912370+00:00"
+      "discovered_at": "2026-12-05T06:51:24.311957+00:00"
     },
     {
       "stable_id": "doi:10.1093/ijpemst/afjag002",
@@ -171,7 +375,7 @@
         "Gyeong Hun Lee",
         "Byung Chul Kim"
       ],
-      "abstract": "Abstract The importance of design automation in modern manufacturing continues to grow. However, transforming conceptual-design-level shapes into detailed-design-level shapes still relies heavily on expert knowledge and repetitive manual modeling. Although recent advances in generative artificial intelligence (AI) have enabled the automatic generation of conceptual-design-level 3D shapes, the generated shapes generally lack the engineering shape features required for practical manufacturing applications. This paper introduces CAD shape detailization, which is defined as the process of transforming a conceptual-design-level shape into a detailed-design-level shape by generating engineering shape features required for design and manufacturing. To address this problem, a mesh generative model adapted from MeshAnything V2 is proposed. The proposed method takes a point cloud sampled from a conceptual-design-level shape as a condition and trains a Transformer-based generative model to produce a detailed-design-level mesh. To train the proposed model, a paired dataset containing 12,500 conceptual-design-level and detailed-design-level CAD model pairs was constructed for five mechanical parts: Bracket, Bush, Shaft, Supporter, and Washer. Experimental results demonstrate that the proposed method successfully preserves the overall shape while generating engineering shape features such as slots, holes, and chamfers, thereby transforming conceptual-design-level shapes into detailed-design-level shapes. Furthermore, the model effectively learns the shape characteristics represented in the training dataset and generates detailed-design-level shapes for various mechanical parts. The proposed approach bridges the gap between AI-based conceptual design and CAD-based detailed design and provides a new direction for CAD design automation.",
+      "abstract": "The importance of design automation in modern manufacturing continues to grow. However, transforming conceptual-design-level shapes into detailed-design-level shapes still relies heavily on expert knowledge and repetitive manual modeling. Although recent advances in generative artificial intelligence (AI) have enabled the automatic generation of conceptual-design-level 3D shapes, the generated shapes generally lack the engineering shape features required for practical manufacturing applications. This paper introduces CAD shape detailization, which is defined as the process of transforming a conceptual-design-level shape into a detailed-design-level shape by generating engineering shape features required for design and manufacturing. To address this problem, a mesh generative model adapted from MeshAnything V2 is proposed. The proposed method takes a point cloud sampled from a conceptual-design-level shape as a condition and trains a Transformer-based generative model to produce a detailed-design-level mesh. To train the proposed model, a paired dataset containing 12,500 conceptual-design-level and detailed-design-level CAD model pairs was constructed for five mechanical parts: Bracket, Bush, Shaft, Supporter, and Washer. Experimental results demonstrate that the proposed method successfully preserves the overall shape while generating engineering shape features such as slots, holes, and chamfers, thereby transforming conceptual-design-level shapes into detailed-design-level shapes. Furthermore, the model effectively learns the shape characteristics represented in the training dataset and generates detailed-design-level shapes for various mechanical parts. The proposed approach bridges the gap between AI-based conceptual design and CAD-based detailed design and provides a new direction for CAD design automation.",
       "year": 2026,
       "published_at": "2026-12-02",
       "venue": "International Journal of Precision Engineering and Manufacturing-Smart Technology",
@@ -181,15 +385,14 @@
       "source_url": "https://doi.org/10.1093/ijpemst/afjag002",
       "pdf_url": "https://academic.oup.com/ijpem-st/advance-article-pdf/doi/10.1093/ijpemst/afjag002/74302833/afjag002.pdf",
       "oa_status": "hybrid",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "cc-by",
       "suggested_category": "Datasets, Benchmarks & Evaluation",
       "matched_terms": [],
       "source_names": [
-        "OpenAlex",
-        "Crossref"
+        "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.923293+00:00"
+      "discovered_at": "2026-12-05T06:51:24.322650+00:00"
     },
     {
       "stable_id": "arxiv:2612.02631",
@@ -220,10 +423,10 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-04T00:29:58.912819+00:00"
+      "discovered_at": "2026-12-05T06:51:24.312361+00:00"
     },
     {
-      "stable_id": "openalex:w7242346362",
+      "stable_id": "doi:10.48550/arxiv.2612.02631",
       "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
       "authors": [
         "Mohammed Musthafa Rafi",
@@ -234,7 +437,7 @@
       "year": 2026,
       "published_at": "2026-12-01",
       "venue": "arXiv",
-      "doi": "",
+      "doi": "10.48550/arxiv.2612.02631",
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7242346362",
       "source_url": "https://arxiv.org/abs/2612.02631",
@@ -250,7 +453,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-04T00:29:58.926066+00:00"
+      "discovered_at": "2026-12-05T06:51:24.325429+00:00"
     },
     {
       "stable_id": "arxiv:2612.01955",
@@ -282,7 +485,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.913458+00:00"
+      "discovered_at": "2026-12-05T06:51:24.312988+00:00"
     },
     {
       "stable_id": "arxiv:2612.02373",
@@ -315,7 +518,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.913133+00:00"
+      "discovered_at": "2026-12-05T06:51:24.312669+00:00"
     },
     {
       "stable_id": "arxiv:2611.40526",
@@ -349,7 +552,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-04T00:29:58.914101+00:00"
+      "discovered_at": "2026-12-05T06:51:24.313614+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40526",
@@ -383,7 +586,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-04T00:29:58.927960+00:00"
+      "discovered_at": "2026-12-05T06:51:24.327604+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842261",
@@ -415,7 +618,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.928420+00:00"
+      "discovered_at": "2026-12-05T06:51:24.328236+00:00"
     },
     {
       "stable_id": "arxiv:2612.00173",
@@ -447,7 +650,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.913731+00:00"
+      "discovered_at": "2026-12-05T06:51:24.313256+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.00173",
@@ -479,7 +682,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.022282+00:00"
+      "discovered_at": "2026-12-05T06:51:24.424018+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842167",
@@ -510,7 +713,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.995341+00:00"
+      "discovered_at": "2026-12-05T06:51:24.395376+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40080",
@@ -541,7 +744,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.926621+00:00"
+      "discovered_at": "2026-12-05T06:51:24.326264+00:00"
     },
     {
       "stable_id": "arxiv:2611.38444",
@@ -574,7 +777,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.914940+00:00"
+      "discovered_at": "2026-12-05T06:51:24.314441+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.38444",
@@ -607,7 +810,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.928179+00:00"
+      "discovered_at": "2026-12-05T06:51:24.327832+00:00"
     },
     {
       "stable_id": "doi:10.32996/jcsts.2026.8.22",
@@ -634,7 +837,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.927290+00:00"
+      "discovered_at": "2026-12-05T06:51:24.326827+00:00"
     },
     {
       "stable_id": "arxiv:2611.37262",
@@ -669,7 +872,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-04T00:29:58.915626+00:00"
+      "discovered_at": "2026-12-05T06:51:24.315070+00:00"
     },
     {
       "stable_id": "arxiv:2611.37350",
@@ -699,7 +902,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.915377+00:00"
+      "discovered_at": "2026-12-05T06:51:24.314842+00:00"
     },
     {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
@@ -728,7 +931,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:59.014346+00:00"
+      "discovered_at": "2026-12-05T06:51:24.415119+00:00"
     },
     {
       "stable_id": "arxiv:2611.33617",
@@ -760,7 +963,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.916063+00:00"
+      "discovered_at": "2026-12-05T06:51:24.315498+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.33617",
@@ -792,7 +995,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.926839+00:00"
+      "discovered_at": "2026-12-05T06:51:24.326484+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -823,7 +1026,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.931359+00:00"
+      "discovered_at": "2026-12-05T06:51:24.331282+00:00"
     },
     {
       "stable_id": "doi:10.18260/1-2--61327",
@@ -851,7 +1054,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.922790+00:00"
+      "discovered_at": "2026-12-05T06:51:24.322139+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -884,7 +1087,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.000349+00:00"
+      "discovered_at": "2026-12-05T06:51:24.400535+00:00"
     },
     {
       "stable_id": "arxiv:2611.31661",
@@ -915,7 +1118,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:58.916510+00:00"
+      "discovered_at": "2026-12-05T06:51:24.315941+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31661",
@@ -946,7 +1149,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:58.982021+00:00"
+      "discovered_at": "2026-12-05T06:51:24.382914+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -973,7 +1176,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.993643+00:00"
+      "discovered_at": "2026-12-05T06:51:24.393580+00:00"
     },
     {
       "stable_id": "doi:10.1007/978-3-032-38186-6_44",
@@ -1003,7 +1206,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.916781+00:00"
+      "discovered_at": "2026-12-05T06:51:24.316195+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -1034,7 +1237,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.939246+00:00"
+      "discovered_at": "2026-12-05T06:51:24.338939+00:00"
     },
     {
       "stable_id": "arxiv:2611.28853",
@@ -1064,7 +1267,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.917187+00:00"
+      "discovered_at": "2026-12-05T06:51:24.316604+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -1094,7 +1297,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.020075+00:00"
+      "discovered_at": "2026-12-05T06:51:24.420930+00:00"
     },
     {
       "stable_id": "doi:10.3390/polym18222916",
@@ -1124,7 +1327,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.003328+00:00"
+      "discovered_at": "2026-12-05T06:51:24.403816+00:00"
     },
     {
       "stable_id": "doi:10.1038/s44334-026-00123-7",
@@ -1159,7 +1362,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.006574+00:00"
+      "discovered_at": "2026-12-05T06:51:24.407022+00:00"
     },
     {
       "stable_id": "doi:10.3390/jcm15229106",
@@ -1191,7 +1394,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.996247+00:00"
+      "discovered_at": "2026-12-05T06:51:24.396311+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -1216,7 +1419,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.923594+00:00"
+      "discovered_at": "2026-12-05T06:51:24.322953+00:00"
     },
     {
       "stable_id": "arxiv:2611.28197",
@@ -1246,7 +1449,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.917569+00:00"
+      "discovered_at": "2026-12-05T06:51:24.316983+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28197",
@@ -1276,7 +1479,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.024193+00:00"
+      "discovered_at": "2026-12-05T06:51:24.426009+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -1304,7 +1507,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-04T00:29:59.020371+00:00"
+      "discovered_at": "2026-12-05T06:51:24.421239+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -1331,7 +1534,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.933043+00:00"
+      "discovered_at": "2026-12-05T06:51:24.332604+00:00"
     },
     {
       "stable_id": "doi:10.3390/ijms272210399",
@@ -1357,7 +1560,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.934775+00:00"
+      "discovered_at": "2026-12-05T06:51:24.334143+00:00"
     },
     {
       "stable_id": "arxiv:2611.26003",
@@ -1387,7 +1590,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.917848+00:00"
+      "discovered_at": "2026-12-05T06:51:24.317261+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -1417,7 +1620,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.014022+00:00"
+      "discovered_at": "2026-12-05T06:51:24.414573+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -1450,7 +1653,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-04T00:29:58.955198+00:00"
+      "discovered_at": "2026-12-05T06:51:24.354768+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -1482,7 +1685,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.922546+00:00"
+      "discovered_at": "2026-12-05T06:51:24.321898+00:00"
     },
     {
       "stable_id": "arxiv:2611.24681",
@@ -1517,7 +1720,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.918365+00:00"
+      "discovered_at": "2026-12-05T06:51:24.317829+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -1552,7 +1755,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.928750+00:00"
+      "discovered_at": "2026-12-05T06:51:24.328712+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24349933",
@@ -1577,7 +1780,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.999026+00:00"
+      "discovered_at": "2026-12-05T06:51:24.399330+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -1607,7 +1810,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.938387+00:00"
+      "discovered_at": "2026-12-05T06:51:24.337659+00:00"
     },
     {
       "stable_id": "arxiv:2611.25228",
@@ -1662,7 +1865,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.918135+00:00"
+      "discovered_at": "2026-12-05T06:51:24.317588+00:00"
     },
     {
       "stable_id": "arxiv:2611.22903",
@@ -1693,7 +1896,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:58.918638+00:00"
+      "discovered_at": "2026-12-05T06:51:24.318079+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -1724,7 +1927,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:58.924194+00:00"
+      "discovered_at": "2026-12-05T06:51:24.323560+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -1754,7 +1957,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.946165+00:00"
+      "discovered_at": "2026-12-05T06:51:24.345646+00:00"
     },
     {
       "stable_id": "arxiv:2611.22563",
@@ -1787,7 +1990,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.919048+00:00"
+      "discovered_at": "2026-12-05T06:51:24.318489+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -1820,7 +2023,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.927726+00:00"
+      "discovered_at": "2026-12-05T06:51:24.327363+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -1850,7 +2053,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.924498+00:00"
+      "discovered_at": "2026-12-05T06:51:24.323859+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24299329",
@@ -1877,7 +2080,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.988995+00:00"
+      "discovered_at": "2026-12-05T06:51:24.388966+00:00"
     },
     {
       "stable_id": "arxiv:2611.22565",
@@ -1907,7 +2110,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.918847+00:00"
+      "discovered_at": "2026-12-05T06:51:24.318288+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -1937,7 +2140,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.021492+00:00"
+      "discovered_at": "2026-12-05T06:51:24.423237+00:00"
     },
     {
       "stable_id": "arxiv:2611.20451",
@@ -1972,7 +2175,7 @@
         "arXiv"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-04T00:29:58.919558+00:00"
+      "discovered_at": "2026-12-05T06:51:24.318996+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.20451",
@@ -2007,7 +2210,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-04T00:29:58.924977+00:00"
+      "discovered_at": "2026-12-05T06:51:24.324341+00:00"
     },
     {
       "stable_id": "doi:10.20998/2313-8890.2026.10.19",
@@ -2035,7 +2238,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.939602+00:00"
+      "discovered_at": "2026-12-05T06:51:24.339284+00:00"
     },
     {
       "stable_id": "arxiv:2611.21707",
@@ -2062,7 +2265,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.919282+00:00"
+      "discovered_at": "2026-12-05T06:51:24.318725+00:00"
     },
     {
       "stable_id": "doi:10.55942/jeht.v2i2.2375",
@@ -2092,7 +2295,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-04T00:29:58.922262+00:00"
+      "discovered_at": "2026-12-05T06:51:24.321626+00:00"
     },
     {
       "stable_id": "doi:10.1080/20464177.2026.2763301",
@@ -2120,7 +2323,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.948343+00:00"
+      "discovered_at": "2026-12-05T06:51:24.347444+00:00"
     },
     {
       "stable_id": "doi:10.1002/jomd.70006",
@@ -2151,7 +2354,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.923942+00:00"
+      "discovered_at": "2026-12-05T06:51:24.323307+00:00"
     },
     {
       "stable_id": "doi:10.64898/2026.11.11.26367872",
@@ -2179,7 +2382,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.942139+00:00"
+      "discovered_at": "2026-12-05T06:51:24.342002+00:00"
     },
     {
       "stable_id": "arxiv:2611.16184",
@@ -2211,7 +2414,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.919826+00:00"
+      "discovered_at": "2026-12-05T06:51:24.319347+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.16184",
@@ -2243,7 +2446,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.925246+00:00"
+      "discovered_at": "2026-12-05T06:51:24.324619+00:00"
     },
     {
       "stable_id": "doi:10.3390/wevj17110593",
@@ -2270,7 +2473,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.022021+00:00"
+      "discovered_at": "2026-12-05T06:51:24.423741+00:00"
     },
     {
       "stable_id": "doi:10.54448/mdnt26s402",
@@ -2300,7 +2503,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.005548+00:00"
+      "discovered_at": "2026-12-05T06:51:24.405972+00:00"
     },
     {
       "stable_id": "arxiv:2611.15459",
@@ -2330,7 +2533,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.920094+00:00"
+      "discovered_at": "2026-12-05T06:51:24.319621+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23994986",
@@ -2361,7 +2564,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.945089+00:00"
+      "discovered_at": "2026-12-05T06:51:24.344650+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.rineng.2026.114086",
@@ -2389,7 +2592,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.929075+00:00"
+      "discovered_at": "2026-12-05T06:51:24.329050+00:00"
     },
     {
       "stable_id": "doi:10.14797/mdcvj.1917",
@@ -2432,7 +2635,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.933527+00:00"
+      "discovered_at": "2026-12-05T06:51:24.332033+00:00"
     },
     {
       "stable_id": "doi:10.31083/rcm53475",
@@ -2468,7 +2671,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.997895+00:00"
+      "discovered_at": "2026-12-05T06:51:24.398082+00:00"
     },
     {
       "stable_id": "openalex:w7225934142",
@@ -2493,7 +2696,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-04T00:29:58.937031+00:00"
+      "discovered_at": "2026-12-05T06:51:24.336970+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3836073",
@@ -2527,7 +2730,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-04T00:29:58.923020+00:00"
+      "discovered_at": "2026-12-05T06:51:24.322372+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835182",
@@ -2559,7 +2762,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-04T00:29:58.925802+00:00"
+      "discovered_at": "2026-12-05T06:51:24.325167+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835531",
@@ -2591,7 +2794,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.935420+00:00"
+      "discovered_at": "2026-12-05T06:51:24.335371+00:00"
     },
     {
       "stable_id": "doi:10.66128/ijaiir202602.1",
@@ -2626,7 +2829,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.926347+00:00"
+      "discovered_at": "2026-12-05T06:51:24.326001+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jestch.2026.102594",
@@ -2655,7 +2858,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.955611+00:00"
+      "discovered_at": "2026-12-05T06:51:24.355179+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842505",
@@ -2687,7 +2890,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.949004+00:00"
+      "discovered_at": "2026-12-05T06:51:24.348335+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24089207",
@@ -2712,7 +2915,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:59.029277+00:00"
+      "discovered_at": "2026-12-05T06:51:24.431187+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.13344",
@@ -2739,7 +2942,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-04T00:29:59.030525+00:00"
+      "discovered_at": "2026-12-05T06:51:24.432626+00:00"
     },
     {
       "stable_id": "arxiv:2611.11470",
@@ -2772,7 +2975,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-04T00:29:58.920310+00:00"
+      "discovered_at": "2026-12-05T06:51:24.319859+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.11470",
@@ -2805,7 +3008,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-04T00:29:58.924717+00:00"
+      "discovered_at": "2026-12-05T06:51:24.324077+00:00"
     },
     {
       "stable_id": "arxiv:2611.10653",
@@ -2832,7 +3035,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-04T00:29:58.921027+00:00"
+      "discovered_at": "2026-12-05T06:51:24.320558+00:00"
     },
     {
       "stable_id": "arxiv:2611.10798",
@@ -2862,7 +3065,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.920600+00:00"
+      "discovered_at": "2026-12-05T06:51:24.320133+00:00"
     },
     {
       "stable_id": "arxiv:2611.09401",
@@ -2897,7 +3100,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-04T00:29:58.921466+00:00"
+      "discovered_at": "2026-12-05T06:51:24.320992+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.09401",
@@ -2932,7 +3135,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-04T00:29:58.931753+00:00"
+      "discovered_at": "2026-12-05T06:51:24.331657+00:00"
     },
     {
       "stable_id": "arxiv:2611.10063",
@@ -2962,7 +3165,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.921723+00:00"
+      "discovered_at": "2026-12-05T06:51:24.321243+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.10063",
@@ -2992,7 +3195,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-04T00:29:58.942513+00:00"
+      "discovered_at": "2026-12-05T06:51:24.342431+00:00"
     },
     {
       "stable_id": "doi:10.20517/2574-1209.2026.55",
@@ -3025,118 +3228,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.935182+00:00"
-    },
-    {
-      "stable_id": "doi:10.5281/zenodo.23969385",
-      "title": "TerraFuture Omega v20: Universal Recoverability-Constrained Engineering, Safety, Human Rights and Living Continuity Architecture",
-      "authors": [
-        "Noelia Sanchez"
-      ],
-      "abstract": "TerraFuture Omega v20 is an integrated, cross-domain research and engineering architecture designed to explore how machines, materials, intelligent systems, infrastructure, transport, essential services and institutional processes can be developed around human rights, technical safety, collaboration, care, help, empathy, compassion, recoverability and continuity. The archive brings together twenty cumulative development editions covering conceptual machinery, engineering drawings, parametric CAD models, software reference implementations, safety and recovery mechanisms, renewable-energy configurations, advanced materials, regenerative and self-repair concepts, intelligent sensors, protective switches, human-machine collaboration, emergency response, global challenges, alliance structures and evidence-constrained governance. Its central proposition is that technological advancement should not be assessed solely by performance, autonomy, efficiency or computational capability. It should also be assessed by the protection of people, prevention of foreseeable harm, accessibility, accountability, continuity of essential functions, independent verification and preservation of recoverable future options. 1. Foundational research architecture The project applies Recoverability-Constrained Systems and Continuity Science principles across engineering, software, governance and service-continuity contexts. Core principles include: Protection of life, dignity and fundamental human rights. Collaboration, care, help, empathy and compassion. Prevention and reduction of foreseeable harm. Independent safety controls and accountable human oversight. Evidence-based decisions and explicit treatment of uncertainty. Safe interruption, isolation, recovery and authorized restart. Accessibility, non-discrimination, participation and remedies. Traceable system identity, verification and auditability. Preservation of essential services during disruption. Responsible regeneration, reconstruction and future adaptation. The architecture incorporates finite design catalogs and expandable combination grammars, allowing research proposals to be explored systematically without treating conceptual possibilities as demonstrated technologies. 2. Machine and product innovation The archive includes conceptual product and machine families for ergonomic earth-moving equipment, electric and solar-powered tools, assisted machinery, regenerative devices, transport protection and industrial automation. Proposed technical developments include: Ergonomic and electrically assisted excavation equipment. Solar charging and modular energy systems. Exoskeleton-assisted and robotic work systems. Vehicle and powered-door injury prevention. Rail, aviation, marine and industrial safety instruments. Overheating, overcurrent, overload and fault-detection switches. Self-monitoring and modularly repairable machinery. Self-healing materials and bio-inspired engineering concepts. Water, energy, environmental and disaster-response instruments. Accessibility and assistive technologies. Sensors, instrumentation and human-supervised AI systems. The archive contains reference CAD, mesh, drawing, specification and testing materials. These constitute research and prototype-development inputs rather than approved production designs. 3. Safety and recoverability architecture The proposed safety model combines hazard identification, protective sensing, independent interlocks, operational constraints, controlled stopping, fault isolation, human intervention, repair verification and accountable authorization. Artificial intelligence is treated as a potential advisory, diagnostic and optimization layer, not as an inherently sufficient authority for safety-critical action. Different machines require different protective responses. An immediate electrical shutdown may be appropriate in one system, while another may require controlled braking, load holding, containment, cooling or continued backup operation. Return to service is conditioned on relevant evidence and authorization rather than the mere disappearance of a fault indication. 4. Human rights, care and institutional safeguards Human rights are proposed as foundational design and review requirements throughout the archive. The governance layer addresses dignity, equality, accessibility, consent, child protection, dependent-person safeguards, participation, privacy, fair treatment and effective remedies. Collaboration, care, help, empathy and compassion provide an additional human-centered review framework for machines, organizations, services, decisions and institutional responses. The archive distinguishes internationally recognized legal protections from newly proposed engineering or governance principles. Legal applicability depends on jurisdiction, context and relevant instruments. 5. Global challenges and continuity The project explores potential interventions concerning healthcare, water, sanitation, food systems, energy, construction, transport, environmental hazards, climate adaptation, education, digital infrastructure, emergency management and institutional accountability. Proposed systems are organized around prevention, normal operation, early warning, safe degradation, emergency response, recovery, reconstruction and future renewal. The architecture also explores collaboration among communities, researchers, manufacturers, public institutions, professional services and humanitarian organizations. Such relationships are proposals, not representations of existing agreements. 6. Executable reference software and verification Version 20 introduces additional evidence-constrained software tools, an accountable gap-closure queue, prioritized engineering concepts, foundational release gates, adversarial scenarios, audit-chain demonstrations and technical review workflows. The archive contains Python reference implementations and associated automated tests, together with research catalogs, safety records, specifications and cross-domain traceability documents. In the v20 development checks, 21 new automated reference tests passed. These tests assess limited software and documentation behavior. They do not establish physical-machine safety, scientific proof of novel mechanisms, legal compliance or successful deployment. The archive retains 540 inherited gap and action records requiring further review. Their presence should not be interpreted as 540 independently verified physical defects or as completed remediation. 7. Living research system TerraFuture Omega incorporates finite catalogs, deterministic design exploration, conceptual technology combinations, version tracking, evidence requirements and open-ended research procedures. A finite design space may be enumerated when its assumptions and boundaries are explicitly specified. Future discoveries, changing conditions and unknown hazards cannot be exhaustively resolved by any static archive. New proposals must therefore remain distinguishable from validated results. The living-system model supports revision, challenge, rejection, revalidation and responsible continuation. 8. Research limitations TerraFuture Omega v20 is a conceptual engineering, computational research and governance reference archive. The archive does not claim: Certification of physical machinery or protective devices. Completed field trials for the proposed machines. Proven prevention of injuries or global system failures. Independent validation of every generated combination. Regulatory authorization for transport or medical applications. Establishment of new binding international law. Patentability or exclusive novelty of all proposed technologies. Exhaustion of all possible scientific discoveries or future design paths. Manufacturing, installation, deployment and safety-critical operation require qualified engineering, appropriate testing, applicable legal review and independent authorization. 9. Intended users and applications The archive is intended for researchers, engineers, educators, manufacturers, safety specialists, accessibility professionals, public-interest technology developers, humanitarian planners, policy analysts and interdisciplinary research teams. Potential applications include research planning, prototype specifications, hazard analysis, requirements engineering, design-space exploration, educational demonstrations, evidence management and continuity assessment. 10. Conclusion TerraFuture Omega v20 proposes a unified approach in which innovation remains accountable to people, safety, evidence and recoverability. Its foundational objective is to design systems that anticipate hazards, protect affected beings, maintain essential functions, respond compassionately to failures, verify recovery and remain adaptable to future knowledge. The research framework adopts a non-circular stopping principle: verified results remain distinct from conceptual proposals, unresolved conditions remain visible, and new evidence may reopen the development process. Publication status: Research and reference-software release. Physical engineering and operational validation remain outstanding.",
-      "year": 2026,
-      "published_at": "2026-11-05",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "doi": "10.5281/zenodo.23969385",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225290013",
-      "source_url": "https://doi.org/10.5281/zenodo.23969385",
-      "pdf_url": "",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "Surveys & Roadmaps",
-      "matched_terms": [
-        "摘要命中 parametric CAD"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:59.007391+00:00"
-    },
-    {
-      "stable_id": "doi:10.3390/electronics15215130",
-      "title": "Prediction of Deep Neural Network for TCAD Analysis of Degradation Induced by Near-Interface Displacement Defects in 4H-SiC MOSFETs",
-      "authors": [
-        "박기범",
-        "Jungsik Kim"
-      ],
-      "abstract": "Silicon carbide (SiC) devices used in space and nuclear environments are exposed to radiation that creates displacement defects (DDs), but the effect of DDs near the gate oxide/SiC interface has not been analyzed systematically. Using technology computer-aided design (TCAD) simulation, this study analyzes how near-interface DDs in a 4H-SiC metal-oxide-semiconductor field-effect transistor (MOSFET) affect the threshold voltage (Vth), transconductance (gm), and on-current (Ion), and builds deep neural network (DNN) models that predict these effects. The DDs were modeled as acceptor-like traps with varied energy levels, concentration, depth, lateral position, and distribution width. The degradation was largest at the channel entrance and the edge of the junction field-effect transistor (JFET) region. The center depth mattered little while the trap region reached the interface, whereas a small gap between the trap region and the interface strongly reduced the degradation. Shallow-level traps reduced Ion without shifting Vth, whereas only deep-level traps caused an actual Vth shift. The DNNs accurately predicted the degradation for new TCAD conditions in which the trap parameters simultaneously took values not used in training and outperformed grid interpolation and other regression models. The trained DNNs thus rapidly predict the degradation at the simulated lateral positions for radiation reliability assessment.",
-      "year": 2026,
-      "published_at": "2026-11-05",
-      "venue": "Electronics",
-      "doi": "10.3390/electronics15215130",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7223011803",
-      "source_url": "https://doi.org/10.3390/electronics15215130",
-      "pdf_url": "",
-      "oa_status": "gold",
-      "license": "cc-by",
-      "suggested_category": "Open-source Systems & Tools",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.949450+00:00"
-    },
-    {
-      "stable_id": "doi:10.1016/j.jmapro.2026.10.071",
-      "title": "Comparative evaluation of neural network models for geometric deviation prediction and toolpath compensation in double-sided incremental forming",
-      "authors": [
-        "Shayan Darzi",
-        "Brad L. Kinsey",
-        "Jinjin Ha"
-      ],
-      "abstract": "Double-sided incremental forming (DSIF) is a dieless sheet metal forming process suitable for low-volume production but is limited by springback-induced geometric deviation. In this work, machine learning is used to predict the geometric deviation of a formed part. Then, these values are applied to the initial computer-aided design (CAD) model as toolpath compensation to provide a cost-effective approach to improve the accuracy of the final part compared to the target geometry after unclamping and springback. Three neural network models, i.e., a feedforward artificial neural network (ANN), a convolutional neural network (CNN), and a graph neural network (GNN), are trained on a unified experimental dataset with deep drawing quality (DDQ) steel as the material formed and directly compared for geometric deviation prediction and accuracy after toolpath compensation. The dataset is generated by forming 25 parts with diverse geometries and measuring their post-unclamping geometric deviations. Although model-specific preprocessing is required, all neural network models use consistent local geometric input features, e.g., spatial coordinates and surface normal components, and the corresponding measured geometric deviation as the output. Two unseen geometries are used for evaluation. The ANN, CNN, and GNN models achieve average prediction mean absolute errors of 0.45, 0.32, and 0.41 mm, respectively, on the two unseen geometries. The predicted deviations are then used to create modified CAD models, reducing the geometric deviation by 34%, 49%, and 51% for ANN-, CNN-, and GNN-based compensation, respectively. This study shows that neural network models with explicit spatial information aggregation, i.e., CNN and GNN models, outperform the ANN model in improving the geometric accuracy of DSIF.",
-      "year": 2026,
-      "published_at": "2026-11-05",
-      "venue": "Journal of Manufacturing Processes",
-      "doi": "10.1016/j.jmapro.2026.10.071",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225292226",
-      "source_url": "https://doi.org/10.1016/j.jmapro.2026.10.071",
-      "pdf_url": "",
-      "oa_status": "hybrid",
-      "license": "cc-by-nc-nd",
-      "suggested_category": "Datasets, Benchmarks & Evaluation",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-04T00:29:58.946858+00:00"
-    },
-    {
-      "stable_id": "doi:10.1007/s11886-026-02443-8",
-      "title": "Advancements in Artificial Intelligence for Enhanced Diagnosis and Prognosis in Cardiac CT: a Comprehensive Review and Future Perspectives",
-      "authors": [
-        "Fatemeh Adabifirouzjaei",
-        "Matthew Jay Budoff",
-        "Mo Nomeli"
-      ],
-      "abstract": "PURPOSE OF REVIEW: Cardiovascular disease, with coronary artery disease (CAD) as its main culprit, remains a leading cause of death worldwide. Traditional diagnostic methods that focus on the degree of arterial narrowing (percent diameter stenosis, or %DS) can miss early signs of disease or the specific plaque features that indicate high risk. The purpose of this review is to examine how artificial intelligence (AI) can enhance the diagnostic and prognostic capabilities of cardiac computed tomography (CCT), and to address where AI can most meaningfully improve diagnostic accuracy, workflow efficiency, and patient care. RECENT FINDINGS: AI is transforming cardiac CT across the entire imaging pathway. By applying AI algorithms, recent studies have refined the assessment of coronary artery calcium (CAC), improved plaque characterization, and detected subtle lesions that might evade traditional detection methods. AI further enables non-invasive assessment of ischemia (reduced blood flow), aids in the evaluation of myocardial infarction, analyzes adipose tissue surrounding the heart, improves image quality, and provides valuable prognostic insights for risk stratification. This comprehensive review explores the transformative potential of AI in cardiac CT, highlighting its role in accurate diagnosis, precise risk stratification, and personalized management of cardiovascular disease. Through collaboration between AI technology and clinical expertise, we envision a future where cardiac CT imaging is more powerful, efficient, and patient-centered, ultimately leading to improved outcomes in cardiovascular medicine. Continued standardization, external validation, and clinician education will be essential to realize this impact in routine practice.",
-      "year": 2026,
-      "published_at": "2026-11-05",
-      "venue": "Current Cardiology Reports",
-      "doi": "10.1007/s11886-026-02443-8",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225292723",
-      "source_url": "https://doi.org/10.1007/s11886-026-02443-8",
-      "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11886-026-02443-8.pdf",
-      "oa_status": "hybrid",
-      "license": "cc-by",
-      "suggested_category": "Surveys & Roadmaps",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-04T00:29:58.987324+00:00"
+      "discovered_at": "2026-12-05T06:51:24.334829+00:00"
     }
   ]
 }
