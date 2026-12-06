@@ -1,32 +1,32 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-05T06:51:24.499161+00:00",
+  "generated_at": "2026-12-06T06:39:36.251804+00:00",
   "range": {
-    "from": "2026-11-06",
-    "to": "2026-12-05"
+    "from": "2026-11-07",
+    "to": "2026-12-06"
   },
-  "count": 101,
+  "count": 100,
   "source_health": {
     "arxiv": {
       "ok": true,
-      "count": 47,
-      "seconds": 1.23
+      "count": 43,
+      "seconds": 4.84
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 5.32
+      "seconds": 5.59
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 6.46
+      "seconds": 8.64
     },
     "upstream_awesome": {
       "ok": true,
       "count": 5,
-      "seconds": 0.91
+      "seconds": 0.71
     }
   },
   "public_profile": {
@@ -76,6 +76,33 @@
   },
   "candidates": [
     {
+      "stable_id": "doi:10.1145/3828611.3845656",
+      "title": "End-to-End Autonomous Generation of Human Assembly Plans",
+      "authors": [
+        "Faustin Arion von Arx",
+        "Millicent Schlafly",
+        "Mark Fuge"
+      ],
+      "abstract": "Turning a CAD design into an assembly plan is still largely done by hand, requiring engineers to reason about geometric feasibility, tool access, stability, and the ergonomics of human assembly. In this work, we encode long-established design for assembly (DfA) principles into a contained, end-to-end approach for generating assembly plans. Our approach takes only a mesh assembly and produces either a step-by-step assembly manual or a structured failure report, requiring no joint metadata, fastener annotations, or additional information. Four major components of a manufacturing plan are addressed autonomously: an assembly tool list, the assembly sequence and subassemblies, an assembly manual, and design feedback for improving assemblability. For determining the sequence plan, we systematically disassemble the object in a physics simulator and apply a cost function that encodes DfA principles. Manual generation, tool labelling, and assembly feedback rely primarily on multimodal large language models. Compared with a baseline that always removes the outermost part first from Tian et al. [2024], DfA-aware sequence planning reduces simulated assembly time, measured with a robot-arm assembly-time proxy, by 35% on 136 assemblies of 5 to 30 parts. The correct tool is selected for 88.6% of assembly steps. A vision-language model judge compares the generated manuals against ablated variants, identifying which page elements carry the information a reader needs. The presented approach and open-source code are available for use by engineers or AI agents looking to rapidly accelerate the creation of manufacturing plans for a given product design.",
+      "year": 2026,
+      "published_at": "2026-12-06",
+      "venue": "ACM Symposium on Computational Fabrication (SCF)",
+      "doi": "10.1145/3828611.3845656",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7220950444",
+      "source_url": "https://doi.org/10.1145/3828611.3845656",
+      "pdf_url": "",
+      "oa_status": "hybrid",
+      "license": "cc-by",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-06T06:39:36.180547+00:00"
+    },
+    {
       "stable_id": "doi:10.1093/europace/euag332",
       "title": "Age-Specific Outcomes of Edoxaban Monotherapy Versus Dual Antithrombotic Therapy in Patients with Atrial Fibrillation and Stable Coronary Artery Disease: A Secondary Analysis of the EPIC-CAD Randomized Controlled Trial",
       "authors": [
@@ -122,24 +149,24 @@
         "Crossref"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.434532+00:00"
+      "discovered_at": "2026-12-06T06:39:36.182384+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11892574/v1",
       "title": "SpectraGate-3D: A Fuzzy Confidence-Guided Gated Convolution and Fast Fourier Generative Adversarial Network for High-Fidelity 3D Image Inpainting under Severe Data Loss",
       "authors": [
-        "Pujari Suresh Kumar¹",
+        "Pujari Suresh Kumar",
         "Sushama Rani Dutta"
       ],
       "abstract": "Abstract Three dimensional (3D) images are often incomplete: magnetic resonance imaging (MRI) omits slices, computed tomography (CT) abounds with clipped planes at the edge of the field of view and depth scans omit occluded surfaces. We introduce SpectraGate-3D, a hybrid CNN-GAN for 3D image inpainting, consisting of three computational-intelligence parts: a zero-order Takagi-Sugeno fuzzy module, which transforms each voxel's distance to the observed data into a learnable confidence map, fuzzy-gated 3D convolutions, based on this confidence map, and a 3D fast Fourier convolution bottleneck, which assigns each voxel a receptive field encompassing the entire volume. The generator is trained against a spectrally normalised 3D PatchGAN with a tri-planar perceptual loss. The model is tested on brain MRI (BraTS 2020), chest CT and computer-aided design (CAD) shapes (ModelNet10) across five degradation families and 10–60% missing data with paired wilcoxon tests, three training seeds, distribution-shift studies and three applications. In comparison with partial convolutions, SpectraGate-3D achieves 0.75–0.76 dB higher hole peak signal-to-noise ratio (PSNR) and is within 0.41 ± 0.07 dB of a capacity-matched 3D U-Net while consuming less GPU memory and generating less oversmoothed fills. It achieves much better 3D hole completion than the 3D U-Net on MRI (+ 0.29 dB) and CAD shapes (+ 0.040 hole intersection-over-union), and the best shape completion under occlusion. We find from the ablations that, the Fourier bottleneck and perceptual loss improve the accuracy, the adversarial loss trades off around 0.4 dB of the PSNR for sharpness, and the fuzzy module provides interpretability but not accuracy.",
       "year": 2026,
       "published_at": "2026-12-04",
-      "venue": "",
+      "venue": "Research Square",
       "doi": "10.21203/rs.3.rs-11892574/v1",
       "arxiv_id": "",
-      "openalex_id": "",
+      "openalex_id": "https://openalex.org/W7242624797",
       "source_url": "https://doi.org/10.21203/rs.3.rs-11892574/v1",
-      "pdf_url": "",
+      "pdf_url": "https://www.researchsquare.com/article/rs-11892574/v1.pdf?c=1796397189000",
       "oa_status": "unknown",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "suggested_category": "CAD Generation",
@@ -147,10 +174,11 @@
         "摘要命中 computer-aided design"
       ],
       "source_names": [
+        "OpenAlex",
         "Crossref"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.439685+00:00"
+      "discovered_at": "2026-12-06T06:39:36.154482+00:00"
     },
     {
       "stable_id": "doi:10.1108/978-1-80791-898-920261017",
@@ -177,7 +205,36 @@
         "Crossref"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.442205+00:00"
+      "discovered_at": "2026-12-06T06:39:36.192568+00:00"
+    },
+    {
+      "stable_id": "doi:10.1007/s10554-026-03850-2",
+      "title": "Diagnostic performance of expert physicians versus general-purpose artificial intelligence using standardized static coronary CT images: a dual-reference validation study",
+      "authors": [
+        "Sefa Okar",
+        "Ziya Gökalp Bilgel",
+        "Isa Gokturk Balcı",
+        "Gürcan Erbay",
+        "Mustafa YILMAZ"
+      ],
+      "abstract": "Background: Coronary CT angiography (CCTA) is a first-line diagnostic modality for coronary artery disease (CAD), yet its interpretation requires significant expert experience. Although general-purpose multimodal artificial intelligence (GP-AI) models have shown promise in text-based medical tasks, their visual diagnostic performance in evaluating complex CCTA data remains poorly defined. Methods: This single-center retrospective study included 63 patients (252 vessel-based image sets) who underwent both CCTA and invasive coronary angiography. Expert physician consensus and four frontier GP-AI models (GPT-4o, Gemini 2.5, Claude 3.5 Sonnet, and Grok 4) evaluated identical standardized static images using a zero-shot approach with default generation parameters. Obstructive disease was defined as ≥ 50% luminal stenosis. Diagnostic performance was validated against expert consensus for plaque characterization and quantitative coronary angiography (QCA) for stenosis severity. Results: Expert consensus demonstrated robust agreement with QCA across all coronary territories (κ = 0.774–0.933, p < 0.001). In contrast, a marked performance disparity was observed for the GP-AI models; none achieved statistically significant agreement with QCA in the prognostically critical left anterior descending (LAD) or left main coronary arteries (LMCA) (p > 0.05). While Gemini 2.5 showed a moderate correlation in the right coronary artery (ICC = 0.515), overall continuous stenosis assessment and plaque characterization remained uniformly limited and clinically unreliable across all models. Conclusion: Expert physician interpretation remains the reference standard for CCTA. Current frontier GP-AI models are not suitable for independent clinical interpretation of coronary imaging, particularly in anatomically complex segments. These findings emphasize that general visual reasoning cannot yet replace domain-specific cardiovascular AI solutions or expert clinical judgment in specialized radiological tasks.",
+      "year": 2026,
+      "published_at": "2026-12-04",
+      "venue": "The International Journal of Cardiovascular Imaging",
+      "doi": "10.1007/s10554-026-03850-2",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7128420479",
+      "source_url": "https://doi.org/10.1007/s10554-026-03850-2",
+      "pdf_url": "https://www.researchsquare.com/article/rs-9135888/latest.pdf",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-06T06:39:36.085129+00:00"
     },
     {
       "stable_id": "arxiv:2612.05143",
@@ -210,10 +267,10 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.311697+00:00"
+      "discovered_at": "2026-12-06T06:39:36.056984+00:00"
     },
     {
-      "stable_id": "openalex:w7242542709",
+      "stable_id": "doi:10.48550/arxiv.2612.05143",
       "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
       "authors": [
         "Tao Wu",
@@ -227,13 +284,13 @@
       "year": 2026,
       "published_at": "2026-12-03",
       "venue": "arXiv",
-      "doi": "",
+      "doi": "10.48550/arxiv.2612.05143",
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7242542709",
       "source_url": "https://arxiv.org/abs/2612.05143",
       "pdf_url": "https://arxiv.org/pdf/2612.05143",
       "oa_status": "green",
-      "license": "",
+      "license": "cc-by",
       "suggested_category": "LLM, VLM & CAD Agents",
       "matched_terms": [
         "标题命中 computer-aided design"
@@ -242,7 +299,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.344423+00:00"
+      "discovered_at": "2026-12-06T06:39:36.079595+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11695938/v1",
@@ -252,7 +309,7 @@
         "Yaxin Li",
         "Wendong Li"
       ],
-      "abstract": "Abstract The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
+      "abstract": "The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
       "year": 2026,
       "published_at": "2026-12-03",
       "venue": "Research Square",
@@ -261,18 +318,17 @@
       "openalex_id": "https://openalex.org/W7242494770",
       "source_url": "https://doi.org/10.21203/rs.3.rs-11695938/v1",
       "pdf_url": "https://www.researchsquare.com/article/rs-11695938/latest.pdf",
-      "oa_status": "unknown",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "oa_status": "green",
+      "license": "cc-by",
       "suggested_category": "CAD Editing, Constraints & Verification",
       "matched_terms": [
         "摘要命中 computer-aided design"
       ],
       "source_names": [
-        "OpenAlex",
-        "Crossref"
+        "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.325713+00:00"
+      "discovered_at": "2026-12-06T06:39:36.070532+00:00"
     },
     {
       "stable_id": "arxiv:2612.06015",
@@ -305,7 +361,38 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.311418+00:00"
+      "discovered_at": "2026-12-06T06:39:36.056705+00:00"
+    },
+    {
+      "stable_id": "doi:10.3390/diagnostics16234110",
+      "title": "Image-Domain GAN-Based Denoising for Low-Dose Chest CT: A Paired Seven-Scanner Phantom Study of Image Quality and Computer-Aided Nodule Detection",
+      "authors": [
+        "Kaiqing Yao",
+        "Zhiyuan Zhang",
+        "Yang Li",
+        "Xue Jiang",
+        "Liang Lv",
+        "Guangpeng Zhang",
+        "Fa-Jin Lv"
+      ],
+      "abstract": "Background/Objectives: We assessed how AiR Denoising (AiR), an image-domain generative adversarial network denoiser, affected image quality and computer-aided detection (CAD) of nodules in low-dose chest computed tomography. Methods: A 14-nodule Lungman phantom was scanned at multiple doses on seven scanners. CAD analyzed 114 pairs of original and AiR-processed thin-section series. Two radiologists rated image quality at one target nodule. Region-of-interest (ROI) measurements targeted two 8 mm ground-glass nodules (GGNs), using 5 mm filtered back projection (FBP) across seven scanners and thin sections on two. Scanner-clustered exact permutation tests were primary. Results: Pooled CAD sensitivity decreased from 1548/1596 (97.0%) to 1537/1596 (96.3%). The equal-scanner mean change was −0.7 percentage points (exact p = 0.062). A supportive series-level paired analysis showed a decrease (p = 0.008). Discordant detections involved only the two 3 mm nodules. The pure GGN accounted for 13 of 14 losses and all three gains. On 5 mm FBP, equal-scanner noise reduction and contrast-to-noise ratio gain were 33.5% and 57.6% (both adjusted p = 0.023). No reader-rated domain changed significantly after multiplicity adjustment in the primary analysis. FBP met the original ROI thresholds at lower doses with AiR than without it in 13/14 scanner–GGN pairs. On Scanner D, 0.30 mGy with AiR met the original composite criteria using a 13-nodule CAD subset. CAD detected 13/14 nodules versus 14/14 at 0.46 mGy without AiR. None of the three lower-dose candidates passed when 14/14 detection was required. Conclusions: AiR reduced noise and increased contrast-to-noise ratio on 5 mm FBP. The small decline in CAD sensitivity did not reach statistical significance in the primary analysis. Exploratory dose findings require validation in patients.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "Diagnostics",
+      "doi": "10.3390/diagnostics16234110",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242371550",
+      "source_url": "https://doi.org/10.3390/diagnostics16234110",
+      "pdf_url": "https://www.mdpi.com/2075-4418/16/23/4110/pdf",
+      "oa_status": "gold",
+      "license": "cc-by",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-06T06:39:36.152824+00:00"
     },
     {
       "stable_id": "arxiv:2612.06233",
@@ -333,7 +420,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.311162+00:00"
+      "discovered_at": "2026-12-06T06:39:36.056441+00:00"
     },
     {
       "stable_id": "arxiv:2612.03899",
@@ -366,7 +453,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-05T06:51:24.311957+00:00"
+      "discovered_at": "2026-12-06T06:39:36.057228+00:00"
     },
     {
       "stable_id": "doi:10.1093/ijpemst/afjag002",
@@ -392,7 +479,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.322650+00:00"
+      "discovered_at": "2026-12-06T06:39:36.067140+00:00"
     },
     {
       "stable_id": "arxiv:2612.02631",
@@ -423,7 +510,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-05T06:51:24.312361+00:00"
+      "discovered_at": "2026-12-06T06:39:36.057650+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.02631",
@@ -453,7 +540,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-05T06:51:24.325429+00:00"
+      "discovered_at": "2026-12-06T06:39:36.069382+00:00"
     },
     {
       "stable_id": "arxiv:2612.01955",
@@ -485,7 +572,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.312988+00:00"
+      "discovered_at": "2026-12-06T06:39:36.058268+00:00"
     },
     {
       "stable_id": "arxiv:2612.02373",
@@ -518,7 +605,36 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.312669+00:00"
+      "discovered_at": "2026-12-06T06:39:36.057963+00:00"
+    },
+    {
+      "stable_id": "doi:10.1016/j.ijci.2026.100024",
+      "title": "AngioNeXt: A deep learning framework for multi-vessel coronary artery disease classification using coronary angiography",
+      "authors": [
+        "Santhosh Gupta Dogiparthi",
+        "Santhosh Satheesh",
+        "Ajith Ananthakrishna Pillai",
+        "Akinchan Bhardwaj",
+        "K. Jayanthi"
+      ],
+      "abstract": "Background Coronary artery disease (CAD) continues to contribute to cardiovascular deaths. Despite the diagnostic capability of coronary angiography for CAD, manual reading is laborious and highly dependent on observer variability. The proposed work aims to develop AngioNeXt, a deep learning framework that can classify coronary vessels in angiograms automatically. Materials and methods The AngioNeXt framework consists of CLAHE-based image enhancement, unsupervised segmentation of vessels through PCA-KMeans, width-profile based stenosis estimation, and four-class classification of coronary arteries by fine-tuned ConvNeXt-Tiny. AngioNeXt was developed using images of 80 patients with CAD from JIPMER, where class-weighting, augmentation, cosine annealing, and early stopping were used. 80:20 split, stratified five-fold cross-validation, and 3000-bootstrap sampling for 95% confidence intervals were done for the evaluation. Results Accuracy and macro-AUC scores of AngioNeXt were 81.25% and 0.874, respectively, on the single-split. Five-fold cross-validation produced accuracy and macro-AUC scores of 60.00% ± 7.13% and 0.713 ± 0.094, respectively. The bootstrapped 95% confidence interval was 0.488–0.700, and the mean inference time per image was 107.94 ms/image. Conclusion AngioNext allows for fast automated classification with vessel-level interpretability, stressing the need for rigorous evaluation and multicenter validation before further clinical application.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "International Journal of Cardiology Innovations",
+      "doi": "10.1016/j.ijci.2026.100024",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7242458983",
+      "source_url": "https://doi.org/10.1016/j.ijci.2026.100024",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S3051445226000249/pdf",
+      "oa_status": "hybrid",
+      "license": "cc-by-nc",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-06T06:39:36.077112+00:00"
     },
     {
       "stable_id": "arxiv:2611.40526",
@@ -552,7 +668,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-05T06:51:24.313614+00:00"
+      "discovered_at": "2026-12-06T06:39:36.058921+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40526",
@@ -586,7 +702,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-05T06:51:24.327604+00:00"
+      "discovered_at": "2026-12-06T06:39:36.072521+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842261",
@@ -618,7 +734,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.328236+00:00"
+      "discovered_at": "2026-12-06T06:39:36.072746+00:00"
     },
     {
       "stable_id": "arxiv:2612.00173",
@@ -650,7 +766,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.313256+00:00"
+      "discovered_at": "2026-12-06T06:39:36.058551+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.00173",
@@ -682,7 +798,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.424018+00:00"
+      "discovered_at": "2026-12-06T06:39:36.170303+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842167",
@@ -713,7 +829,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.395376+00:00"
+      "discovered_at": "2026-12-06T06:39:36.141408+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40080",
@@ -744,7 +860,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.326264+00:00"
+      "discovered_at": "2026-12-06T06:39:36.070798+00:00"
     },
     {
       "stable_id": "arxiv:2611.38444",
@@ -777,7 +893,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.314441+00:00"
+      "discovered_at": "2026-12-06T06:39:36.059759+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.38444",
@@ -810,7 +926,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.327832+00:00"
+      "discovered_at": "2026-12-06T06:39:36.071927+00:00"
     },
     {
       "stable_id": "doi:10.32996/jcsts.2026.8.22",
@@ -837,7 +953,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.326827+00:00"
+      "discovered_at": "2026-12-06T06:39:36.071352+00:00"
     },
     {
       "stable_id": "arxiv:2611.37262",
@@ -872,7 +988,7 @@
         "arXiv"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-05T06:51:24.315070+00:00"
+      "discovered_at": "2026-12-06T06:39:36.060390+00:00"
     },
     {
       "stable_id": "arxiv:2611.37350",
@@ -902,7 +1018,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.314842+00:00"
+      "discovered_at": "2026-12-06T06:39:36.060162+00:00"
     },
     {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
@@ -931,7 +1047,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.415119+00:00"
+      "discovered_at": "2026-12-06T06:39:36.161896+00:00"
     },
     {
       "stable_id": "arxiv:2611.33617",
@@ -963,7 +1079,7 @@
         "arXiv"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.315498+00:00"
+      "discovered_at": "2026-12-06T06:39:36.060842+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.33617",
@@ -995,7 +1111,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.326484+00:00"
+      "discovered_at": "2026-12-06T06:39:36.071017+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -1026,7 +1142,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.331282+00:00"
+      "discovered_at": "2026-12-06T06:39:36.075570+00:00"
     },
     {
       "stable_id": "doi:10.18260/1-2--61327",
@@ -1054,7 +1170,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.322139+00:00"
+      "discovered_at": "2026-12-06T06:39:36.066612+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -1087,7 +1203,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.400535+00:00"
+      "discovered_at": "2026-12-06T06:39:36.146531+00:00"
     },
     {
       "stable_id": "arxiv:2611.31661",
@@ -1118,7 +1234,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.315941+00:00"
+      "discovered_at": "2026-12-06T06:39:36.061280+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.31661",
@@ -1149,7 +1265,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.382914+00:00"
+      "discovered_at": "2026-12-06T06:39:36.127924+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -1176,7 +1292,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.393580+00:00"
+      "discovered_at": "2026-12-06T06:39:36.139274+00:00"
     },
     {
       "stable_id": "doi:10.1007/978-3-032-38186-6_44",
@@ -1206,7 +1322,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.316195+00:00"
+      "discovered_at": "2026-12-06T06:39:36.061544+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -1237,7 +1353,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.338939+00:00"
+      "discovered_at": "2026-12-06T06:39:36.083938+00:00"
     },
     {
       "stable_id": "arxiv:2611.28853",
@@ -1267,7 +1383,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.316604+00:00"
+      "discovered_at": "2026-12-06T06:39:36.061957+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -1297,7 +1413,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.420930+00:00"
+      "discovered_at": "2026-12-06T06:39:36.167354+00:00"
     },
     {
       "stable_id": "doi:10.3390/polym18222916",
@@ -1327,7 +1443,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.403816+00:00"
+      "discovered_at": "2026-12-06T06:39:36.150393+00:00"
     },
     {
       "stable_id": "doi:10.1038/s44334-026-00123-7",
@@ -1362,7 +1478,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.407022+00:00"
+      "discovered_at": "2026-12-06T06:39:36.154103+00:00"
     },
     {
       "stable_id": "doi:10.3390/jcm15229106",
@@ -1394,7 +1510,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.396311+00:00"
+      "discovered_at": "2026-12-06T06:39:36.142733+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -1419,7 +1535,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.322953+00:00"
+      "discovered_at": "2026-12-06T06:39:36.067433+00:00"
     },
     {
       "stable_id": "arxiv:2611.28197",
@@ -1449,7 +1565,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.316983+00:00"
+      "discovered_at": "2026-12-06T06:39:36.062329+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28197",
@@ -1479,7 +1595,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.426009+00:00"
+      "discovered_at": "2026-12-06T06:39:36.172683+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -1507,7 +1623,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-05T06:51:24.421239+00:00"
+      "discovered_at": "2026-12-06T06:39:36.167678+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -1534,7 +1650,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.332604+00:00"
+      "discovered_at": "2026-12-06T06:39:36.077916+00:00"
     },
     {
       "stable_id": "doi:10.3390/ijms272210399",
@@ -1560,7 +1676,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.334143+00:00"
+      "discovered_at": "2026-12-06T06:39:36.078718+00:00"
     },
     {
       "stable_id": "arxiv:2611.26003",
@@ -1590,7 +1706,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.317261+00:00"
+      "discovered_at": "2026-12-06T06:39:36.062613+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -1620,7 +1736,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.414573+00:00"
+      "discovered_at": "2026-12-06T06:39:36.160904+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -1653,7 +1769,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-05T06:51:24.354768+00:00"
+      "discovered_at": "2026-12-06T06:39:36.099319+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -1685,7 +1801,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.321898+00:00"
+      "discovered_at": "2026-12-06T06:39:36.066362+00:00"
     },
     {
       "stable_id": "arxiv:2611.24681",
@@ -1720,7 +1836,7 @@
         "arXiv"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.317829+00:00"
+      "discovered_at": "2026-12-06T06:39:36.063150+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -1755,7 +1871,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.328712+00:00"
+      "discovered_at": "2026-12-06T06:39:36.073417+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24349933",
@@ -1780,7 +1896,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.399330+00:00"
+      "discovered_at": "2026-12-06T06:39:36.144971+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -1810,7 +1926,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.337659+00:00"
+      "discovered_at": "2026-12-06T06:39:36.082752+00:00"
     },
     {
       "stable_id": "arxiv:2611.25228",
@@ -1865,7 +1981,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.317588+00:00"
+      "discovered_at": "2026-12-06T06:39:36.062914+00:00"
     },
     {
       "stable_id": "arxiv:2611.22903",
@@ -1896,7 +2012,7 @@
         "arXiv"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.318079+00:00"
+      "discovered_at": "2026-12-06T06:39:36.063403+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -1927,7 +2043,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.323560+00:00"
+      "discovered_at": "2026-12-06T06:39:36.068050+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -1957,7 +2073,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.345646+00:00"
+      "discovered_at": "2026-12-06T06:39:36.091772+00:00"
     },
     {
       "stable_id": "arxiv:2611.22563",
@@ -1990,7 +2106,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.318489+00:00"
+      "discovered_at": "2026-12-06T06:39:36.063828+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -2023,7 +2139,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.327363+00:00"
+      "discovered_at": "2026-12-06T06:39:36.072274+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -2053,7 +2169,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.323859+00:00"
+      "discovered_at": "2026-12-06T06:39:36.068343+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24299329",
@@ -2080,7 +2196,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.388966+00:00"
+      "discovered_at": "2026-12-06T06:39:36.134741+00:00"
     },
     {
       "stable_id": "arxiv:2611.22565",
@@ -2110,7 +2226,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.318288+00:00"
+      "discovered_at": "2026-12-06T06:39:36.063624+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -2140,7 +2256,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.423237+00:00"
+      "discovered_at": "2026-12-06T06:39:36.169588+00:00"
     },
     {
       "stable_id": "arxiv:2611.20451",
@@ -2175,7 +2291,7 @@
         "arXiv"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-05T06:51:24.318996+00:00"
+      "discovered_at": "2026-12-06T06:39:36.064332+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.20451",
@@ -2210,7 +2326,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-05T06:51:24.324341+00:00"
+      "discovered_at": "2026-12-06T06:39:36.068835+00:00"
     },
     {
       "stable_id": "doi:10.20998/2313-8890.2026.10.19",
@@ -2238,7 +2354,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.339284+00:00"
+      "discovered_at": "2026-12-06T06:39:36.084295+00:00"
     },
     {
       "stable_id": "arxiv:2611.21707",
@@ -2265,7 +2381,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.318725+00:00"
+      "discovered_at": "2026-12-06T06:39:36.064067+00:00"
     },
     {
       "stable_id": "doi:10.55942/jeht.v2i2.2375",
@@ -2295,7 +2411,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-05T06:51:24.321626+00:00"
+      "discovered_at": "2026-12-06T06:39:36.066096+00:00"
     },
     {
       "stable_id": "doi:10.1080/20464177.2026.2763301",
@@ -2323,7 +2439,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.347444+00:00"
+      "discovered_at": "2026-12-06T06:39:36.092259+00:00"
     },
     {
       "stable_id": "doi:10.1002/jomd.70006",
@@ -2354,7 +2470,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.323307+00:00"
+      "discovered_at": "2026-12-06T06:39:36.067792+00:00"
     },
     {
       "stable_id": "doi:10.64898/2026.11.11.26367872",
@@ -2382,7 +2498,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.342002+00:00"
+      "discovered_at": "2026-12-06T06:39:36.086930+00:00"
     },
     {
       "stable_id": "arxiv:2611.16184",
@@ -2414,7 +2530,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.319347+00:00"
+      "discovered_at": "2026-12-06T06:39:36.064623+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.16184",
@@ -2446,7 +2562,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.324619+00:00"
+      "discovered_at": "2026-12-06T06:39:36.069116+00:00"
     },
     {
       "stable_id": "doi:10.3390/wevj17110593",
@@ -2473,7 +2589,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.423741+00:00"
+      "discovered_at": "2026-12-06T06:39:36.170843+00:00"
     },
     {
       "stable_id": "doi:10.54448/mdnt26s402",
@@ -2503,7 +2619,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.405972+00:00"
+      "discovered_at": "2026-12-06T06:39:36.152457+00:00"
     },
     {
       "stable_id": "arxiv:2611.15459",
@@ -2533,7 +2649,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.319621+00:00"
+      "discovered_at": "2026-12-06T06:39:36.064900+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.23994986",
@@ -2564,7 +2680,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.344650+00:00"
+      "discovered_at": "2026-12-06T06:39:36.090141+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.rineng.2026.114086",
@@ -2592,7 +2708,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.329050+00:00"
+      "discovered_at": "2026-12-06T06:39:36.073185+00:00"
     },
     {
       "stable_id": "doi:10.14797/mdcvj.1917",
@@ -2635,7 +2751,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.332033+00:00"
+      "discovered_at": "2026-12-06T06:39:36.076251+00:00"
     },
     {
       "stable_id": "doi:10.31083/rcm53475",
@@ -2671,7 +2787,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.398082+00:00"
+      "discovered_at": "2026-12-06T06:39:36.144323+00:00"
     },
     {
       "stable_id": "openalex:w7225934142",
@@ -2696,7 +2812,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-05T06:51:24.336970+00:00"
+      "discovered_at": "2026-12-06T06:39:36.081689+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3836073",
@@ -2730,7 +2846,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-05T06:51:24.322372+00:00"
+      "discovered_at": "2026-12-06T06:39:36.066856+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835182",
@@ -2762,7 +2878,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2026-12-05T06:51:24.325167+00:00"
+      "discovered_at": "2026-12-06T06:39:36.069770+00:00"
     },
     {
       "stable_id": "doi:10.1145/3767308.3835531",
@@ -2794,7 +2910,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.335371+00:00"
+      "discovered_at": "2026-12-06T06:39:36.078960+00:00"
     },
     {
       "stable_id": "doi:10.66128/ijaiir202602.1",
@@ -2829,7 +2945,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.326001+00:00"
+      "discovered_at": "2026-12-06T06:39:36.070223+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.jestch.2026.102594",
@@ -2858,7 +2974,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-05T06:51:24.355179+00:00"
+      "discovered_at": "2026-12-06T06:39:36.100472+00:00"
     },
     {
       "stable_id": "doi:10.1145/3842505",
@@ -2890,7 +3006,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.348335+00:00"
+      "discovered_at": "2026-12-06T06:39:36.094390+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24089207",
@@ -2915,7 +3031,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.431187+00:00"
+      "discovered_at": "2026-12-06T06:39:36.179389+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.13344",
@@ -2942,7 +3058,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-05T06:51:24.432626+00:00"
+      "discovered_at": "2026-12-06T06:39:36.180018+00:00"
     },
     {
       "stable_id": "arxiv:2611.11470",
@@ -2975,7 +3091,7 @@
         "arXiv"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-05T06:51:24.319859+00:00"
+      "discovered_at": "2026-12-06T06:39:36.065119+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.11470",
@@ -3008,7 +3124,7 @@
         "OpenAlex"
       ],
       "relevance_score": 14,
-      "discovered_at": "2026-12-05T06:51:24.324077+00:00"
+      "discovered_at": "2026-12-06T06:39:36.068569+00:00"
     },
     {
       "stable_id": "arxiv:2611.10653",
@@ -3035,7 +3151,7 @@
         "arXiv"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-05T06:51:24.320558+00:00"
+      "discovered_at": "2026-12-06T06:39:36.065840+00:00"
     },
     {
       "stable_id": "arxiv:2611.10798",
@@ -3065,170 +3181,7 @@
         "arXiv"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.320133+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.09401",
-      "title": "PhyCAD: Physics-Aware Text-to-CAD Generation via Hierarchical Reinforcement Learning",
-      "authors": [
-        "Yuxin Cui",
-        "Weijie Zheng",
-        "Zhengyang Li",
-        "Han Wang",
-        "Wenjie Feng",
-        "Qiyu Kang"
-      ],
-      "abstract": "Language-driven computer-aided design (CAD) generation enables the creation of editable parametric models from text, yet geometric correctness alone does not ensure physical feasibility. We present PhyCAD, a framework for physics-aware Text-to-CAD generation that trains language models to produce executable CadQuery programs under geometric and physical constraints. To support this setting, we construct a Text-to-CAD dataset that links parametric CAD models with geometric specifications, loading conditions, and physical constraints. We further develop an automated CAD--CAE verifier that combines program execution, geometric checks, and finite element analysis to provide feedback for model training. A key learning challenge is to prioritize joint satisfaction of geometric and physical constraints while retaining informative feedback on partial progress. A flat aggregation of heterogeneous rewards can obscure this priority, allowing improvements in individual criteria to compensate for unmet design requirements. We therefore introduce a Hierarchical Balanced Advantage for Group Relative Policy Optimization, grouping candidates into levels according to their verification status and combining between-level progress with objective-wise peer ranking within each level. This formulation preserves cross-level priority in the training signal while providing fine-grained feedback for satisfying constraints and improving feasible designs. Experiments across multiple language models show that PhyCAD consistently improves joint geometric and physical constraint satisfaction. These results demonstrate the value of verifiable engineering feedback for advancing language-driven CAD generation beyond geometric reconstruction toward physics-aware design.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.09401",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.09401v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.09401v1",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "标题命中 text-to-cad",
-        "摘要命中 computer-aided design",
-        "摘要命中 parametric CAD",
-        "标题命中 CAD generation"
-      ],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 14,
-      "discovered_at": "2026-12-05T06:51:24.320992+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.09401",
-      "title": "PhyCAD: Physics-Aware Text-to-CAD Generation via Hierarchical Reinforcement Learning",
-      "authors": [
-        "Yuxin Cui",
-        "Weijie Zheng",
-        "Zhengyang Li",
-        "Han Wang",
-        "Wenjie Feng",
-        "Qiyu Kang"
-      ],
-      "abstract": "Language-driven computer-aided design (CAD) generation enables the creation of editable parametric models from text, yet geometric correctness alone does not ensure physical feasibility. We present PhyCAD, a framework for physics-aware Text-to-CAD generation that trains language models to produce executable CadQuery programs under geometric and physical constraints. To support this setting, we construct a Text-to-CAD dataset that links parametric CAD models with geometric specifications, loading conditions, and physical constraints. We further develop an automated CAD--CAE verifier that combines program execution, geometric checks, and finite element analysis to provide feedback for model training. A key learning challenge is to prioritize joint satisfaction of geometric and physical constraints while retaining informative feedback on partial progress. A flat aggregation of heterogeneous rewards can obscure this priority, allowing improvements in individual criteria to compensate for unmet design requirements. We therefore introduce a Hierarchical Balanced Advantage for Group Relative Policy Optimization, grouping candidates into levels according to their verification status and combining between-level progress with objective-wise peer ranking within each level. This formulation preserves cross-level priority in the training signal while providing fine-grained feedback for satisfying constraints and improving feasible designs. Experiments across multiple language models show that PhyCAD consistently improves joint geometric and physical constraint satisfaction. These results demonstrate the value of verifiable engineering feedback for advancing language-driven CAD generation beyond geometric reconstruction toward physics-aware design.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.09401",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225655858",
-      "source_url": "https://arxiv.org/abs/2611.09401",
-      "pdf_url": "https://arxiv.org/pdf/2611.09401",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "标题命中 text-to-cad",
-        "摘要命中 computer-aided design",
-        "摘要命中 parametric CAD",
-        "标题命中 CAD generation"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 14,
-      "discovered_at": "2026-12-05T06:51:24.331657+00:00"
-    },
-    {
-      "stable_id": "arxiv:2611.10063",
-      "title": "Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions",
-      "authors": [
-        "Carson Rodrigues",
-        "Clive Rodrigues",
-        "Aravind Reddy G"
-      ],
-      "abstract": "When a large language model (LLM) agent writes parametric CAD code from a natural-language specification, syntactic success decouples from semantic correctness. We release a benchmark and harness that measure this gap directly: 13 specification tasks whose every requirement maps to machine-checkable properties of the produced B-rep, measured by the kernel against published tolerance bands, with reference solutions and the full graded attempt corpus. The exact, self-audited oracle isolates two quantities no prior CAD benchmark reports: the silent-failure rate (a valid, renderable solid, an explicit completion claim, and at least one failed semantic check) and completion-claim calibration. Across four models from four vendors (156 attempts per architecture), single-shot agents claimed completion on 98% of attempts and were silently wrong on 14.1%; a tool-use loop that enforces measure-then-claim cut silent failures to 3.2% and raised claim precision from 64% to 96%, and a four-model ablation attributes the change to the claim contract rather than the feedback. A planner-coder-checker pipeline matched that precision at lower coverage with no success gain. Stated confidence was miscalibrated single-shot (ECE 0.32) and became informative under verification for three of four models. Hardening our own oracle flipped 18 of 519 regraded verdicts from pass to fail and none in reverse; a blind expert audit overturned 3 of the 18 silent failures outside the one ambiguously specified task; and fourfold scaling of every tolerance band leaves the contrast intact.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "arXiv",
-      "doi": "",
-      "arxiv_id": "2611.10063",
-      "openalex_id": "",
-      "source_url": "https://arxiv.org/abs/2611.10063v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.10063v1",
-      "oa_status": "green",
-      "license": "arXiv",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 b-rep",
-        "摘要命中 parametric CAD"
-      ],
-      "source_names": [
-        "arXiv"
-      ],
-      "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.321243+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.10063",
-      "title": "Done Is Not Correct: Measuring Silent Failures and Self-Verification Calibration When LLM Agents Take CAD Actions",
-      "authors": [
-        "Carson CONCEPTION Rodrigues",
-        "Clive Rodrigues",
-        "Aravind Reddy G"
-      ],
-      "abstract": "When a large language model (LLM) agent writes parametric CAD code from a natural-language specification, syntactic success decouples from semantic correctness. We release a benchmark and harness that measure this gap directly: 13 specification tasks whose every requirement maps to machine-checkable properties of the produced B-rep, measured by the kernel against published tolerance bands, with reference solutions and the full graded attempt corpus. The exact, self-audited oracle isolates two quantities no prior CAD benchmark reports: the silent-failure rate (a valid, renderable solid, an explicit completion claim, and at least one failed semantic check) and completion-claim calibration. Across four models from four vendors (156 attempts per architecture), single-shot agents claimed completion on 98% of attempts and were silently wrong on 14.1%; a tool-use loop that enforces measure-then-claim cut silent failures to 3.2% and raised claim precision from 64% to 96%, and a four-model ablation attributes the change to the claim contract rather than the feedback. A planner-coder-checker pipeline matched that precision at lower coverage with no success gain. Stated confidence was miscalibrated single-shot (ECE 0.32) and became informative under verification for three of four models. Hardening our own oracle flipped 18 of 519 regraded verdicts from pass to fail and none in reverse; a blind expert audit overturned 3 of the 18 silent failures outside the one ambiguously specified task; and fourfold scaling of every tolerance band leaves the contrast intact.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.10063",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225711960",
-      "source_url": "https://arxiv.org/abs/2611.10063",
-      "pdf_url": "https://arxiv.org/pdf/2611.10063",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 b-rep",
-        "摘要命中 parametric CAD"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 9,
-      "discovered_at": "2026-12-05T06:51:24.342431+00:00"
-    },
-    {
-      "stable_id": "doi:10.20517/2574-1209.2026.55",
-      "title": "Multimodality noninvasive imaging in the evaluation of coronary artery disease: a narrative review",
-      "authors": [
-        "Karim Hoyek",
-        "Anthony Bedran",
-        "Elio Haroun",
-        "Joseph Hajj",
-        "Ziad Zalaquett",
-        "Ankit Agrawal",
-        "Daniella Aro Arockiam",
-        "Clement Tan",
-        "Tom Kai Ming Wang"
-      ],
-      "abstract": "Coronary artery disease (CAD) remains a leading cause of cardiovascular morbidity and mortality, and its evaluation has evolved beyond the identification of obstructive epicardial stenosis alone. Contemporary imaging increasingly emphasizes an integrated assessment of coronary anatomy, plaque burden and composition, lesion-specific ischemia, myocardial viability, scar, ventricular remodeling, and coronary microvascular dysfunction. Anatomic and functional imaging provide complementary information regarding coronary atherosclerosis, lesion-specific physiology, inducible ischemia, myocardial blood flow, viability, scar, and microvascular disease, with test selection guided by the clinical question and patient characteristics. Randomized trials of specific imaging-guided strategies have demonstrated differences in diagnostic efficiency, downstream invasive angiography, preventive therapy, revascularization, and procedural complications. In contrast, effects on symptoms and hard cardiovascular outcomes vary according to the population, comparator, and duration of follow-up. Emerging technologies, including artificial intelligence, radiomics, photon-counting computed tomography, molecular imaging, and hybrid imaging, are at different stages of clinical readiness and require varying degrees of further validation before routine implementation. This review summarizes the current role, evidence base, limitations, and future directions of multimodality noninvasive imaging in CAD, providing a practical framework for selecting the appropriate test according to the clinical question and patient profile.",
-      "year": 2026,
-      "published_at": "2026-11-06",
-      "venue": "Vessel Plus",
-      "doi": "10.20517/2574-1209.2026.55",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7225405506",
-      "source_url": "https://doi.org/10.20517/2574-1209.2026.55",
-      "pdf_url": "https://f.oaes.cc/xmlpdf/published/article/38485f8d1e1f04e33140482ed54b68ec/vp6055.pdf",
-      "oa_status": "diamond",
-      "license": "cc-by",
-      "suggested_category": "Surveys & Roadmaps",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-05T06:51:24.334829+00:00"
+      "discovered_at": "2026-12-06T06:39:36.065395+00:00"
     }
   ]
 }
