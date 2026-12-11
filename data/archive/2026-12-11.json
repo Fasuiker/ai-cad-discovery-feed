@@ -1,0 +1,1369 @@
+{
+  "schema_version": 1,
+  "profile": "ai-cad",
+  "generated_at": "2026-12-11T14:18:22.551678+00:00",
+  "range": {
+    "from": "2026-11-12",
+    "to": "2026-12-11"
+  },
+  "count": 40,
+  "source_health": {
+    "arxiv": {
+      "ok": true,
+      "count": 57,
+      "seconds": 2.04
+    },
+    "openalex": {
+      "ok": false,
+      "count": 0,
+      "error": "request failed: https://api.openalex.org/works?search=neural+computer+aided+design&filter=from_publication_date%3A2026-11-12%2Cto_publication_date%3A2026-12-11&per-page=100: HTTP Error 503: Service Unavailable",
+      "seconds": 6.1
+    },
+    "crossref": {
+      "ok": true,
+      "count": 500,
+      "seconds": 8.38
+    },
+    "upstream_awesome": {
+      "ok": true,
+      "count": 14,
+      "seconds": 0.97
+    }
+  },
+  "public_profile": {
+    "keywords": [
+      "AI for CAD",
+      "computer-aided design",
+      "neural CAD",
+      "generative CAD",
+      "parametric CAD",
+      "B-Rep",
+      "boundary representation",
+      "constructive solid geometry",
+      "sketch extrusion",
+      "CAD generation",
+      "CAD reconstruction",
+      "text-to-CAD",
+      "image-to-CAD",
+      "point cloud to CAD",
+      "CAD program",
+      "CAD agent"
+    ],
+    "negative_keywords": [
+      "medical imaging",
+      "drug discovery",
+      "protein folding",
+      "autonomous driving",
+      "robot manipulation",
+      "financial forecasting",
+      "weather forecasting",
+      "scene reconstruction",
+      "gaussian splatting for scene",
+      "human pose"
+    ],
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG",
+      "cs.AI"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex",
+      "crossref",
+      "upstream_awesome"
+    ],
+    "collection_window_days": 30
+  },
+  "candidates": [
+    {
+      "stable_id": "doi:10.17212/1994-6309-2026-28.4-162-176",
+      "title": "XGBoost-based machine learning model for flank wear progression in turning Inconel 718 using self-propelled rotary and conventional round tools",
+      "authors": [
+        "Satish Chinchanikar",
+        "Paritosh Patil",
+        "Sawani Dighe",
+        "Suyash Gawas",
+        "Vedant Avhale",
+        "Nitin Motgi"
+      ],
+      "abstract": "Introduction. Inconel 718 is widely favored in aerospace applications owing to its remarkable mechanical properties. However, its high strength, low thermal conductivity, and susceptibility to work hardening present significant cutting challenges in modern manufacturing. Accurate prediction of cutting tool wear is therefore essential for optimizing and developing sustainable processes when machining these difficult-to-cut materials. Objective. Traditional empirical and statistical models do not account for the complex, nonlinear relationship between cutting parameters and tool wear progression. Machine learning techniques can capture these complex relationships and improve prediction accuracy. This approach enables more precise real-time adjustment of cutting parameters, thereby enhancing tool life and machining efficiency. Methods. This study employs extreme gradient boosting (XGBoost) modeling to compare flank wear (VB) between self-propelled rotary tool (SPRT) and conventional round tool (CRT) configurations during CNC turning of Inconel 718 within a common experimental framework. XGBoost is an effective ensemble machine learning algorithm. In total, 130 experimental observations were collected across cutting speeds of 30–65 m/min, feed rates of 0.1–0.3 mm/rev, depths of cut of 0.2–0.8 mm, and various machining times, providing input data for both the SPRT and CRT tools implemented in the XGBoost model. Results and Discussion. The coefficient of determination (R2) for the XGBoost models on the testing datasets was 0.7659 for SPRT and 0.7219 for CRT. The root mean square error (RMSE) was 0.032 mm for SPRT and 0.043 mm for CRT, while the mean absolute percentage error (MAPE) was 7.4% for SPRT and 8.9% for CRT, indicating performance comparable to reported ANN and empirical models. Feature importance analysis showed that machining time had the highest influence score; for CRT, it was followed by cutting speed, depth of cut, and feed rate, whereas for SPRT, it was followed by depth of cut, cutting speed, and feed rate. Parametric sensitivity testing showed that SPRT tools exhibit better wear resistance, particularly at high cutting speeds (above 50 m/min), owing to their self-propelling thermal management, which enhances heat dissipation relative to CRT. The XGBoost framework could serve as a computationally efficient substitute for ANN-based real-time condition monitoring of tools in industrial machining operations, with the added benefit of producing easily interpretable output. However, the test-set results obtained in this study reflect performance within the experimental domain and are not definitive for unseen machining runs. For robust assessment of flank wear prediction under new cutting conditions, methods such as GroupKFold or leave-one-run-out validation are recommended.",
+      "year": 2026,
+      "published_at": "2026-12-11",
+      "venue": "Metal Working and Material Science",
+      "doi": "10.17212/1994-6309-2026-28.4-162-176",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.17212/1994-6309-2026-28.4-162-176",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-11T14:18:22.500245+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.16564",
+      "title": "VeriReconFormer: Primitive-Feature Decoupling with Explicit Topology and Length for B-Rep to CAD Sequence Reconstruction on the VeriBRep Dataset",
+      "authors": [
+        "Xiangxiang Wang",
+        "Jun Liu",
+        "Xun Cheng",
+        "Yongbin Yu",
+        "Kaiyi Xue",
+        "Jingye Cai"
+      ],
+      "abstract": "Recovering a parametric CAD model from its boundary representation means inferring the sequence of modelling operations behind a shape that stores only its final geometry, and that sequence is what makes a model editable rather than merely viewable. Recent sequence generators produce such operations, yet three properties of the problem are left for the network to learn on its own: the topological structure that ought to constrain which faces attend to which, the separation of scales between macroscopic primitives and microscopic features, and the length of the sequence. This paper presents VeriReconFormer, which makes these three properties explicit rather than learned. BRepFormer injects four geometric biases into the attention scores of a graph-guided transformer: topological distance, Euclidean distance, normal-vector angle and edge convexity. It pairs them with a mesh-space modality that is independent of the topological graph, aligned to the B-Rep features through gated early fusion and cross-attentive late fusion. An asymmetric projection head trained with a margin-relaxed decorrelation loss then turns the separation of scales into an architectural constraint rather than an emergent property. SeqDecoder decodes every position in parallel from learnable queries, so no step depends on its predecessor, and selects the parameter space of each step through a soft-gated bias on the predicted command. A dedicated length head supplies the terminal position as a supervised target; over-generation falls from 24.10% to 0.18% on the 300K subset and to 0.04% at one million, with command accuracy and geometric quality unchanged. On the one million pairs of VeriBRep, VeriReconFormer outperforms Brep2Seq and UV-Net on all seven metrics, raising Feature parameter accuracy from 69.52% to 80.81% and reaching an exact command-sequence match of 93.61% and a volumetric IoU of 0.8158.",
+      "year": 2026,
+      "published_at": "2026-12-10",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.16564",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.16564v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16564v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "标题命中 b-rep",
+        "摘要命中 boundary representation",
+        "摘要命中 parametric CAD"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 13,
+      "discovered_at": "2026-12-11T14:18:22.449476+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.16240",
+      "title": "BRepAssemblyLLM: Reasoning over BReps for Executable CAD Assembly",
+      "authors": [
+        "Haopeng Sun",
+        "Sheng Jin",
+        "Wentao Liu",
+        "Chen Qian"
+      ],
+      "abstract": "CAD assembly requires identifying which faces or edges mate and determining how to position one part relative to the other. We introduce BRepAssemblyLLM, to our knowledge the first geometry-conditioned large language model (LLM) framework to predict both the mating-entity indices and the rigid transform from two native boundary representations (BReps). Our Topology-Aware BRep Encoder aggregates features from incident faces and edges, allowing the LLM to distinguish similar mating candidates by their surrounding geometry. The LLM selects one entity from each part, and their local frames provide the reference for predicting the relative pose. Our three-stage training strategy combines BRep--text alignment, supervised mating-entity selection, and CAD-guided group relative policy optimization (GRPO) over complete assembly actions, rewarding surface contact and penalizing interpenetration for valid placements of correctly matched entities. On the Fusion360 Gallery benchmark, BRepAssemblyLLM achieves state-of-the-art performance in pairwise CAD assembly, with 89.61% top-1 connectivity accuracy and a mean pose Chamfer distance of 0.0321. The code will be released.",
+      "year": 2026,
+      "published_at": "2026-12-10",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.16240",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.16240v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16240v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.449714+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.12850",
+      "title": "XR and AI for Sustainable Building Renovation: An Integrated Measure-Model-Make Approach",
+      "authors": [
+        "Gottfried Hofmann",
+        "Albert Brandt",
+        "Daniel Ocks",
+        "Pascal Orovec",
+        "Simon Trost",
+        "Lilli Schmidt",
+        "Alexandra Troi",
+        "Jens Grubert"
+      ],
+      "abstract": "Sustainable renovation of existing buildings requires the integration of heterogeneous geometric, thermal, and sensor data with expert knowledge and physical renovation processes. This paper presents an approach combining Extended Reality (XR) and Artificial Intelligence (AI), structured around the stages Measure, Model, and Make. Multimodal building data are integrated into a digital twin that combines point clouds, meshes, computer-aided design (CAD) models, Gaussian splats, and spatial measurements. An immersive interface enables experts to inspect these representations, navigate building-scale environments, visualize temporal data, and perform spatial planning tasks. We report on a current Virtual Reality (VR) demonstrator for constrained placement of a virtual thermal transmittance (U-value) measurement device. The system projects the device onto wall surfaces and evaluates geometric support against measured building geometry. We further outline a planned mixed-initiative workflow in which an AI assistant generates and ranks candidate measurement plans, while deterministic functions verify explicit geometric and data-dependent constraints. Experts review, modify, and approve the proposed plans in XR. The approach is intended to connect diagnostic measurement, AI-assisted planning, and the later planning of robotic renovation processes within a shared spatial environment.",
+      "year": 2026,
+      "published_at": "2026-12-08",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.12850",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.12850v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12850v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-11T14:18:22.450256+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.11146",
+      "title": "Morpheme Boundary Marker Placement in Korean-English Neural Machine Translation",
+      "authors": [
+        "Jimin Ha",
+        "Sumin An",
+        "Heeyoul Choi"
+      ],
+      "abstract": "Segmenting Korean words into morphemes before applying Byte Pair Encoding (BPE) has been shown to benefit neural machine translation (NMT), but how the resulting morpheme boundaries should be represented in the token sequence has received relatively little attention. We investigate this question by attaching a boundary marker (##) either to the morpheme that follows a boundary (Pre##) or to the one that precedes it (Post##), and contrast these strategies with two marking conventions for BPE boundaries. Using Transformer-based NMT models trained on approximately 1.6 million Korean-English sentence pairs, we observe BLEU differences of at most 0.24 points between the two BPE marking conventions, whereas Pre##+BPE outperforms Post##+BPE by 3.38 BLEU points on Korean-to-English test data. Pre##+BPE achieves the highest observed BLEU scores in both translation directions, with 24.1% fewer duplicated vocabulary entries and 1.5% fewer training tokens than Post##+BPE. These findings suggest that prefix marking may reduce boundary-induced fragmentation of lexical representations in Korean and highlight the importance of boundary representation in morphology-aware tokenization.",
+      "year": 2026,
+      "published_at": "2026-12-07",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.11146",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.11146v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11146v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.450795+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.10776",
+      "title": "VidCADeau: Operation-Grounded Video-to-CAD Generation with Human-Derived Camera Motion",
+      "authors": [
+        "Husam Jubran",
+        "Jürg Alexander Schiffmann"
+      ],
+      "abstract": "Recovering editable parametric CAD models from video requires inferring not only object geometry but also the modeling operations supported by different viewpoints. We introduce VidCADeau, an operation-grounded framework that generates executable CadQuery programs from moving-camera observations. Our approach combines a pose-conditioned multiview encoder with causal operation-conditioned visual retrieval, enabling an autoregressive code model to access visual evidence relevant to the evolving CAD program. To further ground this process, we introduce counterfactual supervision derived from validated edits of source CAD programs, providing spatial evidence targets and operation-view observability supervision during training. We additionally construct a dataset of 9,796 synthetic 100-frame CAD videos using camera trajectories reconstructed from real human handheld inspections. On 1,088 independently verified-valid reference objects, our complete model achieves $95.08 \\pm 1.88$% strict scoring validity and a ground-truth-frame F-score@0.05 of $0.2045 \\pm 0.0169$ (mean $\\pm$ sample standard deviation across two independent training seeds), the highest mean values among the four principal VidCADeau configurations and four external baselines. By evaluating geometry in its original coordinate frame, we explicitly account for discrepancies in object scale and placement, complementing conventional shape-normalized evaluation.",
+      "year": 2026,
+      "published_at": "2026-12-07",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.10776",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.10776v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10776v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.450934+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.11712",
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen",
+        "Alan Yuille"
+      ],
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bridge this gap, we present Code-Any-Shape, a vision-language model that generates image-aligned 3D programs in a single forward pass. Specifically, we introduce GeoFunc, a unified general-purpose geometry language, and construct CAS-600K, a large-scale corpus of 617K image-3D-code triplets spanning 19.8K categories across five domains, alongside the CAS-Bench evaluation benchmark. Trained on this data via supervised fine-tuning and reinforcement learning with hierarchical execution-grounded rewards, Code-Any-Shape demonstrates strong visual-geometric alignment. Extensive experiments show that it surpasses frontier proprietary models in geometric accuracy, matches agent-based methods at roughly 200x lower cost, and achieves state-of-the-art performance on CAS-Bench and three external benchmarks.",
+      "year": 2026,
+      "published_at": "2026-12-07",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.11712",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.11712v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.450515+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.09474",
+      "title": "SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities",
+      "authors": [
+        "Zhengjie Liu",
+        "Jianing Zhang",
+        "Li Wang",
+        "Jie Wang",
+        "Tianxiao Cheng",
+        "Ruifeng Luo",
+        "Xianzhong Zhao"
+      ],
+      "abstract": "CAD drawing interpretation supports design automation and robotic construction. Dataset-specific categories limit existing models' recognition coverage and flexibility across engineering tasks. Text prompts support multi-source learning and task-specific queries from users or large language models (LLMs). Engineering tasks call for image-level recognition for visual review and vector-level outputs that preserve geometry for computation and drawing modification. The paper introduces SAMCAD for text-guided instance segmentation of architectural CAD drawings across raster and vector modalities. A multi-source training scheme is developed to adapt SAM 3 to engineering symbols using low-rank updates and text prompts from heterogeneous datasets. A vector recognition transfer method is designed for primitive grouping through feature alignment and instance queries shared with the image-level decoder. Across five open source datasets, SAMCAD outperforms Mask2Former in raster panoptic quality, with gains of up to 15.4%, and retains comparable recognition after vector transfer. An application with an LLM agent illustrates SAMCAD's support in drawing question answering and editing.",
+      "year": 2026,
+      "published_at": "2026-12-06",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.09474",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.09474v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.09474v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.451776+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.08818",
+      "title": "Interpretable Multi-Modal 3D CAD Retrieval with Symmetric Chamfer Contour Reranking",
+      "authors": [
+        "Yongfeng Li",
+        "Haotian Zhu",
+        "Nuoqi Zhou",
+        "Yi Zhang"
+      ],
+      "abstract": "Boundary representations (B-Reps) are the standard data structure in industrial CAD systems, yet retrieving similar STEP (.stp/.step) parts in manufacturing workflows remains difficult when black-box neural embeddings obscure geometric reasoning or rely on proprietary geometry kernels. We present a two-stage, open-source retrieval system built on Open CASCADE and FAISS. In Stage 1 (V0.1), each CAD solid is decomposed into three interpretable modalities: a 72-dimensional rotation- and scale-invariant shape distribution vector (D2, D1, A3, and PCA eigenvalues), a 32-dimensional B-Rep machining and topology vector (analytic face counts/areas, fillet tori, and inner cylindrical holes), and a dual-mode oriented bounding box (OBB) size comparator supporting both scale-invariant proportion matching and strict physical tolerances. In Stage 2 (V0.2), a contour reranker samples 128 surface points from the STL mesh of the top-N candidates, aligns pose via right-handed PCA, and refines scores using symmetric Chamfer distance. Across 50 benchmark queries under coarse category-proxy labels, expanding the library from 300 to 2,000 parts raises V0.1 Top-1 proxy accuracy from 0.82 to 0.98 and Top-5 from 0.98 to 1.00 with 9.11 ms mean latency. On the 561-part reproducibility artifact, balanced modality weighting raises Top-1 proxy accuracy to 0.86 (MRR@10 = 0.9045), strict +/-20% OBB filtering preserves 94% query coverage while cutting V0.2 latency by 40%, and B-Rep machining consistency reranking raises Top-5 proxy accuracy to 0.98 while cutting Top-5 inner-hole MAE by 62% without GPU inference. We further document an 8-query blind-annotation calibration protocol (L3-L0) for future human-judged nDCG@10 evaluation, providing a reproducible, commercial-friendly baseline for industrial CAD reuse.",
+      "year": 2026,
+      "published_at": "2026-12-05",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.08818",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.08818v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08818v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [
+        "摘要命中 b-rep",
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-11T14:18:22.452040+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.08622",
+      "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "authors": [
+        "Xiaolong Meng",
+        "Junping Du",
+        "Zhe Xue",
+        "Yingxia Shao",
+        "Zeli Guan",
+        "Tong Zhao",
+        "Di Wang",
+        "Ming Weng"
+      ],
+      "abstract": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated equally, which causes phrase fragmentation. Further analysis reveals substantial query-agnostic attention variation associated with position and intrinsic token properties. Based on these observations, we propose \\textbf{D}ebiased \\textbf{A}ttention-based \\textbf{P}rompt \\textbf{C}ompression (\\textbf{DAPC}), a training-free framework that addresses both failure modes. The first component, Contrast-based Attention Debiasing (CAD), constructs a task-agnostic negative query to suppress shared background attention and emphasize task-relevant signal. The second component, Anchor2Span (A2S), treats high-scoring tokens as approximate phrase boundaries and expands them into candidate spans, lifting the extraction granularity from individual tokens to coherent phrases. Together, CAD and A2S mitigate attention bias and the associated phrase fragmentation. Experiments on LongBench, InfiniteBench, and DenseNeedle demonstrate consistent improvements over attention-based compression. Further analyses and ablations validate our bias diagnosis and both design choices. Our code and appendix are available at https://github.com/xiaoloongmeng/DAPC",
+      "year": 2026,
+      "published_at": "2026-12-05",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.08622",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.08622v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08622v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.452321+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.07765",
+      "title": "Physics-Informed Neural Operator Surrogate for FeNAND Retention Prediction",
+      "authors": [
+        "Gyujun Jeong",
+        "Sungwon Cho",
+        "Minji Shon",
+        "Namhoon Kim",
+        "Prasanna Venkatesan",
+        "Woohyun Hwang",
+        "Kwangyou Seo",
+        "Suhwan Lim",
+        "Wanki Kim",
+        "Daewon Ha",
+        "Rishikesh Ranade",
+        "Kihang Youn",
+        "Ram Cherukuri",
+        "Yiyi Wang",
+        "Suman Datta",
+        "Asif Khan",
+        "Shimeng Yu"
+      ],
+      "abstract": "Retention analysis of ferroelectric field-effect transistors (FeFETs) requires repeated, computationally expensive technology computer-aided design (TCAD) simulations. We develop a physics-informed neural operator (PINO) surrogate for ferroelectric NAND (FeNAND) with a gate stack of hafnium zirconium oxide (HZO)/Al$_2$O$_3$/HZO. PINO predicts trap occupancies and polarization fields after retention, using TCAD-derived trap capture-emission and polarization equations as training constraints. These constraints, applied up to $10^5$ s, improve threshold-voltage prediction at retention times beyond the $10^3$-s TCAD training range. A separately trained current-voltage (I-V) model converts the predicted state into transfer curves. In blind tests where TCAD retention results were excluded from training, the combined model gives mean absolute threshold-voltage errors of 7.1 mV for erased (ERS) and 6.8 mV for programmed (PGM) states. Data-only Fourier neural operator (FNO) predictions lead to large threshold errors or thresholds outside the read range. GPU prediction provides a speedup of $>10^6$ over TCAD retention-and-read simulations. A Verilog-A implementation reproduces the I-V model predictions in a SPICE simulator. This framework provides a faster route to retention analysis in early-stage FeNAND studies.",
+      "year": 2026,
+      "published_at": "2026-12-04",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.07765",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.07765v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07765v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-11T14:18:22.452563+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.10499",
+      "title": "MechCraft: Towards Physics-Aware CAD Generation for Functional Mechanical Assemblies",
+      "authors": [
+        "Enze Ma",
+        "Jian Liu",
+        "Dazhao Du",
+        "Zeyu Liu",
+        "Song Guo"
+      ],
+      "abstract": "Computer-Aided Design (CAD) is fundamental to mechanical engineering. Recent advances enable language models to generate CAD from drawings and design briefs, yet satisfying mechanical requirements during iterative generation presents two challenges: maintaining the correspondence between feedback and evolving designs, and identifying the coupled effects of local revisions. To address these challenges, we propose MechCraft, a physics-aware CAD generation framework with two complementary components. First, the Version-Bound Evidence Harness (VEH) binds executed geometry, measurements, kinematic checks, simulation results, and views to the design version that produced them. Second, Receipt-Grounded Revision (RGR) compares corresponding parts and interfaces across versions under matched conditions, exposing how local edits affect related requirements. Both components guide revision and candidate selection at inference time. Furthermore, we introduce the MechCraft Evaluation Suite, covering 15 drawing-guided tasks and seven requirement-driven families with deterministic geometric and kinematic checks. MechCraft improves requirement satisfaction for all four frontier models, raising the mean pass rate on drawings from 35.63% to 50.80%. Controlled studies identify geometric measurement as the main source of improvement in revision. On briefs, explicit specification content improves completion by 23.36 percentage points at matched prompt length, whereas standards text without numerical values lowers it.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.10499",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.10499v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10499v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design",
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 9,
+      "discovered_at": "2026-12-11T14:18:22.453656+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.05143",
+      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
+      "authors": [
+        "Tao Wu",
+        "Yan Li",
+        "William P McCarthy",
+        "Guangyu Zhao",
+        "Runhao Li",
+        "Yewen Pu"
+      ],
+      "abstract": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how to change part of the design, while implicitly assuming that the changes will not break existing geometric relationships between parts. Building on this observation, we develop COMICA, a collaborative agent for 2D CAD capable of grounding multi-modal (drawing and text) edits while maintaining consistent geometric relationships across iterations. COMICA represents a design in two parts: a hierarchical tree consisting of low-level primitives (e.g., circles, arcs, lines) and high-level structures (e.g., repetitions, mirroring), and a constraint set over the nodes of the tree (e.g., alignment, concentricity). In each round, COMICA grounds the editing instruction by first using a VLM to generate a set of patches that alter the tree and the constraint set, then runs a differential constraint solver to align the geometries of the updated tree to match the constraints. In two user studies (n=80), COMICA reduced the time humans spent per successful design creation by about 20% against a baseline that uses a VLM to directly edit the design. In an offline evaluation, COMICA reduces rounds with structural, constraint, or unintended-edit failures from 31.7% to 19.3% with GPT-6 Astra and from 23.7% to 12.2% with Claude Opus 5.5.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.05143",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.05143v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.05143v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.453400+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.06015",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "authors": [
+        "Jiale Liu",
+        "Guanguan Ke",
+        "Shaokun Zhang",
+        "Xinchen Zhang",
+        "Huazheng Wang",
+        "Qingyun Wu"
+      ],
+      "abstract": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.06015",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.06015v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.06015v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-11T14:18:22.453101+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.06233",
+      "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+      "authors": [
+        "Can Gümeli",
+        "Weihang Li",
+        "Luca Collorone",
+        "Benjamin Busam"
+      ],
+      "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+      "year": 2026,
+      "published_at": "2026-12-03",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.06233",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.06233v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.06233v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.452873+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.03899",
+      "title": "BRepFacetGen: Reverse Engineering B-Reps By Generative Face Segmentation",
+      "authors": [
+        "Ka-Hei Hui",
+        "Vikas Thamizharasan",
+        "Pradeep Kumar Jayaraman",
+        "Xiang Xu"
+      ],
+      "abstract": "Boundary representations (B-Reps) are fundamental to computer-aided design (CAD), as they encode editable parametric surfaces together with the precise topological structure required by downstream engineering workflows. In contrast, modern 3D generative models produce meshes or implicit fields, leaving a gap between high-quality geometry synthesis and CAD-native representations. Existing reconstruction pipelines treat B-Rep recovery as deterministic segmentation and fitting on discrete samples, despite the inherent ambiguity of CAD-style face decompositions, often resulting in unstable topology recovery. We introduce BRepFacetGen, a generative framework that formulates CAD structure inference as a latent variable problem conditioned on geometry representing continuous surfaces. Our representation couples a pretrained geometry latent set with a geometry-conditioned label latent space that models multiple plausible dense surface segmentations, naturally handling permutation ambiguity and structural non-uniqueness. Joint decoding yields a faceted mesh where each segment maps to a B-Rep face that can be recovered by surface fitting and topology reconstruction. Experiments show improved segmentation and more reliable downstream B-Rep recovery, as well as strong performance in image-conditioned and point-conditioned B-Rep generation.",
+      "year": 2026,
+      "published_at": "2026-12-02",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.03899",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.03899v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03899v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Reconstruction & Reverse Engineering",
+      "matched_terms": [
+        "标题命中 b-rep",
+        "摘要命中 boundary representation",
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 13,
+      "discovered_at": "2026-12-11T14:18:22.453895+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.02631",
+      "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+      "authors": [
+        "Mohammed Musthafa Rafi",
+        "Aditya Balu",
+        "Adarsh Krishnamurthy"
+      ],
+      "abstract": "Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. These errors can be made worse by self-correction loops, in which a vision-language model (VLM) inspects a render of the generated part and revises the program. We therefore present VISTA-CAD, a system in which a VLM proposes edits to a CAD program but does not evaluate them. VISTA-CAD first generates an initial program by identifying the components of the reference part, describing the part in an intermediate representation with symbolic dimensions, and compiling it into an editable CAD program. The initial program is then refined in an iterative loop, in which a VLM proposes edits after comparing renders of the generated and reference parts from fixed camera views. The edits are evaluated by a deterministic judge, which computes a per-view score of the agreement in silhouette, edges, and appearance between the edited part and the reference. An edit is accepted only if the average score over the views improves and no view's score decreases by more than a user-defined tolerance. Programs from other generators can also be refined in this loop if their output can be rendered. We test VISTA-CAD on the NopSCADlib and ABC benchmarks in OpenSCAD and on the BenchCAD Vision2Code benchmark in CadQuery. On these benchmarks, VISTA-CAD reaches a higher voxel intersection over union (IoU) with the reference part than one-shot LLM generation, although on ABC the initial programs already reach this higher IoU. Refinement reaches the highest IoU with the average score as the acceptance criterion and the lowest with a VLM verdict, to which the per-view tolerance cannot be applied. On BenchCAD, where programs are generated from four views of a part, the IoU of VISTA-CAD from a single view is not significantly lower than from all four.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.02631",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.02631v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02631v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 cad program",
+        "标题命中 parametric CAD"
+      ],
+      "source_names": [
+        "arXiv",
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-11T14:18:22.454287+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.01955",
+      "title": "When to End, Which to Invoke Next: Transition-Aware Tokenized Procedural Memory for LLMs",
+      "authors": [
+        "Ruochen Cui",
+        "Qianqian Xu",
+        "Shilong Bao",
+        "Boyu Han",
+        "Zhiyong Yang",
+        "Qingming Huang"
+      ],
+      "abstract": "One-Token Procedural Memory TokMem has recently emerged as a parameter-efficient paradigm for storing and reusing task-solving procedures in large language models (LLMs), where each procedure is encoded as a compact memory token. This paper investigates a more challenging scenario in which a LLM must reliably orchestrate a sequence of consecutive procedure recalls within a single generation. We identify a fundamental limitation of TokMem-style procedure chaining: while memory tokens provide explicit entry points to individual procedures, the transitions between procedures remain implicit. This overlooked handoff mechanism causes next-procedure selection to become increasingly fragile as procedural chains grow longer. To address this issue, we propose Transition-Aware Procedural Memory (TapMem), a lightweight framework that explicitly models inter-procedure handoffs. The key insight behind TapMem is to formulate each procedure transition as a boundary-conditioned selection problem. Since the next procedure should be selected only after the current procedure-guided span ends, TapMem first introduces Explicit Termination Signal, to make this completion boundary observable. Building on the resulting boundary representation, TapMem further incorporates a Transition-Conditioned Routing Adapter to generate a context-dependent correction over candidate memory-token logits. By intervening only at transition positions and only over memory-token logits, TapMem preserves the original full-vocabulary autoregressive generation process while improving the sparse procedural decisions required for reliable multi-step orchestration. Extensive experiments across diverse procedure-recall settings demonstrate that TapMem achieves promising performance.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.01955",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.01955v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01955v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.454895+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.02373",
+      "title": "Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler",
+      "authors": [
+        "Yuhang He",
+        "Chenyu Wu",
+        "Boyu Pan",
+        "Xiao Zhang",
+        "Dingzhou Cai",
+        "Fang Fang",
+        "Si Wu"
+      ],
+      "abstract": "A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path measure, a probability distribution over sequence spaces, and that the hippocampus constructs goal-directed episodes by solving a Schrödinger bridge problem under endpoint constraints. In this framework, present cues and terminal evidence modulate sequence generation through a continuation field that evaluates path reachability to target outcomes. We demonstrate that this computation is naturally realized by hippocampal circuit dynamics: recurrent relaxation computes the continuation field, dendritic gain modulates assembly transitions, and inhibitory competition governs event completion. Furthermore, offline replay supplies internal endpoint expectations, enabling contrastive calibration of boundary representations against waking experience. Across network simulations and large-scale hippocampal electrophysiological recordings (HC-3, HC-11, and DANDI 000978), our model recovers exact path laws, reveals reusable temporal structure, accurately predicts complete-event trajectories and durations under boundary conditioning, and accounts for experience-dependent shifts in sleep replay. This work unifies attractor dynamics with conditional generative modeling, providing a shared computational foundation for memory retrieval, prospective planning, and offline consolidation.",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.02373",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.02373v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02373v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.454598+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.12676",
+      "title": "UniCon: Unified Constraint Set Learning for Parametric CAD Assembly",
+      "authors": [],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "",
+      "doi": "",
+      "arxiv_id": "2612.12676",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.12676v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.12676",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "标题命中 parametric CAD"
+      ],
+      "source_names": [
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.549171+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.07733",
+      "title": "One Parametric CAD for a Whole Part Family: Training-Free Joint 6D Pose and Continuous Dimension Estimation from RGB-D for Industrial Sorting and Depalletizing",
+      "authors": [],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "",
+      "doi": "",
+      "arxiv_id": "2612.07733",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.07733v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.07733",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [
+        "标题命中 parametric CAD"
+      ],
+      "source_names": [
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.550851+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.40526",
+      "title": "PySWBench: A Native CAD Generation Benchmark with Agentic Evaluation",
+      "authors": [
+        "Hui Deng",
+        "Sicheng He",
+        "Jintao Li",
+        "Chen Zhang",
+        "Peiji Li",
+        "Shui Yu",
+        "Yun Li"
+      ],
+      "abstract": "Large language models (LLMs) and agents can now generate CAD models from text descriptions and engineering drawings, making the assessment of their modeling capabilities increasingly important. Geometric similarity captures overall shape differences but reveals little about whether specific design requirements are met or where modeling errors arise. We introduce PySWBench, a native CAD benchmark for common mechanical parts, covering text-to-CAD, drawing-to-CAD, and within-family modification. Our data pipeline recovers modeling programs from SolidWorks parts and verifies the rebuilt models, while PySW provides tools for modeling and inspection. An evaluation agent combines programs, execution logs, and native models to check design requirements, assess six process dimensions, and trace error sources and their downstream effects. We evaluate seven LLMs on 150 parts and 40 modification tasks, alongside two models paired with two agent harnesses. All models achieve lower requirement satisfaction on drawings than on text, with requirement interpretation and dimension setting as shared weaknesses. Process analysis links some dimensional and contour errors to misunderstood requirements and shows how planning errors affect subsequent feature construction. Feedback-based revisions improve satisfaction, but gains depend on the model-harness pairing and can come with new errors. Against human annotations, our evaluator achieves accuracies of 99.35% and 93.67% on two test sets, with the lowest miss and false-alarm rates among the evaluated methods.",
+      "year": 2026,
+      "published_at": "2026-11-30",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.40526",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.40526v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40526v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 text-to-cad",
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-11T14:18:22.455511+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.00173",
+      "title": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual",
+      "authors": [
+        "Zhaoyang Chu",
+        "Tianyi Zhao",
+        "Shuaiting Li",
+        "Peter O'Hearn",
+        "Mark Harman",
+        "Earl T. Barr",
+        "Federica Sarro",
+        "He Ye"
+      ],
+      "abstract": "Terminals play a central role in computer use, yet they have been largely overlooked by existing multimodal research. One might assume that terminal interaction is simply a textual sequence-to-sequence problem, naturally suited to a language model issuing shell commands and reading character streams. Yet we argue that the terminal is inherently a visually rich environment: modern Terminal User Interface (TUI) applications render complex two-dimensional displays and animations, supporting tasks across 3D modeling (e.g., CAD design, mesh segmentation), scientific research (e.g., protein structure analysis, gene sequence alignment), and real-time control (e.g., strategy gaming, cluster monitoring). In this work, we introduce TerminalWorld Multimodal, a benchmark of 365 tasks across 60 TUI applications in 12 categories, in which an agent must accomplish a terminal goal by observing the rendered screen and acting through keystrokes and mouse input. Comprehensive experiments across 12 frontier multimodal models on the hard subset of 200 tasks show that current agents still struggle: the strongest proprietary model, GPT-6 Astra, solves only 45.5% overall, and open-weight models reach at most 12.0%. Although most models already handle routine software and system tasks well (up to 70.0%), even the best model solves fewer than half of the scientific tasks (47.8%), and its success rate drops further when tasks span multiple applications (31.8%) or require real-time control (23.3%). Project page: https://terminalworld.ai/multimodal. Code and benchmark data are available at https://github.com/terminalworld/TerminalWorld-Multimodal.",
+      "year": 2026,
+      "published_at": "2026-11-30",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2612.00173",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.00173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00173v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.455154+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.38444",
+      "title": "Mining and Simulating Engineer Workflows for Agentic CAD Modeling",
+      "authors": [
+        "Sunqi Fan",
+        "Runqi Yin",
+        "Lingshan Chen",
+        "Zhiguang Liu",
+        "Yongming Rao",
+        "Qunce Xu",
+        "Shi-Min Hu"
+      ],
+      "abstract": "Large Language Models (LLMs) are increasingly employed to automate CAD modeling, yet most Agentic CAD systems either generate intermediate modeling code like CadQuery or emit low-level API calls one by one. The former struggles to generate complex CAD models in a single pass, whereas the latter creates excessively long-horizon tasks in which errors accumulate. To overcome these limitations, we present Workflow-CAD, a closed-loop agentic CAD modeling system whose action space consists of engineer-level workflows extracted from massive feature trees and assembly relations. We also introduce Workflow-CAD-Bench, a holistic Agentic CAD Modeling benchmark spanning text-to-part generation, CAD reconstruction from three-view drawings, and generation of complex, physically plausible and kinematically valid assemblies. Experiments show that Workflow-CAD outperforms existing agentic CAD modeling systems by a large margin. Especially on motion-aware assembly, Workflow-CAD improves pass@1 over CADDesigner by 22 percentage points. Beyond comparing Agentic CAD Modeling systems, Workflow-CAD-Bench also evaluates the underlying LLMs' ability to use tools and perform autonomous spatial modeling. Code and benchmark data are released at https://github.com/workflowcad/Workflow-CAD",
+      "year": 2026,
+      "published_at": "2026-11-28",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.38444",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.38444v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38444v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 CAD reconstruction"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-11T14:18:22.456361+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.37262",
+      "title": "CAD-from-Code: A Programmatic Data Engine for CAD Synthesis and Deterministic Evaluation",
+      "authors": [
+        "Junchao Li",
+        "Jinghang Wang",
+        "Yuchen Zhang",
+        "Yun Wu",
+        "Wai Yuet Chiu",
+        "Jinxin Wang",
+        "Mingkai Miao"
+      ],
+      "abstract": "High-quality data for 3D computer-aided design (CAD) are difficult to scale because geometry, engineering drawings, annotations, and assembly semantics are often created separately. We introduce CAD-from-Code, a programmatic data engine that compiles shared executable recipes and random seeds into validated boundary-representation (B-Rep) parts, dimensioned drawings, structured annotations, and multi-part assemblies. This shared generative specification defines ground truth, controls geometric complexity and diversity, and enables deterministic replay and provenance tracing. Stage-wise validation checks verify geometric validity, task consistency, and assembly constraints. The framework rapidly generates feature-rich cases with higher average geometric complexity than the expert reference sample, without per-case expert design or LLM-generated reference answers. We construct benchmark covering 3D CAD reconstruction, annotation recovery, and assembly, with a deterministic offline evaluator requiring no LLM judges. Six LLM-based agents achieve overall scores of 0.293-0.727, revealing differences in model capabilities. On reconstruction tasks, synthetic and expert-designed cases yield similar overall mean scores and model performance trends. These results support low-cost, reproducible generation of CAD evaluation tasks with verifiable ground truth.",
+      "year": 2026,
+      "published_at": "2026-11-27",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.37262",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.37262v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.37262v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 b-rep",
+        "摘要命中 computer-aided design",
+        "摘要命中 CAD reconstruction"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-11T14:18:22.457019+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.37350",
+      "title": "Error-Characteristic Analysis and Context-Aware Demodulation for Event-Camera-Based VLC",
+      "authors": [
+        "Ryota Soga",
+        "Tsukasa Shimizu",
+        "Shintaro Shiba",
+        "Quan Kong",
+        "Shan Lu",
+        "Takaya Yamazato"
+      ],
+      "abstract": "Event-camera-based visible light communication (VLC) is promising for communicating high-bandwidth data, since event cameras offer high temporal resolution with low data redundancy, which is suitable for high-speed LED modulation. However, fixed-bit-bin demodulation based on event counts ignores temporal event spread across bit boundaries. Consequently, bit errors are affected by neighboring bit patterns. In this work, we analyze the error characteristics of a single-transmitter event-camera VLC setup by focusing on a target bit and its neighboring bits. The results show that errors are concentrated in specific local polarity patterns, e.g., 0101 and 0100. Based on this observation, we propose context-aware demodulation (CAD), which adjusts event weights and decision intervals based on the neighboring-bit context. We also propose an event-temporal convolutional neural network (ET-CNN) demodulator that learns the temporal distribution of events around each target bit. Indoor static and moving-transmitter experiments show that both methods improve demodulation performance. ET-CNN achieves a bit error rate (BER) below 0.0001 at a data rate of 192 kbit/s and a communication distance of 3 m.",
+      "year": 2026,
+      "published_at": "2026-11-27",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.37350",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.37350v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37350v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.456788+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.33617",
+      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
+      "authors": [
+        "Shen Chen",
+        "Lei Li",
+        "Jiajun Sun",
+        "Zitian Wang",
+        "Peng Wu"
+      ],
+      "abstract": "Computer-aided design (CAD) provides the geometric foundation for rotors in fluid rotating machinery. However, creating models for different rotors requires different modeling processes, making it difficult to control geometry through design intent and reuse existing models. We introduce VaneCraft, an agent-driven framework for rotor generation, inverse recovery, and editing through a unified analytical representation. The agent interprets design requests and invokes geometric modeling operations. The representation defines geometric controls through meridional geometry and independent boundary angle laws. An anisotropic partial differential equation (PDE) maps these controls to the blade surfaces. Geometric parameter correction (GPC) uses a joint geometric encoder and a parameter decoder to refine controls initialized from rotor category and dimensions. Inverse recovery maps existing CAD to the same geometric controls for reconstruction and continued editing. Experiments demonstrate that VaneCraft supports anisotropy control and parameter editing and outperforms representative baselines in rotor CAD generation tasks. Project page is available on \\href{https://github.com/shenchen333/vanecraft}{GitHub}.",
+      "year": 2026,
+      "published_at": "2026-11-25",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.33617",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.33617v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.33617v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design",
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 9,
+      "discovered_at": "2026-12-11T14:18:22.457451+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.31661",
+      "title": "Boundary Representation-Driven Graph Transformer Modeling for Machining Operation Sequencing",
+      "authors": [
+        "Fatemeh Elhambakhsh",
+        "Gaurav Ameta",
+        "Aditi Roy",
+        "Hyunwoong Ko"
+      ],
+      "abstract": "Machining process planning is inherently complex due to the interdependence between part geometry, machining operations, and evolving manufacturable states. Traditional approaches rely heavily on expert knowledge and rule-based systems, limiting scalability and automation. While recent machine learning methods have shown promise, most operate on simplified geometric representations, such as voxels or hand-crafted features, which fail to fully exploit the rich geometric and topological information encoded in Boundary Representation (B-Rep) models. In this work, we propose a graph transformer-based framework for geometry-to-sequence learning that directly predicts machining operation sequences from B-Rep design geometry. The proposed method constructs topology-aware graphs from B-Rep entities, where faces and their adjacencies are encoded as node and edge features capturing both geometric and relational information. A graph neural network encoder learns geometry-aware embeddings, which are then used to condition a dual-decoder transformer that autoregressively generates machining operation sequences. This formulation enables the model to capture both operation-type prediction and process-level ordering constraints directly from design geometry, without requiring intermediate feature extraction or machining-state representations. Experiments on a dataset of 2,991 synthetic machined parts demonstrate strong performance, achieving 95% accuracy for main operation prediction, 64% accuracy for sub-operation prediction, and 93% accuracy for sequence length prediction. Further analysis shows that the model effectively captures precedence relationships and geometry-dependent constraints inherent in machining processes. These results highlight the potential of B-Rep-driven graph learning for scalable and automated machining process planning.",
+      "year": 2026,
+      "published_at": "2026-11-23",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.31661",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.31661v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.31661v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "摘要命中 b-rep",
+        "标题命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 12,
+      "discovered_at": "2026-12-11T14:18:22.457890+00:00"
+    },
+    {
+      "stable_id": "doi:10.1007/978-3-032-38186-6_44",
+      "title": "CrownFusion: 3D Dental Crown Generation Using Geometry Images and Latent Diffusion",
+      "authors": [
+        "Johan Ziruo Ye",
+        "Xingguang Yan",
+        "Søren Hauberg",
+        "Angel X. Chang",
+        "Hao Zhang",
+        "Peter Lempel Søndergaard"
+      ],
+      "abstract": "We introduce CrownFusion, a latent diffusion model to generate 3D dental crown designs from geometry images, a 2D-grid encoding of surface coordinates. Departing from traditional approaches that use point clouds, our \"CrownImage\" representation not only unlocks the full power of image-based generative architectures, but also preserves fine geometric detail by operating at far higher spatial resolutions than point clouds to alleviate smoothing artifacts in the 3D generation. Conditioned on jointly learned embeddings of the surrounding dentition, our probabilistic diffusion model produces anatomically plausible crowns with morphological variations tailored to individual patient cases. To accommodate multiple valid designs, we propose an occlusal fit metric based on proximity to the antagonist teeth. We evaluate our method through quantitative experiments and qualitative studies involving expert testimonials. We also release the FDI 16 Crown Dataset, comprising 11,513 annotated intra-oral scans, to support future research in dental CAD.",
+      "year": 2026,
+      "published_at": "2026-11-23",
+      "venue": "arXiv",
+      "doi": "10.1007/978-3-032-38186-6_44",
+      "arxiv_id": "2611.31128",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.31128v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.31128v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.458146+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.28853",
+      "title": "CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing, and Designing Civil Engineering Drawing Sets",
+      "authors": [
+        "Zelin Zheng",
+        "Difei Wu",
+        "Xinyan Liu",
+        "Minghong Chen",
+        "Antoni B. Chan",
+        "Difan Zou"
+      ],
+      "abstract": "Civil infrastructure is designed, built, and maintained through engineering drawing sets, yet preparing and revising them remains labour-intensive and calls for automation. Multimodal large language models (MLLMs) are promising candidates, but assessing them requires a benchmark grounded in real engineering practice. We introduce CivilCADBench, a benchmark for understanding, reconstructing, and designing civil engineering drawing sets, built from real infrastructure drawings and source CAD files containing over 250,000 CAD entities. Unlike parametric 3D CAD models, these drawings are dense, layered, and multi-sheet; and since prints are lossy projections with no pixel trace of layers, a file can print correctly yet remain wrongly organised. CivilCADBench comprises three task families of increasing difficulty: understanding tasks are evaluated with 2,183 expert-reviewed questions ranging from single sheets to whole sets, while reconstruction and design tasks are agentic, requiring models to rebuild printed pages as editable CAD files, either as single pages or entire drawing sets, and to produce new designs. These tasks are performed across 232 pages, 28 sets, and 19 design tasks, and evaluated by a deterministic scorer that compares model outputs with the designers' source files on geometry, layers, text, and dimensions. We evaluate seven frontier MLLMs on CivilCADBench, and find that they read and redraw printed content accurately but recover the file structure poorly: the best model scores above 90% in understanding and single-page reconstruction, yet only 60% on layer assignment and 48% on design. Grounded in real engineering practice, CivilCADBench exposes both the capabilities and the limitations of frontier models in professional civil engineering, laying a foundation for next-generation models and agentic systems for intelligent civil engineering.",
+      "year": 2026,
+      "published_at": "2026-11-21",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.28853",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.28853v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.28853v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.458563+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.28197",
+      "title": "From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment",
+      "authors": [
+        "Changyu Du",
+        "Stavros Nousias",
+        "Syed Salman Ahmed",
+        "Kai Dietmair",
+        "Mohammad Alrabab'h",
+        "André Borrmann"
+      ],
+      "abstract": "Coding agents can translate 3D measurements into CAD geometry, but reconstructing engineering models for the built environment demands semantic interpretation and consistent construction constraints beyond surface fitting. We formulate scene-level Scan-to-BIM (Building Information Modeling) as an agentic 3D coding task and introduce S2Bench, comprising public and proprietary scans of 128 real-world scenes across five domains, paired with expert-curated reference models spanning diverse spatial scales. A shared framework lets agents measure scans in Python, build class-labeled components in a live CAD/BIM kernel, and iteratively refine their code. We also propose parallel asynchronous collaboration, where a lead delegates versioned tasks, continues modeling while workers execute, and integrates revision-bound proposals. Evaluating five agents and a collaborative team across 1,028 reconstructions shows that scan-to-model residuals directly guide geometric repair, whereas inferring semantic classes and construction relations requires joint geometric, visual, and engineering reasoning that agents struggle to ground and verify. Consequently, the leading agent fits scan geometry closely ($96\\%$ coverage within $5\\,\\text{cm}$) yet reaches only $63\\%$ mIoU, and no agent passes all engineering checks on more than $38\\%$ of scenes. Coverage and engineering conformance drop with scene scale, whereas running a smaller model as a team improves all three axes with greater coverage gains on larger scenes. The project page is available at https://tumcms.github.io/S2Bench.github.io/",
+      "year": 2026,
+      "published_at": "2026-11-20",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.28197",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.28197v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.28197v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.458937+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.26003",
+      "title": "AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations",
+      "authors": [
+        "Alexandra Starostina",
+        "Alexander Hermann",
+        "Mahish Guru",
+        "Kartik Bali",
+        "Roland Aydin",
+        "Christian C. Cyron"
+      ],
+      "abstract": "Simulation-driven design of real engineering components has to meet three conditions at once. It runs on few solves, since a nonlinear finite-element simulation of a 3D part takes hours; its design space has many values, the hundreds to thousands of values of the part's CAD model; and a better design often needs a redesign, coordinated changes of the part's proportions rather than local polishing of its surface. Automated optimisers meet at most two of these conditions. Classical optimisers, Bayesian or derivative-free, need a person to cut the design down to a few parameters, and on all the values they need far more solves; industrial shape optimisers move every surface node of the mesh in one solve per cycle, but only in small steps that polish rather than redesign. We ask whether a general-purpose large language model (LLM) can meet all three by joining what it knows with what the simulation shows. GPT-6 Astra edits a magnesium stent through a CAD geometry parametrisation of about 1,650 values, with a budget of 15 simulations; every proposal is built in CAD, meshed and simulated with large-deformation plasticity and contact, and the LLM reads the full results of every solve. Within that budget it lowered the objective, a high percentile of the strains in the stent's bends, by 32%; on the same budget, the industrial shape optimiser Tosca improved the original design by a tenth and then stopped improving. An earlier GPT-6 Astra design, 25% lower in the same objective, was checked in an independent, higher-fidelity model of the full deployment with crimping and damage: it was 14% less strained than the original after the full chain, and its most damaged spot began to fail later and carried 63% less damage at full expansion. LLMs can thus join their learned knowledge with simulation data to adjust more than a thousand design values and reach valid designs with real improvements.",
+      "year": 2026,
+      "published_at": "2026-11-19",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.26003",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.26003v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.26003v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.459209+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.24681",
+      "title": "DrawScore: Evaluating Generated CAD Models against Engineering Drawings",
+      "authors": [
+        "Haorui Chen",
+        "Shiteng Lu",
+        "Zhanyu Guo",
+        "Zaixi Li",
+        "Yunhe Ni",
+        "Yaosong Du",
+        "Yichen Xiang",
+        "Xiande Huang",
+        "Rui Huang"
+      ],
+      "abstract": "Automatic CAD generation is commonly evaluated with volumetric IoU, Chamfer Distance, and surface F-score, which barely penalize local errors that occupy only a small fraction of a part's volume or surface area, such as a misplaced hole or a slot on the wrong face, even though such errors are critical to manufacturing. We formalize these metrics in a unified integral form and show that the weight of a local error decays as the $(k+q)$-th power of its size, where $k$ is the dimension of the integration domain and $q$ is determined by the penalty function. Guided by this analysis, we propose DrawScore, which projects both models into three orthographic views with visible and hidden lines, as in engineering drawings, and applies a saturating penalty along the projected curves, so that the weight of a local error decays only linearly. Controlled experiments confirm the predicted decay orders, and on outputs of existing CAD generation agents, DrawScore exposes errors in outputs that IoU rates as nearly perfect. DrawScore further improves generation as a reinforcement learning reward and, for CAD generation from engineering drawings, serves as a test-time verifier without 3D ground truth or an additional reward model. Our code is available at https://github.com/UESTC-Simon/DrawScore.",
+      "year": 2026,
+      "published_at": "2026-11-18",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.24681",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.24681v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.24681v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 CAD generation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-11T14:18:22.459731+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.25228",
+      "title": "MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks",
+      "authors": [
+        "Anima Singh",
+        "Suhas Yogin",
+        "Weicheng Kuo",
+        "Ivor Rendulic",
+        "Ivan Jurin",
+        "Antoine Yang",
+        "Oran Kelly",
+        "Rohan Doshi",
+        "Hammad Ayyubi",
+        "Ioana Bica",
+        "Sergi Caelles",
+        "Matthew Conniff",
+        "Dan Graur",
+        "Anastasija Ilić",
+        "Ahmet Iscen",
+        "Chao Jia",
+        "Tomasz Kępa",
+        "Chunyuan Li",
+        "Noah Ó Donnaile",
+        "Filip Pavetic",
+        "Goran Petrovic",
+        "Khalid Salama",
+        "Zhicheng Wang",
+        "Polina Zablotskaia",
+        "Yiqian Zhang",
+        "Ming Zhao",
+        "Benjamin Caine",
+        "Mario Lučić",
+        "Melvin Johnson",
+        "Radu Soricut",
+        "Jean-Baptiste Alayrac"
+      ],
+      "abstract": "We introduce the Multimodal Knowledge Agent (MKA) benchmark, which measures how well autonomous agents perform end-to-end professional knowledge work that depends on visual understanding. Each task requires an agent to extract and combine information from multiple visually dense files, such as CAD blueprints, electronics schematics, radiographs, complex charts and geospatial maps, and to produce a standalone deliverable in .xlsx, .pptx, .pdf, .docx, .html or .png format. Existing benchmarks leave this capability largely untested: removing image-viewing tools leaves Gemini 4 Carbon's score on GDPval unchanged, and single-format evaluations such as GDP$.$pdf and GDP$.$xlsx do not require reasoning across files or modalities. MKA contains 200 tasks across 10 economic sectors. Deliverables are graded against expert-weighted rubrics by a sandboxed agentic autorater that agrees with human domain experts on 96.2% of criterion judgments in our expert-graded study (Cohen's $κ= 0.91$), scored by weighted satisfaction rate (WSR) overall and on frontier criteria unsaturated by prior-generation models (Climb-WSR). Across the frontier models we evaluate (Gemini 4 Carbon, Claude Fable 5.2, Claude Opus 5.5, and GPT-6 Astra), Claude Fable 5.2 (56.6% Climb-WSR, 73.3% Overall WSR) and Gemini 4 Carbon (54.3% Climb-WSR, 71.9% Overall WSR) achieve the highest scores, while Carbon uses $5.7\\times$ fewer tokens. Even for the strongest models, Climb-WSR remains below 57%, leaving substantial headroom for multimodal agents.",
+      "year": 2026,
+      "published_at": "2026-11-18",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.25228",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.25228v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.25228v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.459501+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.22903",
+      "title": "BRepA: Graph-Based B-Rep Pretraining for Unified CAD Understanding and Generation",
+      "authors": [
+        "Dekai Zhu",
+        "Zhaiyu Chen",
+        "Stefan Gavranovic",
+        "Slobodan Ilic"
+      ],
+      "abstract": "Boundary representation (B-Rep) of CAD models encodes geometric primitives and their relations as a graph structure, enabling efficient shape modeling within CAD software. Learning on B-Reps for downstream tasks, such as segmentation and novel shape generation, requires specialized neural network designs. Moreover, performance improvements and accelerated training can be achieved with effective pretraining strategies, which is particularly important for tasks with limited labeled B-Rep data. In this paper, we introduce BRepA, a unified self-supervised pretraining framework that explicitly reconstructs both the geometry and topology of B-Rep objects via graph-based modeling. By learning from large-scale unlabeled CAD data only once, BRepA produces representations that generalize across tasks and significantly enhance both discriminative and generative learning. On segmentation tasks, BRepA demonstrates remarkable data efficiency. For instance, with only 1% labeled samples, BRepA pretraining improves mIoU by 32.52% compared to models trained from scratch. On generative tasks, aligning diffusion model representations with pretrained BRepA features substantially accelerates convergence, achieving nearly 2 times faster training while improving generation quality under the same computational budget, despite the diffusion model being roughly 20 times larger than BRepA. Overall, our results show that geometry- and topology-aware B-Rep pretraining provides a powerful foundation for both understanding and generating CAD structures, serving as a versatile representation backbone for diverse downstream applications. We will release the code to facilitate future research.",
+      "year": 2026,
+      "published_at": "2026-11-17",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.22903",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.22903v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.22903v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [
+        "标题命中 b-rep",
+        "摘要命中 boundary representation"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 12,
+      "discovered_at": "2026-12-11T14:18:22.459980+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.22563",
+      "title": "CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference",
+      "authors": [
+        "Oleg Pavlov",
+        "Nikita Gavrilov",
+        "Soslan Kabisov",
+        "Gennadii Savrasov",
+        "Andrey Kuznetsov",
+        "Anton Konushin",
+        "Dmitrii Zhemchuzhnikov"
+      ],
+      "abstract": "CAD practitioners often work with proprietary parts that they are unwilling to share with external services. For individuals and small companies, bringing this work in-house also requires computational resources they can afford. We introduce CADMAGEDDON, an open-source agent that reconstructs editable CAD from meshes and can run locally on single-GPU systems and current-generation laptops. The method decomposes this complex task into a chain of simple visual decisions about what to construct and what to correct. Geometric tools support precise construction, allowing the agent to focus on visual reasoning. Using the mid-sized Qwen3.8-27B model, CADMAGEDDON outperforms prior approaches, including systems based on frontier models, in reconstruction quality on all the main benchmarks. CADMAGEDDON integrates with FreeCAD, bringing its reconstructions into practitioners' existing CAD workflows. Code: https://github.com/kulibinai/cadmageddon",
+      "year": 2026,
+      "published_at": "2026-11-17",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.22563",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.22563v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.22563v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 CAD reconstruction"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-11T14:18:22.460384+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.22565",
+      "title": "MillBill: A Machining Agent with Geometric Feedback",
+      "authors": [
+        "Gennadii Savrasov",
+        "Artem Slavin",
+        "Soslan Kabisov",
+        "Andrey Kuznetsov",
+        "Anton Konushin",
+        "Dmitrii Zhemchuzhnikov"
+      ],
+      "abstract": "Turning a CAD model into a machining program requires both process knowledge and geometric precision. Language models can generate such workflows by writing geometry and toolpath code for each part, but this makes numerical execution part of the model's task. We introduce MillBill, an agent that separates machining decisions from their geometric execution and verification. Given a boundary-representation part, stock, and material, a locally hosted, mid-sized open model proposes operations and cutting parameters for indexed three-axis machining. A geometric harness generates toolpaths, simulates material removal, and returns feedback for plan refinement. Setup planning accounts for what the available cutters can physically reach, rather than visibility alone. We evaluate the resulting programs by the fraction of the target surface area within the specified tolerance after simulated machining. With Qwen3.8-27B, MillBill outperforms frontier-model approaches that construct their own geometry and toolpath workflows on the evaluated machining tasks. Code: https://github.com/kulibinai/millbill",
+      "year": 2026,
+      "published_at": "2026-11-17",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.22565",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.22565v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.22565v2",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.460186+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.20451",
+      "title": "Generative AI-Driven Parametric Design Optimization Framework for Vehicle Closure Systems",
+      "authors": [
+        "Dongeon Lee",
+        "Yurim Lee",
+        "Jiyong Kim",
+        "Sanghyeon Kim",
+        "Sanghyun Lee",
+        "Seungyeon Shin",
+        "Jeahong Kim",
+        "Namwoo Kang"
+      ],
+      "abstract": "This study presents a generative AI-driven parametric design optimization framework integrating performance-oriented generation with editable computer-aided design (CAD) and downstream computer-aided engineering (CAE) analysis for industrial vehicle closure systems. The framework is demonstrated on an automotive tailgate assembly with complex geometry, coupled components, and competing performance and feasibility requirements. A production-oriented CATIA model is restructured into a reference-based parametric template with a 13-dimensional design representation. An automated CAD/CAE workflow generates parametric models, performs structural analysis, and constructs a database of mass, maximum displacement, and maximum von Mises stress. Gaussian process regression surrogates predict performance, while diffusion and flow matching models generate design candidates. The design problem minimizes mass and maximum displacement, with stress assessed as an engineering feasibility constraint. Performance-guided generation using surrogate guidance and performance-aware training using a performance-aware loss incorporate engineering objectives, with sensitivity to guidance scale and loss weight evaluated. Generative search is compared with NSGA-II under matched evaluation budgets using a common surrogate model. Selected Pareto-region candidates are reconstructed in CATIA and re-evaluated through native CAE; all verified candidates are successfully regenerated and analyzed. Relative to the baseline, the knee-point design reduces mass by 7.1% and maximum displacement by 29.4%, while extreme verified solutions achieve maximum reductions of 10.3% and 37.3%, respectively. The results demonstrate performance-oriented multi-objective design exploration compatible with editable industrial CAD and native engineering verification.",
+      "year": 2026,
+      "published_at": "2026-11-16",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.20451",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.20451v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.20451v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Editing, Constraints & Verification",
+      "matched_terms": [
+        "标题命中 parametric design",
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 11,
+      "discovered_at": "2026-12-11T14:18:22.460897+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.21707",
+      "title": "Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign",
+      "authors": [
+        "James Sadler",
+        "Rotimi Alabi",
+        "Kotub Uddin"
+      ],
+      "abstract": "We introduce EJBench, a benchmark of engineering judgement: whether a model can predict how a design behaves at new conditions from a few earlier results, and decide on it. Unlike engineering benchmarks that test whether an agent can operate simulation or CAD software, EJBench is software-agnostic and asks what an engineer would conclude without running a simulation. Its tasks come from a conjugate heat transfer design campaign for battery cold plates, in three families: matching unlabelled test results to their operating points, choosing which stored runs to reveal before signing off a design, and ranking new duties by peak cell temperature. Every answer is taken from a converged simulation, not from an LLM judge. The best of ten frontier models, GPT-6 Astra, scores 0.71, and models state almost the same confidence on tasks they get wrong as on tasks they get right. We also post-train Qwen3.5-9B with LoRA and reinforcement learning, rewarded by the share of answer criteria the simulation results confirm; on the held-out test split its score rises from 0.071 to 0.106. We release the train, validation and test splits, the evaluation harness and the leaderboard.",
+      "year": 2026,
+      "published_at": "2026-11-16",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.21707",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.21707v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.21707v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.460632+00:00"
+    },
+    {
+      "stable_id": "arxiv:2611.16184",
+      "title": "Flow-CAD: Flow Matching for Contextual Anomaly Detection and Explanation in Tabular Data",
+      "authors": [
+        "Zhong Li",
+        "Qi Huang",
+        "Yuhang Wang",
+        "Yang Cao",
+        "Thomas Bäck",
+        "Niki van Stein",
+        "Matthijs van Leeuwen",
+        "Lincen Yang"
+      ],
+      "abstract": "Contextual anomaly detection in tabular data aims to identify objects whose behavior is unexpected under their contextual conditions. In data-engineering pipelines, this task screens table rows whose measurements violate context-dependent integrity relationships. Most existing approaches rely on either shallow conditional models with limited distributional expressiveness or localized estimators that require per-context modeling, making it difficult to capture complex conditional relationships and scale to high-dimensional settings. We propose Flow-CAD, a new framework for contextual anomaly detection based on Flow Matching. Flow-CAD learns a single global and amortized conditional generative model that flexibly represents behavioral distributions conditioned on context, without assuming simple parametric forms or retraining local models. To enable robust and interpretable anomaly scoring, we introduce a scale-normalized and truncated residual energy derived from the learned conditional flow, which stabilizes anomaly scores, mitigates domination by extreme deviations, and supports feature-wise attribution. We further provide theoretical insights showing that the proposed residual-based anomaly score is stable under velocity estimation error, and that its Monte Carlo estimator satisfies concentration bounds. Experiments on 20 benchmark datasets with 13 competitors demonstrate that Flow-CAD has the best average rank for PR AUC, ROC AUC, and P@n, highlighting its effectiveness and practicality for contextual anomaly detection in tabular data. We provide the source code at https://github.com/ZhongLIFR/FlowCAD.",
+      "year": 2026,
+      "published_at": "2026-11-12",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "2611.16184",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2611.16184v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.16184v1",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [],
+      "source_names": [
+        "arXiv"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-11T14:18:22.461170+00:00"
+    }
+  ]
+}
