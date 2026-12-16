@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-15T19:01:02.671441+00:00",
+  "generated_at": "2026-12-16T11:26:40.322099+00:00",
   "range": {
-    "from": "2026-11-16",
-    "to": "2026-12-15"
+    "from": "2026-11-17",
+    "to": "2026-12-16"
   },
-  "count": 75,
+  "count": 78,
   "source_health": {
     "arxiv": {
       "ok": false,
       "count": 0,
-      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202611160000+TO+202612152359%5D&start=0&",
-      "seconds": 63.62
+      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202611170000+TO+202612162359%5D&start=0&",
+      "seconds": 69.32
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 7.45
+      "seconds": 4.1
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 6.29
+      "seconds": 11.88
     },
     "upstream_awesome": {
       "ok": true,
-      "count": 14,
-      "seconds": 0.83
+      "count": 17,
+      "seconds": 0.45
     }
   },
   "public_profile": {
@@ -77,6 +77,69 @@
   },
   "candidates": [
     {
+      "stable_id": "doi:10.3389/fpubh.2026.2014731",
+      "title": "Artificial intelligence-driven computer-aided diagnosis of respiratory diseases: a systematic review of methods, clinical applications, and digital health perspectives",
+      "authors": [
+        "Meruert Dauletova",
+        "Maigul Zhekambayeva",
+        "Daniyar Rakhymberdiyev",
+        "Ulzhalgas Seidaliyeva",
+        "Nurzhigit Smailov",
+        "Aruzhan Nazarova"
+      ],
+      "abstract": "Background Respiratory diseases remain major causes of preventable death, disability, and health-system pressure, while access to radiology, pulmonary function testing, and specialist interpretation remains uneven. Artificial intelligence (AI)-driven computer-aided diagnosis (CAD) could extend diagnostic capacity across imaging, acoustic, physiological, clinical, and multimodal data. Objective To systematically synthesize AI methods, datasets, data modalities, diagnostic performance, validation practices, clinical applications, and digital public health readiness in respiratory disease diagnosis. Methods The review followed PRISMA 2020. Eight bibliographic databases and supplementary citation sources were searched for peer-reviewed studies published from January 2016 through July 2026. Of 793 deduplicated records screened, 156 full texts were assessed and 72 studies were included. Data were extracted at study and dataset levels. Risk of bias was assessed using QUADAS-2 and QUADAS-AI principles, with additional checks for patient-level partitioning, leakage, calibration, subgroup performance, and external validation. Owing to substantial clinical and methodological heterogeneity, results were synthesized descriptively rather than pooled in a meta-analysis. Results COVID-19 (23/72, 31.9%) and pneumonia (19/72, 26.4%) dominated the evidence, followed by lung cancer (10/72, 13.9%), tuberculosis (7/72, 9.7%), COPD (6/72, 8.3%), asthma (4/72, 5.6%), interstitial lung disease (2/72, 2.8%), and other conditions (1/72, 1.4%). Chest radiography and CT were the most frequent inputs, but respiratory audio, spirometry, electronic health records, and multimodal combinations expanded after 2020. Convolutional neural networks remained dominant, while Transformers, hybrid networks, ensembles, federated learning, and multimodal fusion increased. Reported discrimination was often high on internal benchmarks, yet results were not directly comparable across datasets. Thirty-eight studies relied on internal validation only. Twenty reported external validation, seven reported multicenter validation, and five underwent prospective evaluation under the locked-algorithm definition used in this review; these categories overlapped. Explainability was usually post hoc , and only a minority evaluated explanations with clinicians or tested workflow integration. Five studies reached full real-world deployment in the review coding. Conclusion Respiratory AI-CAD has progressed from feature-engineered classifiers toward deep, attention-based, and multimodal systems. The decisive research challenge is now to demonstrate transportability, calibration, clinically meaningful explainability, equity, privacy, interoperability, safety, and population-level value through external, prospective, and implementation-focused evaluation.",
+      "year": 2026,
+      "published_at": "2026-12-16",
+      "venue": "Frontiers in Public Health",
+      "doi": "10.3389/fpubh.2026.2014731",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.3389/fpubh.2026.2014731",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-16T11:26:40.275436+00:00"
+    },
+    {
+      "stable_id": "doi:10.21872/annual2026_17278",
+      "title": "CPD-LLM: A Design Syntax-Aware Large Language Model (LLM) for User-Driven Customized Product Design (CPD)",
+      "authors": [
+        "Linhan Xia",
+        "Rui Zhu",
+        "Shivakumar Raman",
+        "Yifu Li",
+        "Simple Modern",
+        "Lee Graves"
+      ],
+      "abstract": "Rapid advances in manufacturing have greatly enabled flexible production, yet affordable customized product design remains constrained by high labor costs and reliance on expert knowledge. While deep learning methods have assisted professionals in generating Computer-Aided Design (CAD) programs, they primarily function as translators of explicit step-by-step commands and struggle to interpret high-level, intuitive design intent. Recent developments in large language models (LLMs) present a promising direction for democratizing product design. However, existing closed-source systems such as ChatGPT remain limited in reasoning capability, local deployability, and data privacy, restricting their applicability in industrial contexts. To address these challenges, we propose Customized Product Design via a Fine-tuned Large Language Model (CPD-LLM)-a fully design syntax-aware, locally deployable model capable of generating parametric designs directly from non-experts’ verbal demand. The proposed framework introduces: (1) a fine-tuned and design syntax-aware LLM tailored for design generation; (2) a prompt-paired dataset that links simple prompts with user-driven parametric design code; (3) a hybrid objective combining Cross-Entropy and differentiable Tree Edit Distance losses to enhance syntactic and geometric design accuracy; and (4) a comprehensive cross-model evaluation identifying effective baselines for practical, accessible, and user-driven design generation. CPD-LLM demonstrates strong potential to bridge the gap between non-expert users’ verbally described demands and expert-level parametric design generation. It has great potential to fulfill broader user needs across diverse product categories while significantly reducing design effort.",
+      "year": 2026,
+      "published_at": "2026-12-15",
+      "venue": "IISE Annual Conference & Expo",
+      "doi": "10.21872/annual2026_17278",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7252427406",
+      "source_url": "https://doi.org/10.21872/annual2026_17278",
+      "pdf_url": "",
+      "oa_status": "closed",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 parametric design",
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 9,
+      "discovered_at": "2026-12-16T11:26:40.234537+00:00"
+    },
+    {
       "stable_id": "doi:10.5281/zenodo.25045056",
       "title": "STUDY ON THE INTEGRATED USE OF ARTIFICIAL INTELLIGENCE IN COMPUTER-AIDED DESIGN: THE DESIGN OF PLANE CURVES.",
       "authors": [
@@ -101,32 +164,114 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.477812+00:00"
+      "discovered_at": "2026-12-16T11:26:40.167418+00:00"
     },
     {
-      "stable_id": "doi:10.47852/bonviewaaes62029869",
-      "title": "Neural Network Decision Support System for Modernization Project Management of Machine-Building Production",
+      "stable_id": "doi:10.21872/annual2026_15832",
+      "title": "Bridging the CAD Interoperability Gap: Leveraging Large Language Models for Cross-Platform Macro Translation",
       "authors": [
-        "Aygul Fazirovna Shaykhulova"
+        "Md Tarique Hasan Khan",
+        "Hongbo Du",
+        "Saki Rezwana"
       ],
-      "abstract": "The transition to Industry 4.0 and Industry 5.0 demands unprecedented automation, digitalization, and adaptability from machine-building enterprises. Modernization projects—technological retooling, new product introduction, or digital transformation— are critical for competitiveness yet inherently complex, multicriteria, and performed under uncertainty. Existing CAD, PLM, and conventional project management tools fail to capture nonlinear dynamics, semantic knowledge, or generative design synthesis and treat planning, design, and optimization as sequential tasks, yielding suboptimal solutions. This paper presents a neural network-based decision support system (NN DSS) integrating six original models and methods: a network model of production dynamics combining entropy degradation and technology learning; a dynamic Mixture of Experts with reinforcement learning for semantic analysis and knowledge transfer; a hybrid generative design system using parametric generators, graph neural networks, and conditional diffusion for constraint-aware 3D part generation; a cascade hierarchical optimization method for process planning using ensemble learning and NSGA II; a structural entropy-based model for facility layout synthesis; and a unified NN DSS architecture grounded in Ashby’s law of requisite variety. Key contributions include the first unified framework for entropy, learning, and stability; adaptive expert lifecycle management; constraint-aware generative design; a cascade optimizer reducing complexity by ~60% while improving quality; structural entropy as a novel layout objective; and a holistic system operationalizing Ashby’s law in manufacturing. Validated on real industrial cases, the system reduced production cycle time by 35%, improved overall equipment effectiveness by 12%, and cut technology search time from weeks to hours—offering a robust foundation for intelligent modernization management. Received: 1 April 2026 | Revised: 18 August 2026 | Accepted: 17 September 2026 Conflicts of Interest The author declares that she has no conflicts of interest to this work. Data Availability Statement Data are available from the corresponding author upon reasonable request. Author Contribution Statement Aygul F. Shaykhulova: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Resources, Data curation, Writing − original draft, Writing – review & editing, Visualization, Supervision, Project administration.",
+      "abstract": "The persistent challenge of interoperability between Computer-Aided Design (CAD) systems remains a significant bottleneck in digital engineering workflows, leading to data loss, geometric errors, and costly rework. While standardized formats like STEP and IGES offer partial solutions, they often fail to preserve design intent, feature history, and parametric relationships. This paper proposes a novel methodology to address this issue by leveraging the semantic understanding and code-generation capabilities of Large Language Models (LLMs). We hypothesize that CAD system-specific macro or scripting languages (e.g., VBA in SolidWorks, AutoLISP in AutoCAD) provide a fertile ground for LLM-mediated translation. This research investigates the feasibility of using LLMs to interpret the design logic and geometric commands encapsulated in one CAD system's macro and accurately regenerate its functional equivalent in another system's native scripting language. We detail an experimental framework where macro files from a selection of major CAD platforms are used as input prompts for state-of-the-art LLMs. The generated output scripts are then validated by executing them in the target CAD software, with the resulting 3D models being compared against the originals for geometric fidelity and functional parity. The results demonstrate that LLMs can effectively act as intelligent translators, offering a new pathway toward seamless, intent-preserving CAD interoperability that complements existing geometric data exchange standards.",
       "year": 2026,
-      "published_at": "2026-12-14",
-      "venue": "Archives of Advanced Engineering Science",
-      "doi": "10.47852/bonviewaaes62029869",
+      "published_at": "2026-12-15",
+      "venue": "IISE Annual Conference & Expo",
+      "doi": "10.21872/annual2026_15832",
       "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7251970963",
-      "source_url": "https://doi.org/10.47852/bonviewaaes62029869",
-      "pdf_url": "https://ojs.bonviewpress.com/index.php/AAES/article/download/9869/2398",
-      "oa_status": "diamond",
-      "license": "cc-by",
-      "suggested_category": "Surveys & Roadmaps",
-      "matched_terms": [],
+      "openalex_id": "https://openalex.org/W7252487508",
+      "source_url": "https://doi.org/10.21872/annual2026_15832",
+      "pdf_url": "",
+      "oa_status": "closed",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
       "source_names": [
         "OpenAlex"
       ],
-      "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.516445+00:00"
+      "relevance_score": 7,
+      "discovered_at": "2026-12-16T11:26:40.233863+00:00"
+    },
+    {
+      "stable_id": "openalex:w7252496598",
+      "title": "Numbers Matter: Rethinking Numerical Reasoning for CAD Generation",
+      "authors": [
+        "Zhenshan Tan",
+        "Kesen Zhao",
+        "Zhouli Yu",
+        "Xianyi Chen",
+        "Ran Chen",
+        "Qi Cui",
+        "Qi Guo",
+        "Tianrun Chen",
+        "Deyi Ji",
+        "Qi Zhu",
+        "Lanyun Zhu",
+        "Xingyu Zhu",
+        "Yi Tan",
+        "Cheng Chen"
+      ],
+      "abstract": "Recent advances in multimodal large language models have enabled the generation of executable parametric CAD programs from images, combining modeling operations with numerical parameters. Yet, knowing which operations to perform is not enough to reconstruct the correct geometry; the numerical parameters determine what these operations actually construct. Unlike ordinary text, CAD numbers are continuous and spatially interdependent, jointly defining the final 3D shape. While existing methods largely focus on planning modeling operations, numerical parameters are still commonly predicted as text tokens, without fully capturing their underlying structure. To address this, we propose NumCAD, which models numerical structure both across parameters and within individual values. First, we propose a Numeric Structure-Aware Loss that incorporates numerical proximity and place-value information into token-level supervision through digit-wise interval distances. Second, we introduce a Numeric Blueprint that establishes the coarse spatial layout of each construction step in a canonical coordinate system, guiding precise parameter generation. Furthermore, we leverage the executability of CAD programs to develop geometry-feedback-guided self-distillation, which selects high-quality construction trajectories through geometric verification and distills them back into the model. Experimental results show that our method outperforms existing approaches conditioned on both multi-view images and point clouds, despite using only a single image as input. Project link: https://tanxserious.github.io/NumCAD/.",
+      "year": 2026,
+      "published_at": "2026-12-14",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7252496598",
+      "source_url": "https://arxiv.org/abs/2612.23178",
+      "pdf_url": "https://arxiv.org/pdf/2612.23178",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 cad program",
+        "摘要命中 parametric CAD",
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 11,
+      "discovered_at": "2026-12-16T11:26:40.170928+00:00"
+    },
+    {
+      "stable_id": "openalex:w7252510083",
+      "title": "Artificial Intelligence in Computer-Aided Design of Posterior Crowns: A Comparative Analysis of Occlusal Morphology Precision, Adaptation, and Digital Workflow Efficiency against Conventional Methods",
+      "authors": [
+        "Augusto Cesar Lopes da Silva",
+        "Rodolpho Zacarias Lopes Alves",
+        "Isadora Alves Leite de Andrade",
+        "Ana Caroline Caixeta Nunes",
+        "Samuel Xavier da Costa",
+        "Luís Felipe Bento Gabriel",
+        "Michelly Rodrigues Vieira Da Silva",
+        "Isadora Pereira Paisano Correa",
+        "Kleber Lucas Silva Pereira Amorim",
+        "Luciano Cardoso Antunes"
+      ],
+      "abstract": "INTRODUCTION: This study addresses the integration of artificial intelligence in the computer-aided design of posterior dental crowns, focusing on its impact on clinical workflows and restoration quality. OBJECTIVES: The objective of this comparative analysis is to evaluate the precision of occlusal morphology, internal adaptation, and digital workflow efficiency of deep learning-generated crowns against conventional human-based design methods. METHODOLOGY: The methodology comprises an analysis of studies encompassing generative adversarial networks and convolutional neural networks applied to single-molar and implant-supported restorations. The analyzed literature utilized digital scans of prepared teeth and implants, comparing artificial intelligence-generated designs, optimized artificial intelligence designs, and conventional designs through superimposition techniques, measuring parameters such as Hausdorff distance, time efficiency, and marginal fit. RESULTS: The results indicate that artificial intelligence systems significantly reduce the overall working time required for prosthetic design while providing comparable or superior internal fit and marginal adaptation. Models generated by deep learning exhibit less morphological deviation in occlusal surfaces and maintain functional parameters, such as cusp angle and emergence profile, on par with conventional designs, especially when quadrant-level scan data are utilized. Furthermore, clinical evaluations demonstrate high survival and success rates for monolithic zirconia crowns designed with artificial intelligence algorithms. CONCLUSION: The study concludes that artificial intelligence is a highly feasible and efficient tool for designing biomimetic posterior crowns, optimizing the digital dental workflow, and ensuring high-quality functional and aesthetic adaptations, although minor technician optimizations can further enhance specific contour outcomes.",
+      "year": 2026,
+      "published_at": "2026-12-14",
+      "venue": "CIPEEX",
+      "doi": "",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7252510083",
+      "source_url": "https://anais.unievangelica.edu.br/index.php/CIPEEX/article/view/17482",
+      "pdf_url": "",
+      "oa_status": "hybrid",
+      "license": "cc-by-nc",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [
+        "标题命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-16T11:26:40.185093+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25161932",
@@ -154,7 +299,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.483547+00:00"
+      "discovered_at": "2026-12-16T11:26:40.172780+00:00"
     },
     {
       "stable_id": "doi:10.36948/ijfmr.2026.v08i06.94085",
@@ -182,7 +327,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.496031+00:00"
+      "discovered_at": "2026-12-16T11:26:40.182617+00:00"
     },
     {
       "stable_id": "doi:10.31224/9042",
@@ -212,7 +357,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.502119+00:00"
+      "discovered_at": "2026-12-16T11:26:40.187871+00:00"
     },
     {
       "stable_id": "doi:10.31224/9041",
@@ -240,7 +385,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.486819+00:00"
+      "discovered_at": "2026-12-16T11:26:40.175307+00:00"
     },
     {
       "stable_id": "doi:10.48084/etasr.20405",
@@ -270,7 +415,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.490958+00:00"
+      "discovered_at": "2026-12-16T11:26:40.178808+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.16564",
@@ -304,7 +449,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-15T19:01:02.543328+00:00"
+      "discovered_at": "2026-12-16T11:26:40.219649+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.16240",
@@ -334,7 +479,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.481705+00:00"
+      "discovered_at": "2026-12-16T11:26:40.170726+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25027168",
@@ -361,7 +506,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.554640+00:00"
+      "discovered_at": "2026-12-16T11:26:40.229367+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25025299",
@@ -386,7 +531,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.476036+00:00"
+      "discovered_at": "2026-12-16T11:26:40.166140+00:00"
     },
     {
       "stable_id": "doi:10.67964/bxr2zv79",
@@ -414,7 +559,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.478423+00:00"
+      "discovered_at": "2026-12-16T11:26:40.167961+00:00"
     },
     {
       "stable_id": "doi:10.64751/ajaccm.2026.v6.n4.1015",
@@ -440,7 +585,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.485813+00:00"
+      "discovered_at": "2026-12-16T11:26:40.174505+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.11712",
@@ -473,7 +618,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.566030+00:00"
+      "discovered_at": "2026-12-16T11:26:40.237989+00:00"
     },
     {
       "stable_id": "doi:10.59395/ijadis.v7i3.1636",
@@ -500,7 +645,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.500009+00:00"
+      "discovered_at": "2026-12-16T11:26:40.185849+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24908130",
@@ -529,7 +674,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-15T19:01:02.564623+00:00"
+      "discovered_at": "2026-12-16T11:26:40.236851+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.09474",
@@ -560,7 +705,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.492755+00:00"
+      "discovered_at": "2026-12-16T11:26:40.179946+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.08622",
@@ -592,35 +737,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.575847+00:00"
-    },
-    {
-      "stable_id": "doi:10.21203/rs.3.rs-11892574/v1",
-      "title": "SpectraGate-3D: A Fuzzy Confidence-Guided Gated Convolution and Fast Fourier Generative Adversarial Network for High-Fidelity 3D Image Inpainting under Severe Data Loss",
-      "authors": [
-        "Pujari Suresh Kumar",
-        "Sushama Rani Dutta"
-      ],
-      "abstract": "Three dimensional (3D) images are often incomplete: magnetic resonance imaging (MRI) omits slices, computed tomography (CT) abounds with clipped planes at the edge of the field of view and depth scans omit occluded surfaces. We introduce SpectraGate-3D, a hybrid CNN-GAN for 3D image inpainting, consisting of three computational-intelligence parts: a zero-order Takagi-Sugeno fuzzy module, which transforms each voxel's distance to the observed data into a learnable confidence map, fuzzy-gated 3D convolutions, based on this confidence map, and a 3D fast Fourier convolution bottleneck, which assigns each voxel a receptive field encompassing the entire volume. The generator is trained against a spectrally normalised 3D PatchGAN with a tri-planar perceptual loss. The model is tested on brain MRI (BraTS 2020), chest CT and computer-aided design (CAD) shapes (ModelNet10) across five degradation families and 10–60% missing data with paired wilcoxon tests, three training seeds, distribution-shift studies and three applications. In comparison with partial convolutions, SpectraGate-3D achieves 0.75–0.76 dB higher hole peak signal-to-noise ratio (PSNR) and is within 0.41 ± 0.07 dB of a capacity-matched 3D U-Net while consuming less GPU memory and generating less oversmoothed fills. It achieves much better 3D hole completion than the 3D U-Net on MRI (+ 0.29 dB) and CAD shapes (+ 0.040 hole intersection-over-union), and the best shape completion under occlusion. We find from the ablations that, the Fourier bottleneck and perceptual loss improve the accuracy, the adversarial loss trades off around 0.4 dB of the PSNR for sharpness, and the fuzzy module provides interpretability but not accuracy.",
-      "year": 2026,
-      "published_at": "2026-12-04",
-      "venue": "Research Square",
-      "doi": "10.21203/rs.3.rs-11892574/v1",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242624797",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-11892574/v1",
-      "pdf_url": "https://www.researchsquare.com/article/rs-11892574/v1.pdf?c=1796397189000",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "CAD Generation",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.561300+00:00"
+      "discovered_at": "2026-12-16T11:26:40.245823+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.07765",
@@ -663,7 +780,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.500435+00:00"
+      "discovered_at": "2026-12-16T11:26:40.186366+00:00"
     },
     {
       "stable_id": "doi:10.1007/s10554-026-03850-2",
@@ -692,7 +809,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.495520+00:00"
+      "discovered_at": "2026-12-16T11:26:40.182201+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.10499",
@@ -724,7 +841,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-15T19:01:02.486199+00:00"
+      "discovered_at": "2026-12-16T11:26:40.174821+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.05143",
@@ -756,7 +873,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.490636+00:00"
+      "discovered_at": "2026-12-16T11:26:40.178414+00:00"
     },
     {
       "stable_id": "doi:10.6084/m9.figshare.35213722",
@@ -783,7 +900,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.479999+00:00"
+      "discovered_at": "2026-12-16T11:26:40.169298+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11695938/v1",
@@ -812,7 +929,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.479296+00:00"
+      "discovered_at": "2026-12-16T11:26:40.168691+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.06015",
@@ -844,7 +961,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.498349+00:00"
+      "discovered_at": "2026-12-16T11:26:40.188069+00:00"
     },
     {
       "stable_id": "doi:10.3390/diagnostics16234110",
@@ -875,7 +992,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.560104+00:00"
+      "discovered_at": "2026-12-16T11:26:40.233498+00:00"
     },
     {
       "stable_id": "doi:10.1016/j.ijci.2026.100024",
@@ -904,7 +1021,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.487636+00:00"
+      "discovered_at": "2026-12-16T11:26:40.175960+00:00"
     },
     {
       "stable_id": "doi:10.1093/ijpemst/afjag002",
@@ -930,7 +1047,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.476595+00:00"
+      "discovered_at": "2026-12-16T11:26:40.166621+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.02631",
@@ -960,7 +1077,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-15T19:01:02.479004+00:00"
+      "discovered_at": "2026-12-16T11:26:40.168308+00:00"
     },
     {
       "stable_id": "arxiv:2612.16564",
@@ -985,7 +1102,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.668577+00:00"
+      "discovered_at": "2026-12-16T11:26:40.319350+00:00"
     },
     {
       "stable_id": "arxiv:2612.10776",
@@ -1010,7 +1127,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.668720+00:00"
+      "discovered_at": "2026-12-16T11:26:40.319473+00:00"
     },
     {
       "stable_id": "arxiv:2612.02631",
@@ -1035,7 +1152,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.668860+00:00"
+      "discovered_at": "2026-12-16T11:26:40.319715+00:00"
     },
     {
       "stable_id": "arxiv:2612.12676",
@@ -1060,7 +1177,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.668238+00:00"
+      "discovered_at": "2026-12-16T11:26:40.319071+00:00"
     },
     {
       "stable_id": "arxiv:2612.07733",
@@ -1085,7 +1202,32 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.669515+00:00"
+      "discovered_at": "2026-12-16T11:26:40.320423+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.23178",
+      "title": "Numbers Matter: Rethinking Numerical Reasoning for CAD Generation",
+      "authors": [],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "",
+      "doi": "",
+      "arxiv_id": "2612.23178",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.23178v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.23178",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "CAD Generation",
+      "matched_terms": [
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-16T11:26:40.319594+00:00"
     },
     {
       "stable_id": "doi:10.3348/kjr.2026.0453",
@@ -1116,7 +1258,32 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.501884+00:00"
+      "discovered_at": "2026-12-16T11:26:40.187670+00:00"
+    },
+    {
+      "stable_id": "arxiv:2612.24648",
+      "title": "MATE-CAD: Mechanical Assembly Testing and Evaluation for CAD Generation",
+      "authors": [],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-01",
+      "venue": "",
+      "doi": "",
+      "arxiv_id": "2612.24648",
+      "openalex_id": "",
+      "source_url": "https://arxiv.org/abs/2612.24648v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24648",
+      "oa_status": "green",
+      "license": "arXiv",
+      "suggested_category": "Datasets, Benchmarks & Evaluation",
+      "matched_terms": [
+        "标题命中 CAD generation"
+      ],
+      "source_names": [
+        "awesome-AI4CAD-hub"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-16T11:26:40.319866+00:00"
     },
     {
       "stable_id": "doi:10.55041/ijsrem69980",
@@ -1142,7 +1309,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.479615+00:00"
+      "discovered_at": "2026-12-16T11:26:40.168966+00:00"
     },
     {
       "stable_id": "arxiv:2612.05143",
@@ -1167,7 +1334,7 @@
         "awesome-AI4CAD-hub"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.669039+00:00"
+      "discovered_at": "2026-12-16T11:26:40.319988+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40526",
@@ -1201,7 +1368,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2026-12-15T19:01:02.481275+00:00"
+      "discovered_at": "2026-12-16T11:26:40.170367+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842261",
@@ -1233,7 +1400,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-15T19:01:02.482151+00:00"
+      "discovered_at": "2026-12-16T11:26:40.171327+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.00173",
@@ -1265,7 +1432,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.576306+00:00"
+      "discovered_at": "2026-12-16T11:26:40.246305+00:00"
     },
     {
       "stable_id": "doi:10.1145/3829340.3842167",
@@ -1296,7 +1463,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.549104+00:00"
+      "discovered_at": "2026-12-16T11:26:40.224701+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.40080",
@@ -1327,7 +1494,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.480268+00:00"
+      "discovered_at": "2026-12-16T11:26:40.170000+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.38444",
@@ -1360,7 +1527,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.481924+00:00"
+      "discovered_at": "2026-12-16T11:26:40.171132+00:00"
     },
     {
       "stable_id": "doi:10.32996/jcsts.2026.8.22",
@@ -1387,7 +1554,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.480836+00:00"
+      "discovered_at": "2026-12-16T11:26:40.169766+00:00"
     },
     {
       "stable_id": "doi:10.20944/preprints202611.2640.v1",
@@ -1416,7 +1583,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-15T19:01:02.566758+00:00"
+      "discovered_at": "2026-12-16T11:26:40.238442+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.33617",
@@ -1448,7 +1615,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-15T19:01:02.480500+00:00"
+      "discovered_at": "2026-12-16T11:26:40.169489+00:00"
     },
     {
       "stable_id": "doi:10.1111/cgf.70660",
@@ -1479,7 +1646,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-15T19:01:02.489714+00:00"
+      "discovered_at": "2026-12-16T11:26:40.177886+00:00"
     },
     {
       "stable_id": "doi:10.18260/1-2--61327",
@@ -1507,7 +1674,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.476292+00:00"
+      "discovered_at": "2026-12-16T11:26:40.166369+00:00"
     },
     {
       "stable_id": "doi:10.25258/ijddt.16.82s.13",
@@ -1540,7 +1707,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.553409+00:00"
+      "discovered_at": "2026-12-16T11:26:40.228392+00:00"
     },
     {
       "stable_id": "doi:10.54097/ajad.42",
@@ -1567,7 +1734,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2026-12-15T19:01:02.547485+00:00"
+      "discovered_at": "2026-12-16T11:26:40.223389+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41598-026-80981-5",
@@ -1598,7 +1765,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.494518+00:00"
+      "discovered_at": "2026-12-16T11:26:40.181825+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28853",
@@ -1628,7 +1795,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.572185+00:00"
+      "discovered_at": "2026-12-16T11:26:40.242788+00:00"
     },
     {
       "stable_id": "doi:10.3390/polym18222916",
@@ -1658,42 +1825,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.558050+00:00"
-    },
-    {
-      "stable_id": "doi:10.1038/s44334-026-00123-7",
-      "title": "Deep learning enables 3D manufacturing inspection from a single image",
-      "authors": [
-        "Hossein Kabir",
-        "Miles V. Bimrose",
-        "Charles T. Whealton",
-        "Christopher H. Conway",
-        "Austin F. Martin",
-        "Adrian K. Jackson",
-        "Asif Rashid",
-        "Weixuan Zheng",
-        "William P. King"
-      ],
-      "abstract": "Manufacturing inspection requires accurate dimensional measurements of mechanical objects. Three-dimensional (3D) optical measurements have significant advantages over traditional tactile measurements; however, industrial use of 3D optical measurements is limited due to high cost, long measurement time, and computational effort. This paper reports a method for accurate 3D measurements from a single image. A deep learning model predicts the accuracy of 3D reconstruction from input images and uses this prediction to create physically accurate 3D mesh objects. The model is trained using synthetic image data rendered from 3700 computer-aided design (CAD) models and tested by measuring 50 unique physical objects. Measurement accuracy is 71 μm for small objects (~3 cm) photographed with a digital camera, and 164 μm for large objects (>10 cm) photographed or video-recorded with a smartphone. The method results in accurate, manufacturing-relevant 3D measurements within a few seconds.",
-      "year": 2026,
-      "published_at": "2026-11-20",
-      "venue": "npj Advanced Manufacturing",
-      "doi": "10.1038/s44334-026-00123-7",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7237016413",
-      "source_url": "https://doi.org/10.1038/s44334-026-00123-7",
-      "pdf_url": "https://www.nature.com/articles/s44334-026-00123-7_reference.pdf",
-      "oa_status": "hybrid",
-      "license": "cc-by-nc-nd",
-      "suggested_category": "CAD Reconstruction & Reverse Engineering",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.560828+00:00"
+      "discovered_at": "2026-12-16T11:26:40.231826+00:00"
     },
     {
       "stable_id": "doi:10.3390/jcm15229106",
@@ -1725,7 +1857,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.549784+00:00"
+      "discovered_at": "2026-12-16T11:26:40.225233+00:00"
     },
     {
       "stable_id": "doi:10.1002/9781394403257.ch7",
@@ -1750,7 +1882,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.476890+00:00"
+      "discovered_at": "2026-12-16T11:26:40.166872+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.28197",
@@ -1780,7 +1912,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.579656+00:00"
+      "discovered_at": "2026-12-16T11:26:40.248982+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.27967",
@@ -1808,7 +1940,7 @@
         "OpenAlex"
       ],
       "relevance_score": 5,
-      "discovered_at": "2026-12-15T19:01:02.572814+00:00"
+      "discovered_at": "2026-12-16T11:26:40.243299+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24378728",
@@ -1835,7 +1967,36 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.488676+00:00"
+      "discovered_at": "2026-12-16T11:26:40.176661+00:00"
+    },
+    {
+      "stable_id": "doi:10.1016/j.rineng.2026.114303",
+      "title": "Computational design methods for modular construction: A systematic review of parametric, generative, and algorithmic approaches",
+      "authors": [
+        "Xue Zheng",
+        "Nils Jaeger",
+        "Paolo Beccarelli"
+      ],
+      "abstract": "Modular construction (MC) has seen accelerating adoption over the past decade, partly enabled by advances in computational design (CD). Following the PRISMA guidelines, this systematic review analyses peer-reviewed studies published between 2015 and March 2025 and retrieved from Scopus and Web of Science. A total of 579 records were identified, of which 86 studies were included after duplicate removal and multi-stage screening. The review synthesises CD methods (parametric design (PD), generative design (GD), and algorithmic design (AD)) across four application domains: (i) architectural design and automation, (ii) digital fabrication and assembly, (iii) construction process optimisation, and (iv) sustainability and environmental performance. The findings highlight dominant methodological patterns, emerging BIM-integrated workflows, and the relative fragmentation of downstream applications beyond early-stage design. Based on the identified gaps, the review outlines eight future research directions related to carbon-integrated decision-making, circular fabrication, real-time optimisation, concept-to-BIM automation, culturally responsive generative design, adaptive on-site assembly, AI-enabled resource coordination, and predictive quality and safety control.",
+      "year": 2026,
+      "published_at": "2026-11-19",
+      "venue": "Results in Engineering",
+      "doi": "10.1016/j.rineng.2026.114303",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7236587219",
+      "source_url": "https://doi.org/10.1016/j.rineng.2026.114303",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123026053107/pdf",
+      "oa_status": "gold",
+      "license": "cc-by-nc-nd",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 parametric design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2026-12-16T11:26:40.244106+00:00"
     },
     {
       "stable_id": "doi:10.3390/ijms272210399",
@@ -1861,7 +2022,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.490061+00:00"
+      "discovered_at": "2026-12-16T11:26:40.177407+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.26003",
@@ -1891,7 +2052,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.565791+00:00"
+      "discovered_at": "2026-12-16T11:26:40.237791+00:00"
     },
     {
       "stable_id": "doi:10.1145/3862473",
@@ -1924,7 +2085,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2026-12-15T19:01:02.508127+00:00"
+      "discovered_at": "2026-12-16T11:26:40.192417+00:00"
     },
     {
       "stable_id": "doi:10.3390/su182211713",
@@ -1945,7 +2106,7 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7235913410",
       "source_url": "https://doi.org/10.3390/su182211713",
-      "pdf_url": "",
+      "pdf_url": "https://www.mdpi.com/2071-1050/18/22/11713/pdf",
       "oa_status": "gold",
       "license": "cc-by",
       "suggested_category": "CAD Generation",
@@ -1956,7 +2117,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.475845+00:00"
+      "discovered_at": "2026-12-16T11:26:40.165960+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.24681",
@@ -1991,7 +2152,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.483168+00:00"
+      "discovered_at": "2026-12-16T11:26:40.171614+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24349933",
@@ -2016,7 +2177,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.552777+00:00"
+      "discovered_at": "2026-12-16T11:26:40.227912+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11337866/v1",
@@ -2046,7 +2207,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.493834+00:00"
+      "discovered_at": "2026-12-16T11:26:40.180951+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22903",
@@ -2077,7 +2238,7 @@
         "OpenAlex"
       ],
       "relevance_score": 12,
-      "discovered_at": "2026-12-15T19:01:02.477249+00:00"
+      "discovered_at": "2026-12-16T11:26:40.167196+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11735626/v1",
@@ -2107,7 +2268,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.501626+00:00"
+      "discovered_at": "2026-12-16T11:26:40.187448+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22563",
@@ -2140,7 +2301,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.481488+00:00"
+      "discovered_at": "2026-12-16T11:26:40.170542+00:00"
     },
     {
       "stable_id": "doi:10.21203/rs.3.rs-11493537/v1",
@@ -2170,7 +2331,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2026-12-15T19:01:02.477561+00:00"
+      "discovered_at": "2026-12-16T11:26:40.167675+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24299329",
@@ -2197,7 +2358,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.541899+00:00"
+      "discovered_at": "2026-12-16T11:26:40.218358+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2611.22565",
@@ -2227,70 +2388,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2026-12-15T19:01:02.575262+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2611.20451",
-      "title": "Generative AI-Driven Parametric Design Optimization Framework for Vehicle Closure Systems",
-      "authors": [
-        "Dongeon Lee",
-        "Yurim Lee",
-        "김지용",
-        "Sanghyeon Kim",
-        "이상현",
-        "Seungyeon Shin",
-        "Jeahong Kim",
-        "Namwoo Kang"
-      ],
-      "abstract": "This study presents a generative AI-driven parametric design optimization framework integrating performance-oriented generation with editable computer-aided design (CAD) and downstream computer-aided engineering (CAE) analysis for industrial vehicle closure systems. The framework is demonstrated on an automotive tailgate assembly with complex geometry, coupled components, and competing performance and feasibility requirements. A production-oriented CATIA model is restructured into a reference-based parametric template with a 13-dimensional design representation. An automated CAD/CAE workflow generates parametric models, performs structural analysis, and constructs a database of mass, maximum displacement, and maximum von Mises stress. Gaussian process regression surrogates predict performance, while diffusion and flow matching models generate design candidates. The design problem minimizes mass and maximum displacement, with stress assessed as an engineering feasibility constraint. Performance-guided generation using surrogate guidance and performance-aware training using a performance-aware loss incorporate engineering objectives, with sensitivity to guidance scale and loss weight evaluated. Generative search is compared with NSGA-II under matched evaluation budgets using a common surrogate model. Selected Pareto-region candidates are reconstructed in CATIA and re-evaluated through native CAE; all verified candidates are successfully regenerated and analyzed. Relative to the baseline, the knee-point design reduces mass by 7.1% and maximum displacement by 29.4%, while extreme verified solutions achieve maximum reductions of 10.3% and 37.3%, respectively. The results demonstrate performance-oriented multi-objective design exploration compatible with editable industrial CAD and native engineering verification.",
-      "year": 2026,
-      "published_at": "2026-11-16",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2611.20451",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7235675496",
-      "source_url": "https://arxiv.org/abs/2611.20451",
-      "pdf_url": "https://arxiv.org/pdf/2611.20451",
-      "oa_status": "green",
-      "license": "",
-      "suggested_category": "CAD Editing, Constraints & Verification",
-      "matched_terms": [
-        "标题命中 parametric design",
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 11,
-      "discovered_at": "2026-12-15T19:01:02.478087+00:00"
-    },
-    {
-      "stable_id": "doi:10.20998/2313-8890.2026.10.19",
-      "title": "INTELLECTUALIZATION OF DESIGN ACTIVITY",
-      "authors": [
-        "Y. Trush",
-        "Fyodor Potapov"
-      ],
-      "abstract": "The article examines the theoretical-methodological and organizational-economic foundations for the intellectualization of design activity within the context of the digital transformation of machine-building enterprises. It substantiates the necessity of transitioning from a traditional model of organizing design work – based primarily on individual professional experience and the use of computer-aided design (CAD) systems – to an ecosystem-based model. This model entails the integration of the intellectual potential of personnel, artificial intelligence technologies, digital engineering tools, corporate knowledge, and organizational-economic mechanisms. The study defines the intellectualization of design activity as a systemic process involving the accumulation, formalization, integration, and practical application of human and artificial intellectual resources, aimed at enhancing the soundness, quality, and effectiveness of design solutions. The paper proposes an original concept for the ecosystem-based organization of a design engineer's work. This model is founded on the functional interaction between the design engineer, the head of the design department, various support functions (technological, production, economic, and information-analytical), external partners, and digital intelligent systems. The key functional components of \"intellectualization\" are identified: intellectual-analytical, information-knowledge, digital-technological, organizational-coordination, and economic. It is argued that the effectiveness of intellectualization should be evaluated not merely by the level of automation or the reduction in design duration, but also by the quality of design solutions, the minimization of errors and rework, the efficient utilization of intellectual potential, and the overall economic impact on the enterprise. The practical significance of these findings lies in the potential application of the proposed concepts when developing organizational and economic mechanisms to enhance design activities within machine-building enterprises.",
-      "year": 2026,
-      "published_at": "2026-11-16",
-      "venue": "Actual problems of improving of current legislation of Ukraine",
-      "doi": "10.20998/2313-8890.2026.10.19",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7235470413",
-      "source_url": "https://doi.org/10.20998/2313-8890.2026.10.19",
-      "pdf_url": "https://eee.khpi.edu.ua/article/download/380252/362060",
-      "oa_status": "diamond",
-      "license": "cc-by-nc",
-      "suggested_category": "Open-source Systems & Tools",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2026-12-15T19:01:02.494885+00:00"
+      "discovered_at": "2026-12-16T11:26:40.245378+00:00"
     }
   ]
 }
