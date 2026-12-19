@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "profile": "llm",
-  "generated_at": "2026-12-18T04:42:41.388247+00:00",
+  "generated_at": "2026-12-19T04:33:54.139833+00:00",
   "latest": "data/archive/llm/latest.json",
-  "count": 687,
-  "sha256": "18cbcad52d3e5dd2bee6b1bc7e360cee7dac573a03825640296fa8b8cf285662",
+  "count": 684,
+  "sha256": "1acda07c34237ac7943f9ebc8fd5cf0f6eef2ebfb37fd47d1267b3b8cef005e0",
   "range": {
-    "from": "2026-11-19",
-    "to": "2026-12-18"
+    "from": "2026-11-20",
+    "to": "2026-12-19"
   }
 }
