@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2026-12-23T05:25:23.748277+00:00",
+  "generated_at": "2026-12-24T05:30:30.123021+00:00",
   "latest": "data/latest.json",
-  "count": 107,
-  "sha256": "a3ec4e5a1cc797b0b8761dbb43aa1d7bc00434a7f8d929ee2b53f988b9da95b3",
+  "count": 77,
+  "sha256": "9156e3ddabdef6dd883c093dd80e1eb55b9925d091c3d7648cfe614f0374ccd3",
   "range": {
-    "from": "2026-11-24",
-    "to": "2026-12-23"
+    "from": "2026-11-25",
+    "to": "2026-12-24"
   }
 }
