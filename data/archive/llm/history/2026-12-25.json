@@ -1,0 +1,476 @@
+{
+  "schema_version": 1,
+  "profile": "llm",
+  "generated_at": "2026-12-25T05:15:07.777821+00:00",
+  "range": {
+    "from": "2026-11-26",
+    "to": "2026-12-25"
+  },
+  "count": 13,
+  "source_health": {
+    "arxiv": {
+      "ok": false,
+      "count": 0,
+      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3A%22large+language+model%22+OR+all%3A%22language+model+agent%22+OR+all%3A%22retrieval+augmented+generation%22+OR+all%3A%22reasoning+language+model%22+OR+all%3A%22multimodal+language+model%22+OR+all%3A%22post-training%22+OR+all%3A%22efficient+LLM+inference%22+OR+all%3A%22long+context+language+model%22%29+AND+%28cat%3Acs.CL+OR+cat%3Acs.AI+OR+cat%3Acs.LG+OR+cat%3Acs.IR%29+AND+submittedDate%3A%5B202611260000+TO+202612252359%5D&s",
+      "seconds": 13.62
+    },
+    "openalex": {
+      "ok": false,
+      "count": 0,
+      "error": "request failed: https://api.openalex.org/works?search=large+language+model&filter=from_publication_date%3A2026-11-26%2Cto_publication_date%3A2026-12-25&per-page=100: HTTP Error 429: Too Many Requests",
+      "seconds": 3.16
+    },
+    "crossref": {
+      "ok": true,
+      "count": 698,
+      "seconds": 45.99
+    },
+    "upstream_awesome": {
+      "ok": true,
+      "count": 0,
+      "skipped": true,
+      "seconds": 0
+    }
+  },
+  "public_profile": {
+    "keywords": [
+      "large language model",
+      "foundation model",
+      "language model agent",
+      "agentic AI",
+      "retrieval augmented generation",
+      "RAG",
+      "reasoning model",
+      "multimodal language model",
+      "vision language model",
+      "post-training",
+      "instruction tuning",
+      "preference optimization",
+      "efficient inference",
+      "long context",
+      "tool use",
+      "model evaluation"
+    ],
+    "negative_keywords": [],
+    "arxiv_categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG",
+      "cs.IR"
+    ],
+    "sources": [
+      "arxiv",
+      "openalex",
+      "crossref"
+    ],
+    "collection_window_days": 30
+  },
+  "candidates": [
+    {
+      "stable_id": "doi:10.47836/pbs.116.03",
+      "title": "Enhancing Crop Leaf Disease Diagnosis: A Comparative Study of Fine-Tuned Vision-Language Models and Multimodal RAG Frameworks",
+      "authors": [
+        "Zhicheng Xie",
+        "Mohd Shahrul Nizam Mohd Danuri"
+      ],
+      "abstract": "Accurate diagnosis of crop diseases is crucial to improving agricultural productivity and ensuring food security. Although deep learning and visual language models (VLM) have a significant effect on the classification of plant diseases, their understanding of visual information in specific areas is limited, which may lead to unreliable or impractical treatment recommendations. These limitations hinder the application of VLM in the actual agricultural environment. This study proposes a region-specific hybrid framework that integrates high-efficiency parameter fitting (PEFT) and search enhancement (RAG) to improve the accuracy and reliability of diagnosis. First, use LoRA to fit the pre-trained VLM to enhance its sensitivity to subtle symptoms in agriculture. At the same time, a region-specific knowledge base is built based on expert-verified agricultural documents, and the ChromaDB vector database is used for deployment to facilitate evidence-based search. The framework generates accurate and context-related diagnostic results through a multi-step process, including visual analysis, query enhancement, semantic search and context association generation. This study uses baseline configuration for comparative evaluation, including zero-sample visual learning (VLM), LoRA-only method and RAG-based method. Performance indicators use F1 score (measure classification accuracy) and RAGAS index (assess generation reliability). The results show that the hybrid method reduces the classification error rate while improving the performance of visual recognition. This study emphasizes that the combination of advanced visual recognition technology and knowledge-based reasoning has significant advantages in the development of reliable decision-making support systems in precision agriculture.",
+      "year": 2026,
+      "published_at": "2026-12-25",
+      "venue": "Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence",
+      "doi": "10.47836/pbs.116.03",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.47836/pbs.116.03",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "RAG & Knowledge",
+      "matched_terms": [
+        "标题命中 RAG",
+        "标题命中 vision language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-25T05:15:06.681073+00:00"
+    },
+    {
+      "stable_id": "doi:10.47852/bonviewjcce620210619",
+      "title": "Hybrid Semantic and Stylistic Embedding Retrieval Strategies for Indonesian Text Style Transfer using a Large Language Model",
+      "authors": [
+        "Muhammad Fikri Hasani",
+        "Sani Muhammad Isa",
+        "Yulyani Arifin",
+        "Widodo Budiharto"
+      ],
+      "abstract": "Recent studies on Text Style Transfer (TST) via few-shot prompting in large language models depend heavily on the quality of in-context exemplars, yet research on Indonesian TST remains underexplored. This study evaluates how four retrieval paradigms shape style transfer on Indonesian formality and brand personality corpora: semantic (Dense), lexical (BM25+), stylistic (Centroid), and a proposed Hybrid Early Fusion approach. To separate the retrieval mechanism from model scale, all experiments use a single locally deployed Gemma-3-4b-it model. The results show a consistent trade-off. Semantic baselines preserve content well, with a median above 0.75, while leaving style largely unchanged on the brand personality corpus (median style strength below 0.02) and staying near the noise level on the formal register of the formality corpus. Centroid retrieval raises the style probability to 0.818, and content preservation falls to 0.391 on the independent LaBSE encoder. The proposed hybrid method mitigates this trade-off by tuning the semantic weight, reaching a balance on brand personality transfers (0.842 style accuracy with 0.497 content preservation at a weight of 𝛼 = 0.3 for Competence). The informal-to-formal task was the harder of the two directions: no retrieval configuration exceeded chance-level style accuracy (0.048 to 0.252 against a chance level of 0.50), which indicates that standard few-shot retrieval is insufficient for complex Indonesian grammatical transformations without targeted fine-tuning. Retrieval selection is therefore highly corpus-dependent, and the results point to two requirements for TST research: context-aware metrics and mechanistic interpretability. Received: 2 June 2026 | Revised: 24 November 2026 | Accepted: 4 December 2026 Conflicts of Interest The authors declare that they have no conflicts of interest to this work. Data Availability Statement The data that support the findings of this study are openly available in GitHub at https://github.com/haryoa/stifindonesia (Indonesian Formality dataset), in Mendeley data at https://data.mendeley.com/datasets/rvfcystzn6/1 (ID-Aaker), and at https://github.com/fikrihasani/TST_Hybrid_LLM. Author Contribution Statement Muhammad Fikri Hasani: Conceptualization, Methodology, Validation, Investigation, Formal analysis, Resources, Data curation, Writing – original draft, Visualization. Sani Muhammad Isa: Validation, Writing – review &amp; editing, Supervision. Yulyani Arifin: Validation, Writing – review &amp; editing, Supervision. Widodo Budiharto: Validation, Writing – review &amp; editing, Supervision.",
+      "year": 2026,
+      "published_at": "2026-12-25",
+      "venue": "Journal of Computational and Cognitive Engineering",
+      "doi": "10.47852/bonviewjcce620210619",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.47852/bonviewjcce620210619",
+      "pdf_url": "https://ojs.bonviewpress.com/index.php/JCCE/article/download/10619/2435",
+      "oa_status": "open",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "标题命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2026-12-25T05:15:06.637918+00:00"
+    },
+    {
+      "stable_id": "doi:10.47836/pbs.116.07",
+      "title": "TradeXplain: A Multi-Agent Reasoning Framework for Transparent LLM-Based Trading Decision Making",
+      "authors": [
+        "Liew Jun Xian",
+        "Erma Rahayu Mohd Faizal Abdullah"
+      ],
+      "abstract": "Abstract. Artificial intelligence is now embedded in financial workflows such as risk prediction, algorithmic trading and market analysis, yet most deployed systems remain black boxes that emit buy, sell or hold signals without a defensible justification. This opacity limits trust and accountability in a domain where decisions must be auditable, and it is compounded by backtesting practice that assumes frictionless execution. This chapter presents TradeXplain, a multi-agent reasoning framework that reproduces the workflow of a trading desk using large language model (LLM) agents. Specialised analyst agents, a structured bull-versus-bear research debate, a trader and a risk manager communicate through schema-validated JSON messages, and every intermediate output is logged so that the final explanation can be checked against recorded evidence. Trades are executed under a realistic model that applies commission, slippage and next-bar fill latency. The framework was evaluated against a single-agent LLM, an otherwise identical multi-agent variant that communicates in free-form prose, and four heuristic baselines, on NVIDIA Corporation across a bull window (2024 Q1) and a bear window (2025 Q1) totalling 121 trading days and 363 daily reasoning logs. In the bull regime TradeXplain returned 10.38 % at a Sharpe ratio of 7.27 and a maximum drawdown of 0.87 %, the strongest risk-adjusted result of any system tested; in the bear regime it contained its drawdown to 3.21 % against 28.41 % for buy-and-hold. Its explanations cited specific logged evidence on 100 % of trading days in both regimes, against 8.2 % and 18.3 % for the prose variant, a gap significant at p &lt; 0.000001 with Cramer's V above 0.81. The results indicate that the communication structure between agents, rather than the agent set itself, governs both trading discipline and explanation auditability.",
+      "year": 2026,
+      "published_at": "2026-12-25",
+      "venue": "Applied Artificial Intelligence and Autonomous Systems: Practical Frameworks Across Vision, Robotics, and Decision Intelligence",
+      "doi": "10.47836/pbs.116.07",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.47836/pbs.116.07",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "Agents & Tool Use",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:07.089067+00:00"
+    },
+    {
+      "stable_id": "doi:10.1108/imds-08-2026-1684",
+      "title": "A literature-guided human-in-the-loop framework for trustworthy synthetic data generation and frailty classification",
+      "authors": [
+        "Yin-Yi Chou",
+        "Kuo-Ping Lin",
+        "Ding-Hsiang Huang",
+        "Jin-Han Chen"
+      ],
+      "abstract": "Purpose This study proposes a literature-guided Generative Artificial Intelligence with Human-in-the-Loop (GAI-HITL) framework to address clinical data scarcity and improve synthetic data quality for frailty classification through expert-guided refinement. Design/methodology/approach The framework integrates literature-guided large language model (LLM) generation using ChatGPT and Gemini, decision-tree-based IF–THEN rule extraction, expert-guided refinement, and rule-compliance assessment with an 80% acceptance threshold. Seven classifiers and four baselines are evaluated using Repeated Stratified Partition Validation (RSPV) with ten repetitions of 80:20 and 60:40 splits. Eight performance metrics and Holm-corrected statistical comparisons are employed. Findings Generation 4 achieved 84.04% expert-rule compliance and 93.49% composite fidelity. XGBoost attained accuracies of 89.80 and 89.31% under 80:20 and 60:40 splits, respectively, while Gaussian Naïve Bayes achieved the highest balanced accuracies of 74.87 and 73.96%. Both significantly outperformed all four baselines across balanced accuracy, Matthews Correlation Coefficient, and area under the precision-recall curve, supporting internal predictive utility. Originality/value The framework integrates interpretable rule extraction, targeted refinement, and measurable expert-rule compliance into an auditable synthetic data quality-control process, distinguishing internal analytical feasibility from external clinical validity.",
+      "year": 2026,
+      "published_at": "2026-12-25",
+      "venue": "Industrial Management &amp; Data Systems",
+      "doi": "10.1108/imds-08-2026-1684",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1108/imds-08-2026-1684",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:06.924716+00:00"
+    },
+    {
+      "stable_id": "doi:10.1142/s0219691326500499",
+      "title": "Locally deployable agricultural question answering with low-rank adaptation and retrieval-augmented generation",
+      "authors": [
+        "Wen Zhan",
+        "Ruozhuo Zheng",
+        "Jiaqing Qiu",
+        "Vijay John",
+        "Bo Wu",
+        "Lin Li",
+        "Weifu Li"
+      ],
+      "abstract": "Farmers need timely and reliable information to manage crops, pests, diseases and livestock. However, such knowledge is spread across research reports, technical manuals and online resources. Large language models could make this distributed knowledge easier to access, but their practical use faces two limitations. General-purpose models may not adequately cover specialized agricultural topics, and cloud-based services can require sensitive queries and proprietary documents to be transmitted outside the local environment. We therefore developed a locally deployable agricultural question–answering framework that combines low-rank adaptation (LoRA) with retrieval-augmented generation (RAG). We collected 51,710 agricultural practice documents and used GraphGen to generate 32,250 question–answer pairs. These pairs were combined with 10,000 samples from three public datasets to adapt five Qwen3 models, while the original documents formed a locally maintained retrieval corpus. The optimized retrieval configuration achieved a Recall@1 of 0.6600 and an MRR of 0.7528. On a temporally separated test set of 993 agricultural question–answer pairs, RAG improved ROUGE-1, ROUGE-2, BLEU-4 and BERTScore-F1 at every model scale. For Qwen3-4B, RAG increased ROUGE-1 from 0.283 to 0.346 and BLEU-4 from 0.046 to 0.075. LoRA[Formula: see text][Formula: see text][Formula: see text]RAG achieved the highest BERTScore-F1 at every scale, reaching 0.774 for Qwen3-14B, which also attained an accuracy of 0.7314 on 350 agricultural multiple-choice questions. By supporting locally maintained and updatable agricultural knowledge, the framework provides a practical basis for agricultural extension and production decision support under constrained computing and data-control requirements.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "International Journal of Wavelets, Multiresolution and Information Processing",
+      "doi": "10.1142/s0219691326500499",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1142/s0219691326500499",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "RAG & Knowledge",
+      "matched_terms": [
+        "摘要命中 large language model",
+        "标题命中 retrieval augmented generation",
+        "摘要命中 RAG"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 11,
+      "discovered_at": "2026-12-25T05:15:07.057689+00:00"
+    },
+    {
+      "stable_id": "doi:10.5120/ijca200cf70cf64e",
+      "title": "A Hybrid Framework for Efficient Long-Context Processing in Transformer-Based Language Models Using Semantic Compression and Retrieval-Augmented Generation",
+      "authors": [
+        "Sagar Tomar",
+        "Atul Pratap Singh",
+        "Yaduveer Singh"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "International Journal of Computer Applications",
+      "doi": "10.5120/ijca200cf70cf64e",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.5120/ijca200cf70cf64e",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 retrieval augmented generation",
+        "标题命中 long context"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 10,
+      "discovered_at": "2026-12-25T05:15:06.944123+00:00"
+    },
+    {
+      "stable_id": "doi:10.3390/app0004731129",
+      "title": "ToxBot: Development and Preliminary Evaluation of a Locally Deployed, Retrieval-Augmented Generation Chatbot for Decision Support and Training in a Poison Control Center",
+      "authors": [
+        "Riccardo Maviglia",
+        "Alberto Di Ciommo",
+        "Ivonne Portaccio",
+        "Fabrizio Cosimo Picoco",
+        "Giovanna Mercurio",
+        "Mariagiovanna Caporale",
+        "Rikardo Xhemalaj",
+        "Giuseppe Romano",
+        "Davide Passaro",
+        "Antonino Ammendolia",
+        "Loredana Dominici",
+        "Silvia Maria Pulitanò",
+        "Nicola Magnavita",
+        "Paolo Maurizio Soave"
+      ],
+      "abstract": "Poison control centers (PCCs) must provide rapid, accurate toxicological advice. General-purpose large language models (LLMs) may be inaccurate and raise data-protection concerns. We describe the development and preliminary evaluation of ToxBot, a chatbot of the PCC of Fondazione Policlinico Universitario “A. Gemelli” IRCCS (Rome, Italy). ToxBot uses the center’s toxicological database (8381 product safety sheets) and a locally hosted LLM (Gemma 3, 12 billion parameters) to summarize each product and pre-generate answers to a 53-item questionnaire. Telegram queries are matched to stored question–answer pairs by TF-IDF cosine similarity (threshold 0.85), with summary-grounded LLM generation as fallback. Valid summaries were obtained for 8375 products (99.9%), yielding 443,875 pairs. Of 1800 non-randomly selected pairs, each reviewed by two toxicologists (agreement not assessed), 1565 (86.9%; 95% confidence interval [CI] 85.3–88.4%) met predefined quality criteria. For 40 frequently consulted products, each queried with one questionnaire item, 323/400 judgments by 10 toxicologists considered the delivered pair appropriate for the product (80.8%; 95% CI 73.5–87.0%, bootstrap by product), with limited agreement (Fleiss’ κ 0.21). A one-month pilot with simulated cases showed technical feasibility. Retrieval performance and unreviewed fallback answers have not been evaluated; the system is not ready for clinical use and requires prospective validation.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "Applied Sciences",
+      "doi": "10.3390/app0004731129",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.3390/app0004731129",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 large language model",
+        "标题命中 retrieval augmented generation"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 9,
+      "discovered_at": "2026-12-25T05:15:06.959540+00:00"
+    },
+    {
+      "stable_id": "doi:10.56726/irjmets104412",
+      "title": "Document-Grounded Retrieval-Augmented Generation Chatbots: Architectures, Retrieval Design, and an Empirical Evaluation",
+      "authors": [],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "INTERNATIONAL RESEARCH JOURNAL OF MODERNIZATION IN ENGINEERING TECHNOLOGY AND SCIENCE",
+      "doi": "10.56726/irjmets104412",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.56726/irjmets104412",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "Evaluation, Safety & Reliability",
+      "matched_terms": [
+        "标题命中 retrieval augmented generation"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-25T05:15:07.045669+00:00"
+    },
+    {
+      "stable_id": "doi:10.1145/3877230",
+      "title": "Reflect3D: Symmetric Image-to-3D Generation with Dynamic Prompt Feedback",
+      "authors": [
+        "Minhui Xie",
+        "Hao Peng",
+        "Jianwu Zheng",
+        "Shuhai Wang",
+        "Cunli Mao",
+        "Philip S. Yu"
+      ],
+      "abstract": "Creating high-fidelity 3D objects from a single image is a fundamental yet challenging problem in computer vision, requiring both plausible geometric inference and detailed texture hallucination. While promising, recent diffusion-based methods often struggle with geometric integrity, yielding artifacts like asymmetry. They are further limited by static textual guidance that fails to correct emergent flaws during optimization. In this paper, we introduce Reflect3D, a novel two-stage framework that addresses these limitations by incorporating adaptive geometric and semantic priors. Specifically, we propose a Symmetry-Guided Diffusion (SGDiff) mechanism for the coarse generation stage. This mechanism leverages powerful symmetric priors to regularize the native 3D model's reverse process, encouraging the generation of geometrically coherent base shapes. Subsequently, the refinement stage introduces Dynamic Prompt Feedback (DPF), a feedback loop that periodically analyzes the current 3D state for geometric or textural defects and leverages a Large Language Model to dynamically enrich the reflective prompt for Score Distillation Sampling. It transforms the guidance from a static condition into a targeted, adaptive correction signal. Extensive experiments demonstrate that our method achieves the lowest Chamfer Distance and LPIPS among the compared methods on both GSO and OmniObject3D, producing 3D assets with accurate geometry and refined appearance that remain faithful to the input image.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "ACM Transactions on Multimedia Computing, Communications, and Applications",
+      "doi": "10.1145/3877230",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1145/3877230",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "RAG & Knowledge",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:07.010274+00:00"
+    },
+    {
+      "stable_id": "doi:10.26599/bdma.2026.9020013",
+      "title": "Learning to generate personalized reviews by structuring and refining user preferences through dynamic retrieval",
+      "authors": [
+        "Hongyan Xu",
+        "Jiajun Wu",
+        "Xin Fan",
+        "Chuanwen Luo",
+        "Zhibo Chen"
+      ],
+      "abstract": "Abstract Personalized review generation is a pivotal task in e-commerce and recommender systems, fostering more engaging and user-centric interactions. A key challenge lies in modeling user preferences that are implicit and buried in noisy historical data, especially when the user provides only a short input describing their opinion of a target product. Although large language models (LLMs) excel at general-purpose text generation, they often struggle to generate personalized outputs without access to structured and context-rich user signals. To address this limitation, we propose Structuring and Refining user preferences through Dynamic Prompting (SRDP), a novel framework that enhances personalized review generation by tightly integrating user modeling with retrievalaugmented prompting. SRDP operates in three interconnected stages. First, SRDP builds a fine-grained user preference representation from historical reviews by segmenting them into context-rich chunks, resulting in a less noisy and more accurate user profile. Second, the framework involves a multi-stage semantic expansion of the sparse user input to ensure the subsequent retrieval is guided by expressive and context-aware signals. Third, using the expanded query, the system retrieves the most relevant profile segments to build a concise, tailored prompt that guides the LLMs to produce reviews aligned with both user preferences and product context. This structured pipeline thus bridges implicit user behavior and personalized generation. Extensive experiments on three real-world Amazon datasets demonstrate that SRDP consistently outperforms strong baselines in both automatic and human evaluations, achieving relative improvements of over 30% in both lexical accuracy and semantic alignment.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "Big Data Mining and Analytics",
+      "doi": "10.26599/bdma.2026.9020013",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.26599/bdma.2026.9020013",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:06.992476+00:00"
+    },
+    {
+      "stable_id": "doi:10.3390/buildings0004665805",
+      "title": "A Relational Database-Driven Approach to Tower-Site-Level Generation, Compliance Checking, and Selection of Mechanized Construction Schemes for Power Transmission Line Projects",
+      "authors": [
+        "Yuxuan Yu",
+        "Xin Xu",
+        "Xiaohui Gao",
+        "Ruimeng Zhou"
+      ],
+      "abstract": "Power transmission line construction spans multiple tower sites with different engineering conditions and construction quantities. Developing mechanized construction schemes requires linking these conditions to equipment, process workflows, and technical requirements, yet dispersed information necessitates manual retrieval and checking. This study proposes a relational database-driven approach to tower-site-level mechanized construction scheme generation with integrated applicability and compliance checking. Under relational schema constraints, heterogeneous information is mapped into structured records through rule-based or large language model-assisted mapping, validated, and subjected to engineering verification where required before database population. Using populated records, the engineering context of each construction activity is retrieved to identify potential equipment, associated applicability conditions and technical requirements, and equipment-associated process workflows consistent with the activity. The resulting candidate equipment–process configurations undergo applicability and compliance checking. Compliant configurations are evaluated and selected using estimated activity duration and equipment operating cost. Selected configurations form activity-level schemes, which, following engineering review and confirmation, are organized into tower-site-level schemes. A Python–Flask prototype is developed and applied to a tower site in a 220 kV transmission line project, demonstrating the feasibility of the proposed approach in supporting continuous scheme generation and result traceability.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "Buildings",
+      "doi": "10.3390/buildings0004665805",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.3390/buildings0004665805",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:06.984028+00:00"
+    },
+    {
+      "stable_id": "doi:10.68212/2958-6631.1090",
+      "title": "A Data-Driven Prompt Governance Model for Secure Code Generation",
+      "authors": [
+        "Abdulaziz Aborujilah",
+        "Waled H. Al-Arashi",
+        "Husam N. Yasin",
+        "Aamir Shahzad",
+        "Samir Hammami",
+        "Rawad Abdulghafor",
+        "Mohammed Al-Sarem"
+      ],
+      "abstract": "Widespread adoption of Large Language Models (LLMs) by software engineers increases insecure code risks. While boosting efficiency, LLMs often breach secure coding practices, risking software integrity. Beyond their limited exposure to real-world vulnerabilities, the system's probabilistic generation method further constrains it. This study aims to derive a fine-grained governance constraint library and proposes a data-driven prompt governance paradigm that employs vulnerability–fix pairs categorized by the type of weakness. Standardized taxonomies enable the alignment of these pairs for systematic constraint formulation. To assist LLMs in writing secure code consistent with standards, dynamically injecting these constraints into developer prompts during inference is one viable method. In this architecture, the baselines consist of a static security template and the absence of governance. Two metrics are evaluated: Coverage and Over-Constraint. Compared with the generic template, coverage increased from 0.0018 to 0.8193, and over-constraint dropped from 0.9995 to 0.8244. These results reflect alignment under strict string matching, which favors constraints sharing the fix-derived vocabulary; they do not measure the security of generated code. According to statistical tests, the p-values of 4.98× 10-25 and 2.15× 10-22 show that the results are significant. These results suggest that governance-driven prompt engineering is feasible.",
+      "year": 2026,
+      "published_at": "2026-12-24",
+      "venue": "Mesopotamian Journal of Computer Science",
+      "doi": "10.68212/2958-6631.1090",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.68212/2958-6631.1090",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "",
+      "suggested_category": "RAG & Knowledge",
+      "matched_terms": [
+        "摘要命中 large language model"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 5,
+      "discovered_at": "2026-12-25T05:15:07.021183+00:00"
+    },
+    {
+      "stable_id": "doi:10.1111/exsy.70543",
+      "title": "<scp>EviPlan</scp> ‐ <scp>RAG</scp> : Efficient Plan‐Guided Retrieval of Traceable Multimodal Evidence Subgraphs for Scientific Paper Question Answering",
+      "authors": [
+        "Jiahao Deng",
+        "Xiaohong Han",
+        "Liu Cao",
+        "Ye Tian",
+        "Ding Yuan",
+        "Longlong Cheng"
+      ],
+      "abstract": "ABSTRACT Purpose Scientific paper question answering requires mutually dependent evidence from prose, figures, tables, numerical results and document structure. This study proposes EviPlan‐RAG to retrieve such evidence while preserving source provenance. Methods EviPlan‐RAG constructs a scientific evidence graph containing textual passages, figures, tables, entities and numerical results. A structure‐guided planner decomposes complex questions into atomic evidence requirements and specifies preferred modalities, relation families and document regions. Multimodal Evidence Subgraph Retrieval then combines question–triple semantics, directional distance encoding, endpoint modality attributes and evidence‐plan compatibility to induce a compact evidence subgraph. Results On QASA, EviPlan‐RAG achieves 61.80% Evidence Recall, 73.20% Citation Accuracy and the highest LLM‐Judge score of 58.70%. On SPIQA Test‐A, it obtains 84.80% Evidence Recall, 78.60% Citation Accuracy and 48.95% Answer F 1, outperforming all evaluated baselines. It ranks 280 candidate triples in 0.82 s per question and uses 3520 generator input tokens. Conclusion Explicit evidence planning and modality‐aware graph ranking improve answer traceability and quality while retaining a compact online context.",
+      "year": 2026,
+      "published_at": "2026-12-23",
+      "venue": "Expert Systems",
+      "doi": "10.1111/exsy.70543",
+      "arxiv_id": "",
+      "openalex_id": "",
+      "source_url": "https://doi.org/10.1111/exsy.70543",
+      "pdf_url": "",
+      "oa_status": "unknown",
+      "license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+      "suggested_category": "RAG & Knowledge",
+      "matched_terms": [
+        "标题命中 RAG"
+      ],
+      "source_names": [
+        "Crossref"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2026-12-25T05:15:07.077972+00:00"
+    }
+  ]
+}
