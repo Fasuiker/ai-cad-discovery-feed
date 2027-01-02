@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
   "profile": "ai-cad",
-  "generated_at": "2027-01-01T05:58:50.163438+00:00",
+  "generated_at": "2027-01-02T05:30:20.287267+00:00",
   "range": {
-    "from": "2026-12-03",
-    "to": "2027-01-01"
+    "from": "2026-12-04",
+    "to": "2027-01-02"
   },
-  "count": 73,
+  "count": 74,
   "source_health": {
     "arxiv": {
       "ok": false,
       "count": 0,
-      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202612030000+TO+202701012359%5D&start=0&",
-      "seconds": 38.51
+      "error": "request failed: https://export.arxiv.org/api/query?search_query=%28all%3ACAD+OR+all%3A%22computer-aided+design%22+OR+all%3A%22B-Rep%22+OR+all%3A%22boundary+representation%22+OR+all%3A%22parametric+design%22%29+AND+%28all%3Aneural+OR+all%3A%22machine+learning%22+OR+all%3Agenerative+OR+all%3Adiffusion+OR+all%3Atransformer+OR+all%3A%22language+model%22+OR+all%3Aagent%29+AND+%28cat%3Acs.CV+OR+cat%3Acs.GR+OR+cat%3Acs.LG+OR+cat%3Acs.AI%29+AND+submittedDate%3A%5B202612040000+TO+202701022359%5D&start=0&",
+      "seconds": 98.57
     },
     "openalex": {
       "ok": true,
       "count": 500,
-      "seconds": 5.43
+      "seconds": 4.42
     },
     "crossref": {
       "ok": true,
       "count": 500,
-      "seconds": 5.39
+      "seconds": 12.38
     },
     "upstream_awesome": {
       "ok": true,
       "count": 0,
-      "seconds": 1.0
+      "seconds": 0.48
     }
   },
   "public_profile": {
@@ -103,7 +103,154 @@
         "Crossref"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.127833+00:00"
+      "discovered_at": "2027-01-02T05:30:20.250712+00:00"
+    },
+    {
+      "stable_id": "doi:10.21203/rs.3.rs-12244098/v1",
+      "title": "CAD-Harness: An Agent-in-the-Loop Framework for Parametric CAD Design and Physical Verification",
+      "authors": [
+        "Zikeng Chen",
+        "Xiaozheng Lai",
+        "Armando Jose Young Zhang",
+        "Xiaoming Zhang"
+      ],
+      "abstract": "Generative artificial intelligence has accelerated automated computer-aided design (CAD), yet most existing pipelines remain limited to isolated single parts evaluated only by geometric overlap. Here we introduce CAD-Harness, an Agent-in-the-Loop (AiL) framework for parametric boundary-representation (B-Rep) CAD generation, multi-part assembly with interactive 3D work instructions, and physics-driven refinement in MuJoCo. Unlike human-in-the-loop (HiL) workflows that require continuous expert steering, CAD-Harness delegates iterative CAD compilation, interference resolution, and physics-guided rework to an autonomous inner loop behind a single upfront Human Review Gate. On blind single-part benchmarks (RealCADBench-V1.0), combining a domain-aware Qwen4-Max visual frontend with DeepSeek 1214 inside CAD-Harness achieves 100.0% strict B-Rep executability and 0.6391 Round-1 / 0.6204 Final Solid intersection over union (IoU) and Chamfer Distance (CD) of 0.53 × 10⁻³ across 20 2D engineering drawings, outperforming standalone DeepSeek 1214 by +0.1407 IoU (6.8× lower geometric error) and exceeding 6.3 Astra (Codex) on Round 1 (0.6252). Same-model ablations show that CAD-Harness alone raises Solid IoU by +67.7% for an edge 3B-active mixture-of-experts (MoE) model (Qwen4-35B-A3B: 0.2491 to 0.4178) on text-to-CAD (N = 30) and +38.0% (0.4494 to 0.6204) for Qwen4-Max + DeepSeek 1214 on 2D drawings (N = 20). On multi-part robots, the framework resolves 1005.63 mm³ of assembly interference and raises 3D assembly sequence accuracy from 30%–50% to 100%. Finally, on a zero-interference 6-degree-of-freedom (6-DOF) robot arm, the agent proposes 18 physical failure test cases, executes four human-selected checkpoints (22.2%) that expose 4/4 baseline failures in MuJoCo, refines only 3/10 links (7/10 stereolithography (STL) link meshes byte-identical by Secure Hash Algorithm 256-bit (SHA-256)), and passes 4/4 on an independent third-party referee with 55.8% less mass (29.9 vs. 67.7 kg) and 57.6% smaller base footprint (560 vs. 860 mm) than 6.3 Astra (Codex).",
+      "year": 2026,
+      "published_at": "2026-12-31",
+      "venue": "Research Square",
+      "doi": "10.21203/rs.3.rs-12244098/v1",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255429105",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-12244098/v1",
+      "pdf_url": "https://www.researchsquare.com/article/rs-12244098/v1.pdf?c=1798722935000",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 text-to-cad",
+        "摘要命中 b-rep",
+        "摘要命中 computer-aided design",
+        "标题命中 parametric CAD",
+        "摘要命中 CAD generation"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 14,
+      "discovered_at": "2027-01-02T05:30:20.104509+00:00"
+    },
+    {
+      "stable_id": "doi:10.84086/y2bw9674",
+      "title": "The Anet Trompe between Traits and Artificial Intelligence. Three-Dimensional Modelling of a Lost Stereotomic Work of Architecture",
+      "authors": [
+        "Giuseppe Fallacara",
+        "Ilaria Cavaliere",
+        "Dario Costantini"
+      ],
+      "abstract": "The digital reconstruction of lost architecture offers an opportunity to re-examine the graphic heritage of architectural treatises through new representational tools. This paper investigates the role of generative artificial intelligence (AI) in this process, using the trompe of the Château d’Anet, designed by Philibert de l’Orme and documented in the drawings and descriptions in his Le Premier Tome de l’Architecture, as its case study. The experimental approach comprises two phases: the AI-assisted generation of Python code for three-dimensional modelling of the trompe’s intrados, subdivided into voussoirs, and the production of photorealistic reconstructions of the work. Both phases involve iterative human machine interaction informed by the original texts, the traits and previous studies. The procedure entails comparing the outputs with historical graphic sources and an existing CAD reconstruction, then using model views and textual instructions to guide image generation. The study thus explores new ways to interpret and communicate stereotomic heritage by integrating historical documentation, critical interpretation, and generative tools.",
+      "year": 2026,
+      "published_at": "2026-12-31",
+      "venue": "Palladianist",
+      "doi": "10.84086/y2bw9674",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255382674",
+      "source_url": "https://doi.org/10.84086/y2bw9674",
+      "pdf_url": "",
+      "oa_status": "hybrid",
+      "license": "cc-by-nc-nd",
+      "suggested_category": "CAD Reconstruction & Reverse Engineering",
+      "matched_terms": [
+        "摘要命中 CAD reconstruction"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.123222+00:00"
+    },
+    {
+      "stable_id": "openalex:w7255436236",
+      "title": "DraftFormer: Drawing-wide Attention for Panoptic Symbol Spotting in CAD Drawings",
+      "authors": [
+        "윤성욱",
+        "Jingdao Chen",
+        "Gunho Sohn",
+        "Jong Won Ma"
+      ],
+      "abstract": "Panoptic symbol spotting aims to assign semantic and instance labels to geometric primitives and identify symbol instances in computer-aided design (CAD) drawings. Existing methods typically rely on point- or line-based representations of CAD primitives, facing challenges in capturing the full spatial extent of each primitive while maintaining computational efficiency. We introduce DraftFormer, a raster-vector framework that integrates visual features from a pretrained Vision Transformer (ViT) with geometric representations of CAD primitives. Specifically, we extract ViT features at multiple locations along each primitive and aggregate them into a single primitive-level representation, capturing visual information across each primitive without subdividing it into points or segments. In parallel, a vector branch encodes primitive-level geometric attributes and models inter-primitive relationships through drawing-wide self-attention. The two branches are fused to jointly capture visual appearance, geometric structure, and global contextual information. We further introduce copy-family completion, a training-free post-processing strategy that identifies geometrically identical symbol copies and propagates high-confidence predictions to recover missed instances. On FloorPlanCAD, DraftFormer achieves 89.1 panoptic quality (PQ) without relying on layer, color, or text attributes, surpassing the previously reported best result without CAD-specific metadata by 0.7 points under the conventional evaluation protocol. The model is trained for 50 epochs on a single GPU.",
+      "year": 2026,
+      "published_at": "2026-12-31",
+      "venue": "arXiv",
+      "doi": "",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255436236",
+      "source_url": "https://arxiv.org/abs/2612.49911",
+      "pdf_url": "https://arxiv.org/pdf/2612.49911",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.202295+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.25828249",
+      "title": "Industry 4.0, Artificial Intelligence, and Design Automation in Mechanical Engineering: Digital Twins, Generative Topology Optimization, Intelligent CAD Recognition, and Collaborative Robotics",
+      "authors": [
+        "Amol P. Ghule"
+      ],
+      "abstract": "",
+      "year": 2026,
+      "published_at": "2026-12-31",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25828249",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255409206",
+      "source_url": "https://doi.org/10.5281/zenodo.25828249",
+      "pdf_url": "",
+      "oa_status": "green",
+      "license": "cc-by",
+      "suggested_category": "CAD Representations & Understanding",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2027-01-02T05:30:20.103276+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.25793453",
+      "title": "Beyond Passing: Evaluating CAD Agents with Audited Acceptance Tests",
+      "authors": [
+        "Xinran Wang",
+        "Jin Du",
+        "Xun Xian"
+      ],
+      "abstract": "When a CAD test assigns more clearance to a faulty pin than to a compliant one, no minimum clearance threshold can classify both correctly. We audit such tests by measuring the requested feature directly on the file the evaluator scored. On 28 pin files, increasing numerical precision preserved all eight false acceptances, while measuring the full cross section eliminated them. Of 26 published designs that passed every CADTestBench test, one missed a required dimension under both interpretations we examined and a second missed it under one. In a pin repair task, four of six agent runs given a passing report returned the faulty design unchanged, whereas all twelve runs given an independent measurement or no report repaired it. On three other tasks, all 18 runs given a passing report repaired the defect.",
+      "year": 2026,
+      "published_at": "2026-12-30",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25793453",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255217025",
+      "source_url": "https://doi.org/10.5281/zenodo.25793453",
+      "pdf_url": "https://zenodo.org/records/25793454/files/Beyond-Passing-arXiv.pdf",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "标题命中 CAD agent"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 8,
+      "discovered_at": "2027-01-02T05:30:20.112879+00:00"
     },
     {
       "stable_id": "doi:10.3390/mi0004776833",
@@ -123,7 +270,7 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7255220294",
       "source_url": "https://doi.org/10.3390/mi0004776833",
-      "pdf_url": "",
+      "pdf_url": "https://www.mdpi.com/2072-666X/18/1/45/pdf",
       "oa_status": "gold",
       "license": "cc-by",
       "suggested_category": "CAD Editing, Constraints & Verification",
@@ -134,7 +281,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.016070+00:00"
+      "discovered_at": "2027-01-02T05:30:20.139771+00:00"
     },
     {
       "stable_id": "doi:10.1108/ec-05-2026-0839",
@@ -165,7 +312,32 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.017137+00:00"
+      "discovered_at": "2027-01-02T05:30:20.140857+00:00"
+    },
+    {
+      "stable_id": "doi:10.48550/arxiv.2612.48742",
+      "title": "Two Failure Modes, Two Judges: Breaking the Plausibility Catch-22 in Context-Aware Decoding",
+      "authors": [
+        "Shengxi Zhang"
+      ],
+      "abstract": "Context-aware decoding (CAD) steers language models toward contradicting passages by subtracting context-free logits, yet breaks down under strong parametric priors. When a large model is prior-locked onto memorized knowledge, its own probability cannot separate true overrides from noise, while self-subtraction degrades clean retrieval-augmented generation (RAG) and reasoning. We uncover a within-task role reversal across these two failure modes: a frozen small sibling (4.5x-23x smaller) judges memory-override plausibility more reliably than the large model (AUROC 0.85-0.92 vs. 0.30-0.63 on MemoTrap, 0.77-0.87 vs. 0.69-0.85 on FaithEval-CF), whereas authority inverts on Qwen3 reasoning. We exploit this asymmetry in WitnessRoute (WR), a training-free lazy deferral decoder that defaults to the large model, invokes its context-free pass only on plausible witness disagreements, and defers under prior lock with positive lift. Paired with a zero-parameter prior-agreement guard (WR-GS0) and four-layer 4K routing across 11 pairs (Qwen3, Llama-3, Gemma-2, Qwen3-32B, MoE Qwen4-35B-A3B), WR-GS0 recovers +8.1 pp mean closed-set prior-lock gain on primary pairs (up to +14.8 pp; +17.8 pp default WR at -6.0 pp 32B worst drop) within -1.7 pp guardrail drops across all 11 pairs, matching unmasked PureL at 13-28% context-free calls. On open-vocabulary and 4K QA, where masked CAD and NWCAD degrade clean RAG and Llama-3 multi-hop exact match via end-of-sequence self-subtraction, WR-GS0 preserves clean 8B/32B accuracy with modest conflict gains and runs 1.09x-1.58x faster than serial CAD/AdaCAD at 32B.",
+      "year": 2026,
+      "published_at": "2026-12-30",
+      "venue": "arXiv",
+      "doi": "10.48550/arxiv.2612.48742",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255423720",
+      "source_url": "https://arxiv.org/abs/2612.48742",
+      "pdf_url": "https://arxiv.org/pdf/2612.48742",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2027-01-02T05:30:20.219047+00:00"
     },
     {
       "stable_id": "openalex:w7255357926",
@@ -181,7 +353,7 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7255357926",
       "source_url": "https://brightmindpublishing.com/index.php/EI/article/view/3131",
-      "pdf_url": "",
+      "pdf_url": "https://brightmindpublishing.com/index.php/EI/article/download/3131/3162",
       "oa_status": "diamond",
       "license": "cc-by",
       "suggested_category": "Open-source Systems & Tools",
@@ -190,7 +362,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.003623+00:00"
+      "discovered_at": "2027-01-02T05:30:20.129872+00:00"
     },
     {
       "stable_id": "doi:10.58830/ozgur.pub1887.c8571",
@@ -216,7 +388,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.984209+00:00"
+      "discovered_at": "2027-01-02T05:30:20.109501+00:00"
     },
     {
       "stable_id": "doi:10.31866/2617-7951.9.2.2026.371345",
@@ -242,7 +414,95 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.982893+00:00"
+      "discovered_at": "2027-01-02T05:30:20.108524+00:00"
+    },
+    {
+      "stable_id": "doi:10.3390/engproc2026141051",
+      "title": "Theme–Form–Context Model for High-Fidelity 3D Reconstruction and Real-Time Web Extended Reality Deployment",
+      "authors": [
+        "Hairong Huang",
+        "Xiaoting Wang"
+      ],
+      "abstract": "We constructed the theme–form–context generative model for cultural artifact design engineering. The theme–form–context model utilizes large language models for semantic parameterization, latent diffusion, and text-to-3D models for structural synthesis, and Web extended reality systems for spatial-contextual rendering. Performance evaluations on historical artifacts demonstrate that the pipeline generates raw 3D meshes in approximately 12 s. Parametric retopology reduces mesh density from 115,836 to 4002 triangles after triangulation, enabling real-time visualization of cultural artifact models in a mobile augmented reality environment and supporting multi-modal AI-assisted computer-aided design workflows.",
+      "year": 2026,
+      "published_at": "2026-12-29",
+      "venue": "",
+      "doi": "10.3390/engproc2026141051",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255374187",
+      "source_url": "https://doi.org/10.3390/engproc2026141051",
+      "pdf_url": "https://www.mdpi.com/2673-4591/141/1/51/pdf",
+      "oa_status": "gold",
+      "license": "cc-by",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.124367+00:00"
+    },
+    {
+      "stable_id": "doi:10.1111/jopr.70291",
+      "title": "Chairside adjustment burden of monolithic zirconia crowns designed by artificial intelligence–powered CAD platforms and human operators of varying experience: An in vitro study",
+      "authors": [
+        "Andrea Caceda‐Saavedra",
+        "Makenzi E McClain",
+        "Jose Francisco Medina Mundo",
+        "Menna Hamza",
+        "Mohamed Sherif Omar"
+      ],
+      "abstract": "PURPOSE: Commercially available artificial intelligence (AI)-powered computer-aided design (CAD) platforms differ in their algorithms and design approaches. Whether these differences translate into differences in chairside adjustment requirements after crown fabrication has not been investigated. The purpose of this in vitro study was to compare design time, total adjustment time, volume of material removed, and root mean square (RMS) surface deviation of single-unit zirconia crowns designed by three AI-powered CAD platforms and by two human operators of differing experience. MATERIALS AND METHODS: A mandibular right first molar prepared on a typodont was scanned 15 times, and each scan set was used to generate one crown design in each of five groups (n = 15; N = 75): human expert (HE), human novice (HN), and three AI-powered platforms (3S, EX, and ME). All crowns were milled from presintered zirconia, sintered, and adjusted on an articulator-mounted typodont by a single operator blinded to group allocation. Pre- and post-adjustment scans were superimposed for RMS surface deviation, and volume removed was calculated by mesh analysis. Data were analyzed by using the Kruskal-Wallis H test with the Dunn test and Bonferroni correction, and the Spearman rank correlation coefficient (α = 0.05). RESULTS: Design time differed significantly among groups (p < 0.001), with group ME requiring the least time (median, 15 s [15, 16]). No differences were detected among groups for total adjustment time (p = 0.133), volume of material removed (p = 0.878), or RMS surface deviation (p = 0.402), and the effect size confidence intervals for these three outcomes encompassed zero. Volume removed, RMS surface deviation, and total adjustment time correlated strongly with one another (rs = 0.763-0.877; p < 0.001), whereas design time showed no association with any of them (rs = -0.018 to 0.094; p ≥ 0.424). Variation among crowns within each group exceeded any difference between groups. CONCLUSIONS: Within the limitations of this in vitro study, AI-powered and human design methods did not differ in the adjustment required after fabrication, although differences smaller than the study was powered to detect cannot be excluded. Design time was not associated with any adjustment outcome and should not be used as a surrogate measure of the adjustment required at delivery.",
+      "year": 2026,
+      "published_at": "2026-12-29",
+      "venue": "Journal of Prosthodontics",
+      "doi": "10.1111/jopr.70291",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7255055876",
+      "source_url": "https://doi.org/10.1111/jopr.70291",
+      "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jopr.70291",
+      "oa_status": "hybrid",
+      "license": "cc-by",
+      "suggested_category": "Open-source Systems & Tools",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.107647+00:00"
+    },
+    {
+      "stable_id": "doi:10.1016/j.sasc.2026.200713",
+      "title": "Research on intelligent generation of architectural 3D drawings based on generative AI",
+      "authors": [
+        "Yiping Wu",
+        "Jianjun Zhou",
+        "Yanhui Hu",
+        "Kai Chen",
+        "Ling Xiao"
+      ],
+      "abstract": "The traditional approach to generating architectural 3D drawings still relies on a labour-intensive CAD/BIM drafting workflow, which is not only time-consuming but also prevents early exploration of design options and cannot directly integrate with automated structural and regulatory feedback. To overcome these drawbacks, this work introduces a Hybrid Diffusion-GAN Architecture (HDGA) for the intelligent generation of 3D architectural drawings based on multimodal design inputs. The proposed approach combines textual design briefs, hand-drawn sketches, and parametric site data within a shared multimodal encoder. The global spatial structure of the architectural design is captured by a diffusion-based generator, and a GAN-based refinement network is used to improve the geometric sharpness, boundary continuity, and visual realism. Furthermore, the approach integrates a Constraint Satisfaction Module (CSM), which uses physics knowledge to enhance structural feasibility and regulatory compliance during generation. The generated outputs are rendered in a BIM-compatible format that can be integrated into the architectural workflow. An integrated dataset comprising ShapeNet, RPLAN, CVC-FP, SunCG, and Arch3D was used for evaluation and comparison with representative generative baselines. The experimental results demonstrate that the HDGA outperforms the best baseline in both visual quality and spatial accuracy, and is superior in compliance-related metrics, specifically IoU (0.87), FID (8.42), SCR (94.3%), and RCR (91.7%). An expert evaluation involving 12 licensed architects was conducted to assess the usefulness of the generated outputs, which revealed an overall preference score of 4.28/5 and selection in 68% of the blind pairwise comparisons. The tested prototype workflow has reduced the time to create an initial design by an average of 73% when compared with the traditional CAD-based workflow. These results show that the proposed framework can facilitate the faster creation of early-stage 3D architectural designs in a more constraint-aware manner, while still requiring professional review prior to construction documentation.",
+      "year": 2026,
+      "published_at": "2026-12-28",
+      "venue": "Systems and Soft Computing",
+      "doi": "10.1016/j.sasc.2026.200713",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7126273473",
+      "source_url": "https://doi.org/10.1016/j.sasc.2026.200713",
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2772941926002735/pdf",
+      "oa_status": "gold",
+      "license": "cc-by-nc-nd",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 6,
+      "discovered_at": "2027-01-02T05:30:20.106889+00:00"
     },
     {
       "stable_id": "doi:10.3389/fmed.2026.1987850",
@@ -271,7 +531,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.002580+00:00"
+      "discovered_at": "2027-01-02T05:30:20.127551+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25687155",
@@ -296,7 +556,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.011530+00:00"
+      "discovered_at": "2027-01-02T05:30:20.134974+00:00"
     },
     {
       "stable_id": "doi:10.61934/cajm.2026.11.7839",
@@ -323,7 +583,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.011894+00:00"
+      "discovered_at": "2027-01-02T05:30:20.135325+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.41858",
@@ -355,7 +615,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2027-01-01T05:58:49.989816+00:00"
+      "discovered_at": "2027-01-02T05:30:20.114967+00:00"
     },
     {
       "stable_id": "doi:10.53093/mephoj.1884916",
@@ -371,9 +631,9 @@
       "arxiv_id": "",
       "openalex_id": "https://openalex.org/W7254562506",
       "source_url": "https://doi.org/10.53093/mephoj.1884916",
-      "pdf_url": "",
-      "oa_status": "closed",
-      "license": "",
+      "pdf_url": "https://dergipark.org.tr/en/download/article-file/5699043",
+      "oa_status": "hybrid",
+      "license": "cc-by-sa",
       "suggested_category": "CAD Reconstruction & Reverse Engineering",
       "matched_terms": [
         "摘要命中 computer-aided design"
@@ -382,7 +642,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.063791+00:00"
+      "discovered_at": "2027-01-02T05:30:20.187021+00:00"
     },
     {
       "stable_id": "doi:10.26583/gns-2026-04-09",
@@ -411,51 +671,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.978955+00:00"
-    },
-    {
-      "stable_id": "doi:10.3390/diagnostics0004745241",
-      "title": "Antidiabetic Therapies and Thrombin Generation Assay in Subjects with Type 2 Diabetes Mellitus: An Exploratory Analysis from a Real-World Cardiovascular Cohort",
-      "authors": [
-        "Nicola Osti",
-        "Gerardo Musuraca",
-        "Simone Monegatti",
-        "Patrizia Pattini",
-        "Cathie Brocco",
-        "Leonardo Sannicolò",
-        "Gabriele Mango",
-        "Hafiz Jarriullah",
-        "Antonino Aparo",
-        "Carlo Angheben",
-        "Teresa Maria Capovilla",
-        "Anna Manica",
-        "Matthieu Grussé",
-        "Patrick Van Dreden",
-        "Antonio Maria Ferro",
-        "Maurizio Del Greco",
-        "Adriano Anesi",
-        "Annalisa Castagna",
-        "Simonetta Friso",
-        "Nicola Martinelli"
-      ],
-      "abstract": "Background/Objectives: Type 2 diabetes mellitus (T2DM) is linked to prothrombotic diathesis. Recently, antidiabetic therapies, like Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) and Sodium-Glucose Cotransporter-2 (SGLT2) inhibitors, have been controversially associated with venous thromboembolism, but their effects on the coagulation pathway so far remain unexplored. In the present study, we aimed to assess a global coagulation phenotype by thrombin generation assay (TGA) in T2DM subjects taking different antidiabetic drugs. Methods: We performed an exploratory analysis in T2DM subjects within the framework of an observational cardiovascular cohort with or without coronary artery disease (CAD). To avoid potential confounders, subjects who were taking anticoagulants were excluded, as well as those with any acute illness in the month prior to enrollment. Results: The analysis included 99 subjects with T2DM (mean age 70.8 ± 10.1 years, males 75.8%). Metformin was the most frequently used antidiabetic agent, followed by SGLT2 inhibitors, insulin, and GLP-1 RAs. Subjects taking GLP-1 RAs (n = 19) had approximately 20% lower levels of endogenous thrombin potential (ETP) compared with those not taking such therapy (820 [686–980] versus 1013 [934–1098] nM*min, p = 0.026), without significant differences observed for the remaining TGA parameters. No association with TGA parameters was observed for the other antidiabetic therapies. The association between GLP-1 RAs and reduced ETP levels remained significant after adjustment for many potential confounders including the other glucose-lowering therapies. Conclusions: Treatment with GLP-1 RAs was associated with low levels of ETP in subjects with T2DM within a real-world cardiovascular cohort. This hypothesis-generating finding suggests new possible links between glucometabolic pathways and coagulation.",
-      "year": 2026,
-      "published_at": "2026-12-25",
-      "venue": "Diagnostics",
-      "doi": "10.3390/diagnostics0004745241",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7254586037",
-      "source_url": "https://doi.org/10.3390/diagnostics0004745241",
-      "pdf_url": "https://www.mdpi.com/2075-4418/17/1/49/pdf",
-      "oa_status": "gold",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.008011+00:00"
+      "discovered_at": "2027-01-02T05:30:20.103727+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.40423",
@@ -487,7 +703,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2027-01-01T05:58:50.008871+00:00"
+      "discovered_at": "2027-01-02T05:30:20.229051+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.41332",
@@ -523,7 +739,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.993209+00:00"
+      "discovered_at": "2027-01-02T05:30:20.121102+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.40126",
@@ -552,7 +768,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.106761+00:00"
+      "discovered_at": "2027-01-02T05:30:20.230633+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25580447",
@@ -577,7 +793,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.983724+00:00"
+      "discovered_at": "2027-01-02T05:30:20.109015+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.39734",
@@ -613,7 +829,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.113184+00:00"
+      "discovered_at": "2027-01-02T05:30:20.236015+00:00"
     },
     {
       "stable_id": "doi:10.1021/acs.nanolett.6c04879",
@@ -642,7 +858,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.000330+00:00"
+      "discovered_at": "2027-01-02T05:30:20.125901+00:00"
     },
     {
       "stable_id": "doi:10.62643/ijerst.2026.v22.n4.5090",
@@ -668,7 +884,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.077564+00:00"
+      "discovered_at": "2027-01-02T05:30:20.203244+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.35089",
@@ -701,36 +917,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2027-01-01T05:58:49.986664+00:00"
-    },
-    {
-      "stable_id": "doi:10.3390/electronics15246009",
-      "title": "A Research Prototype for Closed-Loop Generative Design of Customized Foot Orthoses via Semantic-Physics Alignment",
-      "authors": [
-        "Rui Wang",
-        "Byungwon Min",
-        "Liu S"
-      ],
-      "abstract": "Translating unstructured clinical prescriptions into patient-specific foot orthoses (FOs) is hindered by a semantic–physical misalignment: high-level clinical intent is not mapped deterministically onto the 3D geometric parameters of the orthosis, and existing design workflows remain dependent on manual expertise with no instantaneous biomechanical validation. We present TANS-FO, a research prototype—a modular pipeline with closed-loop feedback for computational design automation of customized FOs, not a clinically validated therapeutic device. A text-aligned neural surrogate (TANS) uses cross-attention to project clinical-text embeddings onto a continuous lattice density field, while a graph neural network (GNN) surrogate predicts plantar stress in real time as a substitute for finite element analysis (FEA). The framework is anchored on the open-access PicoFoot-5K anthropometric database (5230 subjects; 30+ anatomical parameters). Under standardized quasi-static loading, the GNN surrogate agrees with an Abaqus reference solver (R2=0.942), and the full pipeline synthesizes lattice insole geometries within minutes that are ready for manufacturing in a computational sense (passing automated printability checks; physical fabrication quality was not experimentally assessed). On a male 18–40 cohort, the proposed system attains a surrogate-predicted peak pressure reduction of 34.7% over parametric CAD, with a fit error of 0.42 mm. A single-pass versus iterative ablation (n=50) attributes a further 8.4 percentage points of pressure reduction and a 40.8% fit-error reduction to the closed-loop refinement itself. Separately, an exploratory feasibility observation (n=12; retrospective post-purchase service record; no control group) using VAS comfort ratings indicates short-term improvement in self-reported comfort, but this data is explicitly classified as preliminary observational evidence only—not evidence of clinical efficacy. The two metrics (surrogate-predicted pressure reduction and exploratory VAS observations) are reported independently and should not be conflated. A paired prescription semantic sensitivity pilot (N=5 pairs per category) reveals a monotone gradient in the predicted design: paraphrases of the same intent preserve the density field (ρ-cosine 0.968) and performance, opposing directives reverse the density change at the targeted region, and shuffled tokens produce near-orthogonal fields (ρ-cosine 0.12), providing preliminary evidence that the cross-attention mapping responds to clinical semantics rather than to surface wording. The system requires human-in-the-loop review before any fabricated device is dispatched. Regulatory clearance (FDA 510(k), EU MDR) has not been pursued. TANS-FO is positioned as a computational design-support tool for orthotists and biomedical engineers.",
-      "year": 2026,
-      "published_at": "2026-12-21",
-      "venue": "Electronics",
-      "doi": "10.3390/electronics15246009",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7169883588",
-      "source_url": "https://doi.org/10.3390/electronics15246009",
-      "pdf_url": "",
-      "oa_status": "gold",
-      "license": "cc-by",
-      "suggested_category": "Surveys & Roadmaps",
-      "matched_terms": [
-        "摘要命中 parametric CAD"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.008539+00:00"
+      "discovered_at": "2027-01-02T05:30:20.111421+00:00"
     },
     {
       "stable_id": "doi:10.37933/nipes/8.4.2026.3887",
@@ -759,7 +946,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.001762+00:00"
+      "discovered_at": "2027-01-02T05:30:20.127062+00:00"
     },
     {
       "stable_id": "doi:10.32370/ia_2026_04_10",
@@ -786,7 +973,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.012618+00:00"
+      "discovered_at": "2027-01-02T05:30:20.135752+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.33261",
@@ -817,7 +1004,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.979956+00:00"
+      "discovered_at": "2027-01-02T05:30:20.105181+00:00"
     },
     {
       "stable_id": "doi:10.35950/cbej.v30i140.16669",
@@ -844,7 +1031,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.016458+00:00"
+      "discovered_at": "2027-01-02T05:30:20.140166+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.32092",
@@ -875,7 +1062,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2027-01-01T05:58:50.094461+00:00"
+      "discovered_at": "2027-01-02T05:30:20.217262+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25416766",
@@ -903,7 +1090,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.089123+00:00"
+      "discovered_at": "2027-01-02T05:30:20.215056+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.31817",
@@ -933,7 +1120,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.108025+00:00"
+      "discovered_at": "2027-01-02T05:30:20.231535+00:00"
     },
     {
       "stable_id": "doi:10.15584/di.2026.21.16",
@@ -962,46 +1149,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.979661+00:00"
-    },
-    {
-      "stable_id": "doi:10.3390/diagnostics16244334",
-      "title": "Impact of Virtual Monoenergetic Imaging on Deep Learning-Based CT-Derived Fractional Flow Reserve for Predicting Coronary Revascularization",
-      "authors": [
-        "Claudia Gulli",
-        "Ludovica R. M. Lanzafame",
-        "Maria Clara Tropea",
-        "Rocco Donato",
-        "Danilo Masi",
-        "Christian Booz",
-        "Vitali Koch",
-        "Leon David Gruenewald",
-        "Thomas Joseph Vogl",
-        "Riccardo Cau",
-        "Luca Saba",
-        "Giorgio Ascenti",
-        "Alfredo Blandino",
-        "Silvio Mazziotti",
-        "Tommaso D’Angelo"
-      ],
-      "abstract": "Background/Objectives: To compare deep learning (DL)-based CT-derived fractional flow reserve (FFR-CT) from conventional coronary CT angiography (CCTA) and from virtual monoenergetic images (VMI) at 40 and 70 keV for predicting percutaneous coronary intervention (PCI). Methods: This retrospective study included 67 patients with Coronary Artery Disease–Reporting and Data System (CAD-RADS) 3 or 4A stenoses who underwent dual-layer spectral CCTA and invasive coronary angiography. Binary DL-based FFR-CT classifications (≤0.80 vs. >0.80) were obtained from conventional, VMI 40-keV, and VMI 70-keV images, and their performance for predicting PCI, used as the surrogate reference endpoint, was assessed at the patient and vessel levels. Software-derived CAD-RADS classifications were also compared with those of an expert reader. Results: PCI was performed in 44/67 patients (65.7%). At the patient level, sensitivity was 88.6%, 68.2%, and 56.8% and specificity was 73.9%, 60.9%, and 65.2% for conventional, VMI 40-keV, and VMI 70-keV FFR-CT, respectively. Sensitivity was significantly higher with conventional images than with VMI 40-keV (Holm-adjusted p = 0.023) and VMI 70-keV (p < 0.001), whereas specificity did not differ. Conventional FFR-CT was strongly associated with PCI (φ = 0.632; p < 0.001) and showed substantial agreement with PCI (κ = 0.632), whereas agreement was fair for VMI 40-keV (κ = 0.276) and slight for VMI 70-keV (κ = 0.198). Software–reader CAD-RADS agreement was substantial for conventional images (κ = 0.760) and moderate for VMI (κ ≥ 0.500). Conclusions: In patients with CAD-RADS 3–4A stenoses, conventional CCTA yielded more accurate DL-based FFR-CT predictions of subsequent PCI than 40- and 70-keV VMI, with no added value from spectral reconstructions.",
-      "year": 2026,
-      "published_at": "2026-12-18",
-      "venue": "Diagnostics",
-      "doi": "10.3390/diagnostics16244334",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7252921531",
-      "source_url": "https://doi.org/10.3390/diagnostics16244334",
-      "pdf_url": "https://www.mdpi.com/2075-4418/16/24/4334/pdf",
-      "oa_status": "gold",
-      "license": "cc-by",
-      "suggested_category": "CAD Reconstruction & Reverse Engineering",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.090414+00:00"
+      "discovered_at": "2027-01-02T05:30:20.104867+00:00"
     },
     {
       "stable_id": "doi:10.1038/s41746-026-03708-w",
@@ -1039,7 +1187,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.006094+00:00"
+      "discovered_at": "2027-01-02T05:30:20.131605+00:00"
     },
     {
       "stable_id": "doi:10.3389/fcvm.2026.2055205",
@@ -1074,7 +1222,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.996026+00:00"
+      "discovered_at": "2027-01-02T05:30:20.120304+00:00"
     },
     {
       "stable_id": "openalex:w7253075168",
@@ -1100,7 +1248,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.083978+00:00"
+      "discovered_at": "2027-01-02T05:30:20.209619+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.28482",
@@ -1130,7 +1278,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2027-01-01T05:58:50.056673+00:00"
+      "discovered_at": "2027-01-02T05:30:20.179667+00:00"
     },
     {
       "stable_id": "doi:10.9734/acri/2026/v26i122336",
@@ -1163,7 +1311,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.979309+00:00"
+      "discovered_at": "2027-01-02T05:30:20.104099+00:00"
     },
     {
       "stable_id": "doi:10.3389/fpubh.2026.2014731",
@@ -1176,7 +1324,7 @@
         "Nurzhigit Smailov",
         "Aruzhan Nazarova"
       ],
-      "abstract": "Background Respiratory diseases remain major causes of preventable death, disability, and health-system pressure, while access to radiology, pulmonary function testing, and specialist interpretation remains uneven. Artificial intelligence (AI)-driven computer-aided diagnosis (CAD) could extend diagnostic capacity across imaging, acoustic, physiological, clinical, and multimodal data. Objective To systematically synthesize AI methods, datasets, data modalities, diagnostic performance, validation practices, clinical applications, and digital public health readiness in respiratory disease diagnosis. Methods The review followed PRISMA 2020. Eight bibliographic databases and supplementary citation sources were searched for peer-reviewed studies published from January 2016 through July 2026. Of 793 deduplicated records screened, 156 full texts were assessed and 72 studies were included. Data were extracted at study and dataset levels. Risk of bias was assessed using QUADAS-2 and QUADAS-AI principles, with additional checks for patient-level partitioning, leakage, calibration, subgroup performance, and external validation. Owing to substantial clinical and methodological heterogeneity, results were synthesized descriptively rather than pooled in a meta-analysis. Results COVID-19 (23/72, 31.9%) and pneumonia (19/72, 26.4%) dominated the evidence, followed by lung cancer (10/72, 13.9%), tuberculosis (7/72, 9.7%), COPD (6/72, 8.3%), asthma (4/72, 5.6%), interstitial lung disease (2/72, 2.8%), and other conditions (1/72, 1.4%). Chest radiography and CT were the most frequent inputs, but respiratory audio, spirometry, electronic health records, and multimodal combinations expanded after 2020. Convolutional neural networks remained dominant, while Transformers, hybrid networks, ensembles, federated learning, and multimodal fusion increased. Reported discrimination was often high on internal benchmarks, yet results were not directly comparable across datasets. Thirty-eight studies relied on internal validation only. Twenty reported external validation, seven reported multicenter validation, and five underwent prospective evaluation under the locked-algorithm definition used in this review; these categories overlapped. Explainability was usually post hoc, and only a minority evaluated explanations with clinicians or tested workflow integration. Five studies reached full real-world deployment in the review coding. Conclusion Respiratory AI-CAD has progressed from feature-engineered classifiers toward deep, attention-based, and multimodal systems. The decisive research challenge is now to demonstrate transportability, calibration, clinically meaningful explainability, equity, privacy, interoperability, safety, and population-level value through external, prospective, and implementation-focused evaluation.",
+      "abstract": "Background: Respiratory diseases remain major causes of preventable death, disability, and health-system pressure, while access to radiology, pulmonary function testing, and specialist interpretation remains uneven. Artificial intelligence (AI)-driven computer-aided diagnosis (CAD) could extend diagnostic capacity across imaging, acoustic, physiological, clinical, and multimodal data. Objective: To systematically synthesize AI methods, datasets, data modalities, diagnostic performance, validation practices, clinical applications, and digital public health readiness in respiratory disease diagnosis. Methods: The review followed PRISMA 2020. Eight bibliographic databases and supplementary citation sources were searched for peer-reviewed studies published from January 2016 through July 2026. Of 793 deduplicated records screened, 156 full texts were assessed and 72 studies were included. Data were extracted at study and dataset levels. Risk of bias was assessed using QUADAS-2 and QUADAS-AI principles, with additional checks for patient-level partitioning, leakage, calibration, subgroup performance, and external validation. Owing to substantial clinical and methodological heterogeneity, results were synthesized descriptively rather than pooled in a meta-analysis. Results: COVID-19 (23/72, 31.9%) and pneumonia (19/72, 26.4%) dominated the evidence, followed by lung cancer (10/72, 13.9%), tuberculosis (7/72, 9.7%), COPD (6/72, 8.3%), asthma (4/72, 5.6%), interstitial lung disease (2/72, 2.8%), and other conditions (1/72, 1.4%). Chest radiography and CT were the most frequent inputs, but respiratory audio, spirometry, electronic health records, and multimodal combinations expanded after 2020. Convolutional neural networks remained dominant, while Transformers, hybrid networks, ensembles, federated learning, and multimodal fusion increased. Reported discrimination was often high on internal benchmarks, yet results were not directly comparable across datasets. Thirty-eight studies relied on internal validation only. Twenty reported external validation, seven reported multicenter validation, and five underwent prospective evaluation under the locked-algorithm definition used in this review; these categories overlapped. Explainability was usually post hoc, and only a minority evaluated explanations with clinicians or tested workflow integration. Five studies reached full real-world deployment in the review coding. Conclusion: Respiratory AI-CAD has progressed from feature-engineered classifiers toward deep, attention-based, and multimodal systems. The decisive research challenge is now to demonstrate transportability, calibration, clinically meaningful explainability, equity, privacy, interoperability, safety, and population-level value through external, prospective, and implementation-focused evaluation.",
       "year": 2026,
       "published_at": "2026-12-16",
       "venue": "Frontiers in Public Health",
@@ -1193,7 +1341,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.004294+00:00"
+      "discovered_at": "2027-01-02T05:30:20.129507+00:00"
     },
     {
       "stable_id": "doi:10.21872/annual2026_17278",
@@ -1226,7 +1374,7 @@
         "OpenAlex"
       ],
       "relevance_score": 9,
-      "discovered_at": "2027-01-01T05:58:50.092883+00:00"
+      "discovered_at": "2027-01-02T05:30:20.215768+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25045056",
@@ -1253,7 +1401,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:49.980471+00:00"
+      "discovered_at": "2027-01-02T05:30:20.105719+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.24648",
@@ -1285,7 +1433,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:49.983181+00:00"
+      "discovered_at": "2027-01-02T05:30:20.107957+00:00"
     },
     {
       "stable_id": "doi:10.21872/annual2026_15832",
@@ -1314,7 +1462,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.092478+00:00"
+      "discovered_at": "2027-01-02T05:30:20.215376+00:00"
     },
     {
       "stable_id": "doi:10.58624/svoade.2026.07.047",
@@ -1341,7 +1489,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.068098+00:00"
+      "discovered_at": "2027-01-02T05:30:20.191668+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.24993",
@@ -1372,7 +1520,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.102137+00:00"
+      "discovered_at": "2027-01-02T05:30:20.225232+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.23178",
@@ -1414,7 +1562,7 @@
         "OpenAlex"
       ],
       "relevance_score": 11,
-      "discovered_at": "2027-01-01T05:58:49.984993+00:00"
+      "discovered_at": "2027-01-02T05:30:20.110298+00:00"
     },
     {
       "stable_id": "openalex:w7252510083",
@@ -1450,7 +1598,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:50.009557+00:00"
+      "discovered_at": "2027-01-02T05:30:20.133495+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25161932",
@@ -1478,7 +1626,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:49.984685+00:00"
+      "discovered_at": "2027-01-02T05:30:20.109978+00:00"
     },
     {
       "stable_id": "doi:10.36948/ijfmr.2026.v08i06.94085",
@@ -1506,7 +1654,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.005688+00:00"
+      "discovered_at": "2027-01-02T05:30:20.131195+00:00"
     },
     {
       "stable_id": "doi:10.31224/9042",
@@ -1536,7 +1684,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.015073+00:00"
+      "discovered_at": "2027-01-02T05:30:20.138500+00:00"
     },
     {
       "stable_id": "doi:10.31224/9041",
@@ -1564,7 +1712,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.990394+00:00"
+      "discovered_at": "2027-01-02T05:30:20.116030+00:00"
     },
     {
       "stable_id": "doi:10.26434/chemrxiv.15013802/v1",
@@ -1595,7 +1743,34 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.122004+00:00"
+      "discovered_at": "2027-01-02T05:30:20.244982+00:00"
+    },
+    {
+      "stable_id": "doi:10.17605/osf.io/rcuw8",
+      "title": "A scoping review protocol：application of artificial intelligence in the automatic construction of dental restorations",
+      "authors": [
+        "严思怡"
+      ],
+      "abstract": "Artificial intelligence (AI), particularly deep learning (DL), has emerged as a transformative technology in dentistry, with considerable potential to enhance diagnostic accuracy and optimize clinical workflows. The capabilities of DL are fundamentally driven by the evolution of network architectures and generative paradigms. Initially, multi-layer perceptrons (MLPs), as foundational feedforward networks, were primarily used for basic feature transformations and coordinate regression. Subsequently, convolutional neural networks (CNNs) revolutionized image analysis by efficiently extracting local features through shared convolutional kernels and became the dominant architecture for radiographic and voxel-based data. More recently, Transformer architectures, leveraging self-attention mechanisms, have gained prominence for their superior ability to model global dependencies and process unstructured data such as point clouds. Beyond discriminative architectures, generative paradigms have also advanced substantially. Generative adversarial networks (GANs), which rely on adversarial training between a generator and a discriminator, and diffusion models, which generate data through a progressive denoising process, have considerably expanded the boundaries of automated morphological generation. Together, these architectures and paradigms constitute the algorithmic foundation for intelligent dental applications. In recent years, these AI technologies have been increasingly integrated into various domains of oral medicine. For example, CNNs are extensively employed in radiographic imaging to automatically segment pathological lesions and identify dental implant brands. More recently, large language models (LLMs), which rely heavily on Transformer architectures, have demonstrated the capability to answer specialized professional questions and assist in clinical diagnosis, thereby providing clinicians with evidence-based decision support. In prosthodontics, the advent of computer-aided design and computer-aided manufacturing (CAD/CAM) technology has significantly improved the efficiency and precision of restoration design and fabrication. Building on this digital foundation, AI has further expanded the boundaries of prosthodontic automation. Current AI models can perform accurate tooth identification and segmentation from intraoral scans and even automatically determine the Kennedy classification of partially edentulous arches. Furthermore, AI-driven systems are capable of generating preliminary prosthetic treatment plans and facilitating digital smile design (DSD), thereby streamlining esthetic and functional planning. Recently, several commercial AI-integrated software programs and models have been developed specifically for the automatic generation of dental restorations (e.g., AI-driven crown design modules in Exocad, 3Shape Automate, and fastdesign.ai). Although these commercial applications promise to reduce manual design time and technique sensitivity, the academic evidence regarding their underlying algorithms, accuracy, and clinical applicability across different restoration types remains highly heterogeneous and warrants systematic mapping. Nevertheless, a comprehensive scoping review synthesizing the application and performance of AI in the automatic generation of diverse dental restorations is currently lacking. Therefore, this scoping review aims to systematically retrieve and synthesize the current research progress on AI-based automatic generation of dental restorations, including crowns, removable partial dentures (RPDs), complete dentures, veneers, inlays, and onlays. By analyzing the characteristics of the included studies—particularly the AI architectures, dataset modalities, and performance outcomes—this review seeks to explore future development directions and identify existing knowledge gaps in this rapidly evolving field.",
+      "year": 2026,
+      "published_at": "2026-12-11",
+      "venue": "Open Science Framework",
+      "doi": "10.17605/osf.io/rcuw8",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7250375860",
+      "source_url": "https://doi.org/10.17605/osf.io/rcuw8",
+      "pdf_url": "",
+      "oa_status": "green",
+      "license": "public-domain",
+      "suggested_category": "Surveys & Roadmaps",
+      "matched_terms": [
+        "摘要命中 computer-aided design"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.160306+00:00"
     },
     {
       "stable_id": "doi:10.48084/etasr.20405",
@@ -1625,7 +1800,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.998302+00:00"
+      "discovered_at": "2027-01-02T05:30:20.122841+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.16564",
@@ -1659,7 +1834,7 @@
         "OpenAlex"
       ],
       "relevance_score": 13,
-      "discovered_at": "2027-01-01T05:58:50.069896+00:00"
+      "discovered_at": "2027-01-02T05:30:20.193420+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.16240",
@@ -1689,7 +1864,7 @@
         "OpenAlex"
       ],
       "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:49.985274+00:00"
+      "discovered_at": "2027-01-02T05:30:20.110588+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25027168",
@@ -1716,7 +1891,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.085582+00:00"
+      "discovered_at": "2027-01-02T05:30:20.211997+00:00"
     },
     {
       "stable_id": "doi:10.65039/mmpt.2026.010106",
@@ -1741,7 +1916,39 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.010876+00:00"
+      "discovered_at": "2027-01-02T05:30:20.134317+00:00"
+    },
+    {
+      "stable_id": "doi:10.5281/zenodo.25015652",
+      "title": "Powder doser: an open-source powder doser for autonomous alloy discovery",
+      "authors": [
+        "Sam Charles",
+        "Will Mulberry",
+        "Luke Winters",
+        "Carl Robison",
+        "Gage Erickson",
+        "Sterling G. Baird"
+      ],
+      "abstract": "Design files, firmware, test data, and design log for an open-source, 3D-printed, single-channel auger powder doser built from printed parts and off-the-shelf electronics for under $200 (plus an analytical balance). A $6 microcontroller turns, tilts, and taps a printed auger until the balance reads the requested mass. The mechanical parts were first modelled by AI agents (LLM coding agents writing CAD code, and a chat-driven CAD tool) under the engineers' direction, and most of the parts that were built and tested were later redrawn in Fusion 360. The release contains the parametric CAD source (CadQuery, OpenSCAD, KCL), STEP and STL exports, the MicroPython firmware, the KiCad schematics and the PCB's Gerber files, the raw test-protocol records and per-dose record for 13 powders, the stepped-tilt and atomizer dose records, the analysis and figure scripts, and the design log. The prompts and responses exchanged with the AI agents are public in the GitHub repository's issue and pull-request threads. It accompanies the article \"An open-source powder doser for autonomous alloy discovery, designed by engineers and modelled by AI agents\". The logs of 496 of the Claude Code sessions are not in this release: they are supplied with the article as a supplementary file (powder-doser-ai-session-logs.zip) and archived on Zenodo at https://doi.org/10.5281/zenodo.25776443. Licenses: hardware design files CERN-OHL-P-2.0, code MIT, data and documentation CC BY 4.0; README.md in the archive says which files each covers. Release notes (v1.0.0):The release that accompanies \"An open-source powder doser for autonomous alloy discovery, designed by engineers and modelled by AI agents\" (Charles, Mulberry, Winters and Baird; preprint to be posted on ChemRxiv). The files and data that the paper describes are in this version. Changes since v0.1.0:- Authors: the four authors of the paper (Sam Charles, Will Mulberry, Luke Winters, Sterling G. Baird). v0.1.0 listed six; Carl Robison and Gage Erickson are thanked in the paper's Acknowledgements.- Licenses: hardware design files CERN-OHL-P-2.0 (LICENSE-HARDWARE.txt), code MIT (LICENSE), data and documentation CC BY 4.0 (LICENSE-DATA.txt). README.md says which files each covers.- The manuscript, Supplementary Information and cover letter (paper/), with the scripts and tidy data that rebuild every figure and table (paper/v2/, paper/figures/data/).Contents: design files and firmware for a single-channel, 3D-printed auger powder doser (under $200 plus an analytical balance); test data for 13 powders; the design log; and the CAD source of the parts that AI agents modelled first.",
+      "year": 2026,
+      "published_at": "2026-12-09",
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25015652",
+      "arxiv_id": "",
+      "openalex_id": "https://openalex.org/W7249628473",
+      "source_url": "https://doi.org/10.5281/zenodo.25015652",
+      "pdf_url": "",
+      "oa_status": "green",
+      "license": "",
+      "suggested_category": "LLM, VLM & CAD Agents",
+      "matched_terms": [
+        "摘要命中 parametric CAD"
+      ],
+      "source_names": [
+        "OpenAlex"
+      ],
+      "relevance_score": 7,
+      "discovered_at": "2027-01-02T05:30:20.230288+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.25025299",
@@ -1766,7 +1973,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.978500+00:00"
+      "discovered_at": "2027-01-02T05:30:20.103004+00:00"
     },
     {
       "stable_id": "doi:10.67964/bxr2zv79",
@@ -1794,7 +2001,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.980905+00:00"
+      "discovered_at": "2027-01-02T05:30:20.106153+00:00"
     },
     {
       "stable_id": "doi:10.64751/ajaccm.2026.v6.n4.1015",
@@ -1820,7 +2027,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.992171+00:00"
+      "discovered_at": "2027-01-02T05:30:20.116884+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.11712",
@@ -1853,7 +2060,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.095612+00:00"
+      "discovered_at": "2027-01-02T05:30:20.218525+00:00"
     },
     {
       "stable_id": "doi:10.59395/ijadis.v7i3.1636",
@@ -1880,7 +2087,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.014321+00:00"
+      "discovered_at": "2027-01-02T05:30:20.137760+00:00"
     },
     {
       "stable_id": "doi:10.5281/zenodo.24908130",
@@ -1909,7 +2116,7 @@
         "OpenAlex"
       ],
       "relevance_score": 10,
-      "discovered_at": "2027-01-01T05:58:50.097710+00:00"
+      "discovered_at": "2027-01-02T05:30:20.220871+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.09474",
@@ -1940,7 +2147,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.997554+00:00"
+      "discovered_at": "2027-01-02T05:30:20.122171+00:00"
     },
     {
       "stable_id": "doi:10.1145/3828611.3845653",
@@ -1970,7 +2177,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.003247+00:00"
+      "discovered_at": "2027-01-02T05:30:20.129077+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.08622",
@@ -2002,7 +2209,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.109640+00:00"
+      "discovered_at": "2027-01-02T05:30:20.233114+00:00"
     },
     {
       "stable_id": "doi:10.48550/arxiv.2612.07765",
@@ -2045,7 +2252,7 @@
         "OpenAlex"
       ],
       "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.012203+00:00"
+      "discovered_at": "2027-01-02T05:30:20.136058+00:00"
     },
     {
       "stable_id": "doi:10.1007/s10554-026-03850-2",
@@ -2074,219 +2281,7 @@
         "OpenAlex"
       ],
       "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:50.006551+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2612.10499",
-      "title": "MechCraft: Towards Physics-Aware CAD Generation for Functional Mechanical Assemblies",
-      "authors": [
-        "Enze Ma",
-        "Jian Liu",
-        "Dazhao Du",
-        "Zeyu Liu",
-        "Song Guo"
-      ],
-      "abstract": "Computer-Aided Design (CAD) is fundamental to mechanical engineering. Recent advances enable language models to generate CAD from drawings and design briefs, yet satisfying mechanical requirements during iterative generation presents two challenges: maintaining the correspondence between feedback and evolving designs, and identifying the coupled effects of local revisions. To address these challenges, we propose MechCraft, a physics-aware CAD generation framework with two complementary components. First, the Version-Bound Evidence Harness (VEH) binds executed geometry, measurements, kinematic checks, simulation results, and views to the design version that produced them. Second, Receipt-Grounded Revision (RGR) compares corresponding parts and interfaces across versions under matched conditions, exposing how local edits affect related requirements. Both components guide revision and candidate selection at inference time. Furthermore, we introduce the MechCraft Evaluation Suite, covering 15 drawing-guided tasks and seven requirement-driven families with deterministic geometric and kinematic checks. MechCraft improves requirement satisfaction for all four frontier models, raising the mean pass rate on drawings from 35.63% to 50.80%. Controlled studies identify geometric measurement as the main source of improvement in revision. On briefs, explicit specification content improves completion by 23.36 percentage points at matched prompt length, whereas standards text without numerical values lowers it.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2612.10499",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7248816933",
-      "source_url": "https://arxiv.org/abs/2612.10499",
-      "pdf_url": "https://arxiv.org/pdf/2612.10499",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 computer-aided design",
-        "标题命中 CAD generation"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 9,
-      "discovered_at": "2027-01-01T05:58:49.990119+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2612.05143",
-      "title": "COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design",
-      "authors": [
-        "Tao Wu",
-        "Yan Li",
-        "William P McCarthy",
-        "Guangyu Zhao",
-        "Runhao Li",
-        "Yewen Pu"
-      ],
-      "abstract": "We study the problem of collaborative design creation on 2D computer-aided design (CAD). A human designer starts with a target design in mind. The designer then communicates to an AI agent over multiple iteration rounds on how to edit the design, using both freehand drawings and text, until it matches the target design. Analyzing 2,415 rounds of human-human collaborative design iteration from an existing corpus, mrCAD, reveals that humans often (88.2% of the time) only explicitly communicate how to change part of the design, while implicitly assuming that the changes will not break existing geometric relationships between parts. Building on this observation, we develop COMICA, a collaborative agent for 2D CAD capable of grounding multi-modal (drawing and text) edits while maintaining consistent geometric relationships across iterations. COMICA represents a design in two parts: a hierarchical tree consisting of low-level primitives (e.g., circles, arcs, lines) and high-level structures (e.g., repetitions, mirroring), and a constraint set over the nodes of the tree (e.g., alignment, concentricity). In each round, COMICA grounds the editing instruction by first using a VLM to generate a set of patches that alter the tree and the constraint set, then runs a differential constraint solver to align the geometries of the updated tree to match the constraints. In two user studies (n=80), COMICA reduced the time humans spent per successful design creation by about 20% against a baseline that uses a VLM to directly edit the design. In an offline evaluation, COMICA reduces rounds with structural, constraint, or unintended-edit failures from 31.7% to 19.3% with GPT-6 Astra and from 23.7% to 12.2% with Claude Opus 5.5.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2612.05143",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242542709",
-      "source_url": "https://arxiv.org/abs/2612.05143",
-      "pdf_url": "https://arxiv.org/pdf/2612.05143",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "标题命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 8,
-      "discovered_at": "2027-01-01T05:58:49.998977+00:00"
-    },
-    {
-      "stable_id": "doi:10.6084/m9.figshare.35213722",
-      "title": "Impact of Lecturers’ Digital Technologies Proficiency on Students’ Textile Design Performance in Colleges of Education in North-West Nigeria",
-      "authors": [
-        "Bako Yabaya Suchet"
-      ],
-      "abstract": "Textile design has moved from a largely manual craft to a practice built on computer-aided design (CAD), digital printing, 3D visualisation and, more recently, generative artificial intelligence. Whether students in Colleges of Education acquire these competences depends heavily on the digital proficiency of their lecturers. This study assessed the digital technology proficiency of Fine and Applied Arts lecturers in Colleges of Education in North-West Nigeria and examined its impact on students’ textile design performance. It also identified barriers to integration, explored the prospects of digital tools and designed a capacity-building framework. Anchored on the Technological Pedagogical Content Knowledge (TPACK) framework and supported by the European Framework for the Digital Competence of Educators (DigCompEdu), the study adopted a mixed-methods design across seven Colleges of Education (four federal and three state), one in each state of the zone. Valid data were obtained from 338 lecturers and 486 NCE II and III students. Students’ performance was measured with a standardised textile design project scored independently by two judges (ICC = .90) and with textile course grades from institutional records. Twenty-one in-depth interviews were also conducted. Lecturers’ overall digital proficiency was low (M = 2.19 on a four-point scale). They were proficient only in general-purpose tools such as digital photography, vector graphics, image editing and online platforms, and were weakest in dedicated textile CAD, digital printing, 3D draping and Jacquard design. Two-thirds (66.3%) were at novice or basic level. Students taught by high-proficiency lecturers scored significantly higher on the design project (68.40 vs. 59.45), t(484) = 7.96, p < .001, d = 0.73, and in textile course grades (63.80 vs. 58.64), t(484) = 5.88, p < .001. The largest gap was in digital application. Lecturer proficiency remained a significant predictor of project scores after controlling for student and institutional factors (β = .41, p < .001), partly through students’ exposure to digital practice. Federal college lecturers were more proficient than state college lecturers, while gender made no difference. Erratic power supply, absence of digital textile printers and licensed CAD software, and lack of textile-specific training were the main barriers. Lecturers and students rated the prospects of digital tools highly. A five-stage Textile Digital Competence Capacity-Building Framework (TDC-CBF) is proposed to diagnose, equip, train, embed and sustain lecturers’ digital competence.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "Figshare",
-      "doi": "10.6084/m9.figshare.35213722",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242598020",
-      "source_url": "https://doi.org/10.6084/m9.figshare.35213722",
-      "pdf_url": "",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "CAD Editing, Constraints & Verification",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.982376+00:00"
-    },
-    {
-      "stable_id": "doi:10.21203/rs.3.rs-11695938/v1",
-      "title": "Generative Reconstruction of Heritage Textiles via Hierarchical Semantic Regulation of Geometric Topology",
-      "authors": [
-        "Lehan Wang",
-        "Yaxin Li",
-        "Wendong Li"
-      ],
-      "abstract": "The digital preservation and generative reconstruction of Intangible Cultural Heritage (ICH) textiles involve distinct topological complexities for computer-aided design. When applied to highly geometric woven motifs, generic latent diffusion models frequently exhibit limitations in disentangling intrinsic structural patterns from stochastic photographic artifacts in the training data, leading to geometric inconsistencies and semantic drift. To mitigate this without modifying the underlying network architecture, this study introduces a hierarchical semantic regulation strategy for low-rank adaptation (LoRA) fine-tuning. Using a Zhuang Brocade dataset, we structured progressive conditioning groups to systematically evaluate the influence of prompt engineering on generative fidelity. Empirical results indicate that integrating explicit structural and topological descriptors regularizers the cross-attention mechanism, aligning the latent representations more closely with the physical grid constraints of traditional weaving. Compared to baseline object-level tagging, this joint semantic-structural approach yields quantifiable improvements in preserving mathematical symmetry and edge acuity. Furthermore, Kernel Density Estimation (KDE) of CLIP visual feature similarity (S NN = 0.887 ± 0.040) indicates that the generated motifs primarily represent latent space interpolations, thereby minimizing the probability of pixel-level overfitting. A cross-case validation utilizing a Miao Embroidery dataset further confirms the adaptability of this computationally lightweight workflow. Ultimately, this framework provides a robust digital reconstruction pipeline for structured heritage textiles, streamlining the integration of generative synthesis with standard CAD/CAM fabrication protocols.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "Research Square",
-      "doi": "10.21203/rs.3.rs-11695938/v1",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242494770",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-11695938/v1",
-      "pdf_url": "https://www.researchsquare.com/article/rs-11695938/latest.pdf",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "CAD Editing, Constraints & Verification",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:49.981275+00:00"
-    },
-    {
-      "stable_id": "doi:10.48550/arxiv.2612.06015",
-      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
-      "authors": [
-        "Jiale Liu",
-        "Guanguan Ke",
-        "Shaokun Zhang",
-        "Xinchen Zhang",
-        "Huazheng Wang",
-        "Qingyun Wu"
-      ],
-      "abstract": "Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. However, existing benchmarks remain fragmented, mostly testing single-turn shape generation without structural physics or relying on model-based judges. We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. Each task provides an interactive sandbox with 3D rendering and an in-loop solver, while an isolated rule-based verifier grades true-scale geometry and unseen load checks. We ground 200 public tasks in real industrial parts and published standards, perturbing dimensions to limit reliance on prior knowledge and verifying task solvability. We benchmark 11 frontier LLM agents, finding that the strongest achieves 75.0% overall and different model families lead two different tracks. Trajectory analysis further reveals that dense drawings remain hard despite 3D rendering, whereas design agents overfit in-loop checks and fail the final judge. These findings provide practical guidance for the broader research community.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "arXiv",
-      "doi": "10.48550/arxiv.2612.06015",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242644171",
-      "source_url": "https://arxiv.org/abs/2612.06015",
-      "pdf_url": "https://arxiv.org/pdf/2612.06015",
-      "oa_status": "green",
-      "license": "cc-by",
-      "suggested_category": "LLM, VLM & CAD Agents",
-      "matched_terms": [
-        "摘要命中 computer-aided design"
-      ],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 7,
-      "discovered_at": "2027-01-01T05:58:50.022379+00:00"
-    },
-    {
-      "stable_id": "doi:10.3390/diagnostics16234110",
-      "title": "Image-Domain GAN-Based Denoising for Low-Dose Chest CT: A Paired Seven-Scanner Phantom Study of Image Quality and Computer-Aided Nodule Detection",
-      "authors": [
-        "Kaiqing Yao",
-        "Zhiyuan Zhang",
-        "Yang Li",
-        "Xue Jiang",
-        "Liang Lv",
-        "Guangpeng Zhang",
-        "Fa-Jin Lv"
-      ],
-      "abstract": "Background/Objectives: We assessed how AiR Denoising (AiR), an image-domain generative adversarial network denoiser, affected image quality and computer-aided detection (CAD) of nodules in low-dose chest computed tomography. Methods: A 14-nodule Lungman phantom was scanned at multiple doses on seven scanners. CAD analyzed 114 pairs of original and AiR-processed thin-section series. Two radiologists rated image quality at one target nodule. Region-of-interest (ROI) measurements targeted two 8 mm ground-glass nodules (GGNs), using 5 mm filtered back projection (FBP) across seven scanners and thin sections on two. Scanner-clustered exact permutation tests were primary. Results: Pooled CAD sensitivity decreased from 1548/1596 (97.0%) to 1537/1596 (96.3%). The equal-scanner mean change was -0.7 percentage points (exact p = 0.062). A supportive series-level paired analysis showed a decrease (p = 0.008). Discordant detections involved only the two 3 mm nodules. The pure GGN accounted for 13 of 14 losses and all three gains. On 5 mm FBP, equal-scanner noise reduction and contrast-to-noise ratio gain were 33.5% and 57.6% (both adjusted p = 0.023). No reader-rated domain changed significantly after multiplicity adjustment in the primary analysis. FBP met the original ROI thresholds at lower doses with AiR than without it in 13/14 scanner-GGN pairs. On Scanner D, 0.30 mGy with AiR met the original composite criteria using a 13-nodule CAD subset. CAD detected 13/14 nodules versus 14/14 at 0.46 mGy without AiR. None of the three lower-dose candidates passed when 14/14 detection was required. Conclusions: AiR reduced noise and increased contrast-to-noise ratio on 5 mm FBP. The small decline in CAD sensitivity did not reach statistical significance in the primary analysis. Exploratory dose findings require validation in patients.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "Diagnostics",
-      "doi": "10.3390/diagnostics16234110",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242371550",
-      "source_url": "https://doi.org/10.3390/diagnostics16234110",
-      "pdf_url": "https://www.mdpi.com/2075-4418/16/23/4110/pdf",
-      "oa_status": "gold",
-      "license": "cc-by",
-      "suggested_category": "CAD Generation",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.999369+00:00"
-    },
-    {
-      "stable_id": "doi:10.1016/j.ijci.2026.100024",
-      "title": "AngioNeXt: A deep learning framework for multi-vessel coronary artery disease classification using coronary angiography",
-      "authors": [
-        "Santhosh Gupta Dogiparthi",
-        "Santhosh Satheesh",
-        "Ajith Ananthakrishna Pillai",
-        "Akinchan Bhardwaj",
-        "K. Jayanthi"
-      ],
-      "abstract": "Background Coronary artery disease (CAD) continues to contribute to cardiovascular deaths. Despite the diagnostic capability of coronary angiography for CAD, manual reading is laborious and highly dependent on observer variability. The proposed work aims to develop AngioNeXt, a deep learning framework that can classify coronary vessels in angiograms automatically. Materials and methods The AngioNeXt framework consists of CLAHE-based image enhancement, unsupervised segmentation of vessels through PCA-KMeans, width-profile based stenosis estimation, and four-class classification of coronary arteries by fine-tuned ConvNeXt-Tiny. AngioNeXt was developed using images of 80 patients with CAD from JIPMER, where class-weighting, augmentation, cosine annealing, and early stopping were used. 80:20 split, stratified five-fold cross-validation, and 3000-bootstrap sampling for 95% confidence intervals were done for the evaluation. Results Accuracy and macro-AUC scores of AngioNeXt were 81.25% and 0.874, respectively, on the single-split. Five-fold cross-validation produced accuracy and macro-AUC scores of 60.00% ± 7.13% and 0.713 ± 0.094, respectively. The bootstrapped 95% confidence interval was 0.488–0.700, and the mean inference time per image was 107.94 ms/image. Conclusion AngioNext allows for fast automated classification with vessel-level interpretability, stressing the need for rigorous evaluation and multicenter validation before further clinical application.",
-      "year": 2026,
-      "published_at": "2026-12-03",
-      "venue": "International Journal of Cardiology Innovations",
-      "doi": "10.1016/j.ijci.2026.100024",
-      "arxiv_id": "",
-      "openalex_id": "https://openalex.org/W7242458983",
-      "source_url": "https://doi.org/10.1016/j.ijci.2026.100024",
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S3051445226000249/pdf",
-      "oa_status": "hybrid",
-      "license": "cc-by-nc",
-      "suggested_category": "CAD Representations & Understanding",
-      "matched_terms": [],
-      "source_names": [
-        "OpenAlex"
-      ],
-      "relevance_score": 6,
-      "discovered_at": "2027-01-01T05:58:49.993742+00:00"
+      "discovered_at": "2027-01-02T05:30:20.132327+00:00"
     }
   ]
 }
